@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:01:33.484Z",
+  "generatedAt": "2026-12-06T10:52:39.886Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -6396,6 +6396,19 @@
                 "subject": "Review response deadline extended (ID 1970329) ",
                 "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>"
               }
+            },
+            {
+              "timestamp": "2026-12-06T07:33:15.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "The author is asked to submit revisions for their manuscript, which are due today.",
+              "manuscriptNumber": "1970329",
+              "source": {
+                "threadId": "1a24a4575d830bee",
+                "messageId": "1a24a4575d830bee",
+                "subject": "Your manuscript’s revisions due today (ID 1970329) ",
+                "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>"
+              }
             }
           ]
         },
@@ -6494,12 +6507,29 @@
             "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-06T07:33:15.000Z",
+          "journal": "Frontiers in Surgery",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "1970329",
+          "label": "Revision requested",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author is asked to submit revisions for their manuscript, which are due today.",
+          "source": {
+            "threadId": "1a24a4575d830bee",
+            "messageId": "1a24a4575d830bee",
+            "subject": "Your manuscript’s revisions due today (ID 1970329) ",
+            "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-17T11:36:13.000Z",
-      "updatedAt": "2026-11-29T07:33:11.000Z",
-      "deadline": "2026-12-06T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "updatedAt": "2026-12-06T07:33:15.000Z",
+      "deadline": null,
+      "deadlineSource": null,
       "reviewReason": "\"Frontiers\" is a publisher, not a journal — set the journal this paper is actually with."
     },
     {
@@ -8944,6 +8974,74 @@
       "updatedAt": "2026-10-25T10:46:03.000Z",
       "deadline": null,
       "deadlineSource": null
+    },
+    {
+      "id": "does-it-matter-whether-c7-is-preserved-during-cervical-laminoplasty-a-",
+      "title": "Does It Matter Whether C7 Is Preserved During Cervical Laminoplasty? A Systematic Review and Meta-analysis Showing That the Answer Depends on the Door Technique",
+      "titleNormalized": "does it matter whether c7 is preserved during cervical laminoplasty a systematic review and meta analysis showing that the answer depends on the door technique",
+      "bucket": "needs_action",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Journal of Orthopaedics and Traumatology",
+      "currentManuscriptNumber": "b7b4214c-5643-4597-b48f-e32eaa15ce0a",
+      "currentStatus": "Rejected",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Journal of Orthopaedics and Traumatology",
+          "manuscriptNumber": "b7b4214c-5643-4597-b48f-e32eaa15ce0a",
+          "submittedDate": "2026-12-06T06:57:53.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-06T06:57:53.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected for publication in the Journal of Orthopaedics and Traumatology.",
+              "manuscriptNumber": "b7b4214c-5643-4597-b48f-e32eaa15ce0a",
+              "source": {
+                "threadId": "1a24a2514078f811",
+                "messageId": "1a24a2514078f811",
+                "subject": "Decision on your submission to Journal of Orthopaedics and Traumatology",
+                "from": "Journal of Orthopaedics and Traumatology <vaishnavi.k@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-06T06:57:53.000Z",
+          "journal": "Journal of Orthopaedics and Traumatology",
+          "eventType": "rejected",
+          "manuscriptNumber": "b7b4214c-5643-4597-b48f-e32eaa15ce0a",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected for publication in the Journal of Orthopaedics and Traumatology.",
+          "source": {
+            "threadId": "1a24a2514078f811",
+            "messageId": "1a24a2514078f811",
+            "subject": "Decision on your submission to Journal of Orthopaedics and Traumatology",
+            "from": "Journal of Orthopaedics and Traumatology <vaishnavi.k@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-06T06:57:53.000Z",
+      "updatedAt": "2026-12-06T06:57:53.000Z"
     },
     {
       "id": "does-losing-lordosis-mean-worse-outcomes-after-cervical-laminoplasty-d",
@@ -17492,7 +17590,7 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "International Journal for Equity in Health",
-      "currentManuscriptNumber": "a6b1072b-d815-479a-a74d-997270242ac5",
+      "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -17521,6 +17619,19 @@
               "source": {
                 "threadId": "1a236aa617b1be6f",
                 "messageId": "1a236d57e3893951",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-03T05:30:01.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed that the author's manuscript has been submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23a6191bf436f9",
+                "messageId": "1a23a6191bf436f9",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
@@ -17616,10 +17727,95 @@
             "from": "noreply@springernature.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T05:30:01.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature confirmed that the author's manuscript has been submitted.",
+          "source": {
+            "threadId": "1a23a6191bf436f9",
+            "messageId": "1a23a6191bf436f9",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-02T13:11:59.000Z",
-      "updatedAt": "2026-12-02T13:11:59.000Z"
+      "updatedAt": "2026-12-03T05:30:01.000Z"
+    },
+    {
+      "id": "inequity-in-evidence-generation-for-spine-surgical-technologies-betwee-2",
+      "title": "Inequity in evidence generation for spine surgical technologies between...",
+      "titleNormalized": "inequity in evidence generation for spine surgical technologies between",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "International Journal for Equity in Health",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "International Journal for Equity in Health",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T08:13:06.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T08:13:06.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author received a submission acknowledgement for their manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23af6de95cb9a0",
+                "messageId": "1a23af6de95cb9a0",
+                "subject": "Your manuscript is submitted. Here's what happens next.",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T08:13:06.000Z",
+          "journal": "International Journal for Equity in Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author received a submission acknowledgement for their manuscript.",
+          "source": {
+            "threadId": "1a23af6de95cb9a0",
+            "messageId": "1a23af6de95cb9a0",
+            "subject": "Your manuscript is submitted. Here's what happens next.",
+            "from": "Springer Nature <springernature@research.springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T08:13:06.000Z",
+      "updatedAt": "2026-12-03T08:13:06.000Z"
     },
     {
       "id": "infrared-thermography-as-adjunctive-imaging-in-spine-surgery-evaluatin",
@@ -17704,7 +17900,8 @@
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Sathish Muthu"
+        "Sathish Muthu",
+        "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
       "submissions": [
         {
@@ -17726,6 +17923,32 @@
                 "threadId": "1a22322a67b81aef",
                 "messageId": "1a22322a67b81aef",
                 "subject": "Therapeutic Advances in Neurological Disorders  TAN-26-MA-0034",
+                "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-03T00:24:10.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "TAN-26-MA-0034",
+              "source": {
+                "threadId": "1a239498c0f913d8",
+                "messageId": "1a239498c0f913d8",
+                "subject": "Therapeutic Advances in Neurological Disorders  TAN-26-MA-0034",
+                "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-04T08:58:13.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was unsubmitted and returned to the author for exceeding the word limit, requiring correction before resubmission.",
+              "manuscriptNumber": "TAN-26-MA-0034",
+              "source": {
+                "threadId": "1a240468722551b9",
+                "messageId": "1a240468722551b9",
+                "subject": "Therapeutic Advances in Neurological Disorders - TAN-26-MA-0034 has been unsubmitted from Therapeutic Advances in Neurological Disorders",
                 "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
               }
             },
@@ -17759,6 +17982,44 @@
             "threadId": "1a22322a67b81aef",
             "messageId": "1a22322a67b81aef",
             "subject": "Therapeutic Advances in Neurological Disorders  TAN-26-MA-0034",
+            "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T00:24:10.000Z",
+          "journal": "Therapeutic Advances in Neurological Disorders",
+          "eventType": "new_submission",
+          "manuscriptNumber": "TAN-26-MA-0034",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "1a239498c0f913d8",
+            "messageId": "1a239498c0f913d8",
+            "subject": "Therapeutic Advances in Neurological Disorders  TAN-26-MA-0034",
+            "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-04T08:58:13.000Z",
+          "journal": "Therapeutic Advances in Neurological Disorders",
+          "eventType": "sent_back",
+          "manuscriptNumber": "TAN-26-MA-0034",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-11T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The manuscript was unsubmitted and returned to the author for exceeding the word limit, requiring correction before resubmission.",
+          "source": {
+            "threadId": "1a240468722551b9",
+            "messageId": "1a240468722551b9",
+            "subject": "Therapeutic Advances in Neurological Disorders - TAN-26-MA-0034 has been unsubmitted from Therapeutic Advances in Neurological Disorders",
             "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
@@ -22062,7 +22323,7 @@
       "currentStatus": "Accepted (awaiting publication)",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
+      "doi": "10.1186/s13037-026-00524-9",
       "publicationLink": null,
       "authorAccounts": [
         "Sathish Muthu"
@@ -22074,7 +22335,7 @@
           "submittedDate": "2026-11-25T11:26:32.000Z",
           "outcome": "active",
           "status": "accepted",
-          "doi": null,
+          "doi": "10.1186/s13037-026-00524-9",
           "publicationLink": null,
           "statusHistory": [
             {
@@ -22127,6 +22388,19 @@
                 "messageId": "1a237ba4d768de34",
                 "subject": "Patient Safety in Surgery: Decision on your manuscript",
                 "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-04T12:55:00.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "Proofs are available and the author is asked to submit corrections within 2 working days",
+              "manuscriptNumber": "93974000-27cd-4d3d-89fa-e200d1564000",
+              "source": {
+                "threadId": "1a2411f51095eb35",
+                "messageId": "1a2411f51095eb35",
+                "subject": "Proofs for your article in Patient Safety in Surgery (10.1186/s13037-026-00524-9)",
+                "from": "proofeditor@springernature.com"
               }
             }
           ]
@@ -22212,10 +22486,27 @@
             "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-04T12:55:00.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": "93974000-27cd-4d3d-89fa-e200d1564000",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Proofs are available and the author is asked to submit corrections within 2 working days",
+          "source": {
+            "threadId": "1a2411f51095eb35",
+            "messageId": "1a2411f51095eb35",
+            "subject": "Proofs for your article in Patient Safety in Surgery (10.1186/s13037-026-00524-9)",
+            "from": "proofeditor@springernature.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-25T11:26:32.000Z",
-      "updatedAt": "2026-12-02T17:08:04.000Z"
+      "updatedAt": "2026-12-04T12:55:00.000Z"
     },
     {
       "id": "management-and-prevention-of-iatrogenic-ipsilateral-femoral-neck-fract",
@@ -26127,6 +26418,74 @@
       ],
       "createdAt": "2026-02-27T15:30:44.000Z",
       "updatedAt": "2026-03-26T00:50:09.000Z"
+    },
+    {
+      "id": "not-superior-is-not-the-same-as-no-difference-interpreting-the-radiofr",
+      "title": "Not superior is not the same as no difference: interpreting the radiofrequency microtenotomy versus heavy-slow resistance trial in refractory plantar fasciopathy",
+      "titleNormalized": "not superior is not the same as no difference interpreting the radiofrequency microtenotomy versus heavy slow resistance trial in refractory plantar fasciopathy",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Letter to the Editor – \"Not superior is not the same as no difference: interpreting the radiofrequency microtenotomy versus heavy-slow resistance trial in refractory plantar fasciopathy\"\" (0.98). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Sports Medicine - Open",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Sports Medicine - Open",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T09:40:33.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T09:40:33.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author is asked to approve the PDF of their submission, completing the submission process.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23b4701850d6a3",
+                "messageId": "1a23b4701850d6a3",
+                "subject": "Your PDF for your Sports Medicine - Open submission has been created",
+                "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T09:40:33.000Z",
+          "journal": "Sports Medicine - Open",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author is asked to approve the PDF of their submission, completing the submission process.",
+          "source": {
+            "threadId": "1a23b4701850d6a3",
+            "messageId": "1a23b4701850d6a3",
+            "subject": "Your PDF for your Sports Medicine - Open submission has been created",
+            "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T09:40:33.000Z",
+      "updatedAt": "2026-12-03T09:40:33.000Z"
     },
     {
       "id": "obesity-and-outcomes-after-minimally-invasive-lumbar-spine-surgery-a-s",
@@ -32822,7 +33181,7 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Journal of Orthopaedics and Traumatology",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -32830,7 +33189,8 @@
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Sathish Muthu"
+        "Sathish Muthu",
+        "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
       "submissions": [
         {
@@ -32856,6 +33216,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Journal of Orthopaedics and Traumatology",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T09:40:54.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T09:40:54.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author’s manuscript has been submitted and can be tracked via a Research Square dashboard.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23b473f36517b2",
+                "messageId": "1a23b473f36517b2",
+                "subject": "Track the status of your submission to Journal of Orthopaedics and Traumatology",
+                "from": "info@researchsquare.com"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -32875,10 +33259,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T09:40:54.000Z",
+          "journal": "Journal of Orthopaedics and Traumatology",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author’s manuscript has been submitted and can be tracked via a Research Square dashboard.",
+          "source": {
+            "threadId": "1a23b473f36517b2",
+            "messageId": "1a23b473f36517b2",
+            "subject": "Track the status of your submission to Journal of Orthopaedics and Traumatology",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-03T09:25:31.000Z",
-      "updatedAt": "2026-12-03T09:25:31.000Z"
+      "updatedAt": "2026-12-03T09:40:54.000Z"
     },
     {
       "id": "surgery-versus-botulinum-toxin-for-poststroke-spasticity-a-selected-po-2",
@@ -34961,6 +35362,43 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Patient Safety in Surgery",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-04T12:57:06.000Z",
+          "outcome": "active",
+          "status": "accepted",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-02T17:08:04.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The manuscript was accepted for publication in Patient Safety in Surgery.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a237baad368e632",
+                "messageId": "1a237baad368e632",
+                "subject": "Patient Safety in Surgery: Decision on \"The ongoing controversy around low-dose olanzapine for postoperative nausea: a critical commentary\"",
+                "from": "Patient Safety in Surgery <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-04T12:57:06.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The article was accepted for publication and the author is asked to complete publishing steps",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a241213ceea803a",
+                "messageId": "1a241213ceea803a",
+                "subject": "Patient Safety in Surgery: Next steps for publishing your article",
+                "from": "do-not-reply@springernature.com"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -34995,6 +35433,40 @@
             "messageId": "1a232c6ff4237977",
             "subject": "Track the status of your manuscript",
             "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-02T17:08:04.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": null,
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was accepted for publication in Patient Safety in Surgery.",
+          "source": {
+            "threadId": "1a237baad368e632",
+            "messageId": "1a237baad368e632",
+            "subject": "Patient Safety in Surgery: Decision on \"The ongoing controversy around low-dose olanzapine for postoperative nausea: a critical commentary\"",
+            "from": "Patient Safety in Surgery <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-04T12:57:06.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": null,
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The article was accepted for publication and the author is asked to complete publishing steps",
+          "source": {
+            "threadId": "1a241213ceea803a",
+            "messageId": "1a241213ceea803a",
+            "subject": "Patient Safety in Surgery: Next steps for publishing your article",
+            "from": "do-not-reply@springernature.com"
           },
           "needsReview": false
         },
