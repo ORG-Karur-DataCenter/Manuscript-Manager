@@ -1,6 +1,104 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-01T18:42:08.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Review needed for Indra J Das's journal: Manuscript ID WdrVQd",
+      "from": "\"Academia.edu\" <updates@academia-mail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-03T09:31:34.000Z",
+      "reason": "unrelated",
+      "subject": "Registration Welcome Notification for Sports Medicine - Open",
+      "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-06T11:54:01.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - Bill Gates calls AI \"replacement for human cognition\", warns US, China firms crossing \"dangerous\" thresholds",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-03T12:10:34.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "PLOS One: Invitation to handle manuscript [PONE-D-26-59972] - [EMID:d400e1854f2d77c6]",
+      "from": "PLOS ONE <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-03T14:08:36.000Z",
+      "reason": "unrelated",
+      "subject": "RE: Editorial Manager credentials",
+      "from": "Topics in Spinal Cord Injury Rehabilitation <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-03T19:38:17.000Z",
+      "reason": "unrelated",
+      "subject": "Regarding your recent preprint submission to Research Square",
+      "from": "info@researchsquare.com",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-03T19:39:04.000Z",
+      "reason": "unrelated",
+      "subject": "Abstract Notification - Global Spine Congress – Yokohama, June 9-12, 2027",
+      "from": "\"abstractgsc@oic.it\" <abstractgsc@oic.it>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-04T00:13:38.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Invitation to Review Manuscript No. 131591 for World Journal of Hepatology (Reviewer Code: 05395420)",
+      "from": "Baishideng_PeerReview <bpg.peer.review@service.wjgnet.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-04T03:41:37.000Z",
+      "reason": "unrelated",
+      "subject": "Welcome to Editorial Manager for Healthcare Analytics",
+      "from": "Healthcare Analytics <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-04T04:11:34.000Z",
+      "reason": "unrelated",
+      "subject": "RE: Phased Submission of Chapters – Textbook of Regenerative Orthopaedics (2‑Volume Set)",
+      "from": "\"Vishwakarma, Ravi\" <Ravi.Vishwakarma@wolterskluwer.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-04T04:55:04.000Z",
+      "reason": "unrelated",
+      "subject": "Reminder: A recommendation for Chondral or osteochondral?Defect depth, animal maturity and comparators in preclinical studies of 3D-bioprinted cartilage repair. Comment on Rodríguez-Cendal et al.",
+      "from": "Elsevier transfer your manuscript service <no-reply@submissions.elsevier.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-04T07:20:35.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "PLOS One: Invitation to handle manuscript [PONE-D-26-58673] - [EMID:82d176aabc9cc3d8]",
+      "from": "PLOS ONE <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-06T13:32:26.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "45th Oversea Orthopedic Meeting March 27 to April 3 2027 Dutch Caribbean Curaçao Island",
+      "from": "Jean-Louis ROUVILLAIN <jlrouvillain@jo-o.org>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-06T13:46:24.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Invitation to Review for IEEE Access Access-2026-59598",
+      "from": "IEEE Access <onbehalfof@manuscriptcentral.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-12-02T15:01:48.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Join me live November 12!",
@@ -2000,104 +2098,6 @@
       "reason": "unrelated",
       "subject": "SCOPE Study – Update from Clínica Portoazul Auna and IRB Submission",
       "from": "Maria Camila Pedraza Ciro <mc.pedrazaciromc@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T06:32:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Systems Biology and Applications Contents: 26 Nov 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T09:10:02.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Nature alert for 26th November 2026",
-      "from": "Nature <alerts@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T03:45:41.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Invitation to Review Manuscript No. 128167 for World Journal of Stem Cells (Reviewer Code: 05395420)",
-      "from": "Baishideng_PeerReview <bpg.peer.review@service.wjgnet.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T04:45:36.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "Reviewer Declines Assignment for JOIO-D-26-01575 - [EMID:ec8c0dfa9b15c7d6]",
-      "from": "JOIO Editorial Office <em@editorialmanager.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-24T03:14:18.000Z",
-      "reason": "unrelated",
-      "subject": "Re: SCOPE Study – Status update request and revised Data Collection Sheet (v2)",
-      "from": "Professor Jason Cheung <cheungjp@hku.hk>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-25T04:13:30.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Reminder: BMJ Open",
-      "from": "BMJ Open <onbehalfof@manuscriptcentral.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T01:38:48.000Z",
-      "reason": "unrelated",
-      "subject": "Giuseppe Filardo - new articles",
-      "from": "Google Scholar Alerts <scholaralerts-noreply@google.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T02:30:08.000Z",
-      "reason": "unrelated",
-      "subject": "Reminder — today: Class 18 · Journal club presentation by Dr Madhan Jeyaraman, 5:30 PM IST",
-      "from": "Agathisha AISRM <education@agathisha.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T02:32:28.000Z",
-      "reason": "unrelated",
-      "subject": "Fwd: SCOPE Study – Checking in on IRB submission and next steps",
-      "from": "\"Luke Kim 命醫\" <lukespinewalker@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T02:41:07.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Reminder: Invitation to review Manuscript IPMT-2026-ST-0312.R1 - Pain Management",
-      "from": "Pain Management <onbehalfof@manuscriptcentral.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T02:41:43.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Curr. Issues Mol. Biol., Volume 48, Issue 11 (November 2026) Table of Contents",
-      "from": "\"Publisher's Office\" <noreply@mdpi.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T06:02:44.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "Reviewer Declines Assignment for JOIO-D-26-01624 - [EMID:1ffb54052058e9e9]",
-      "from": "JOIO Editorial Office <em@editorialmanager.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T06:18:48.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Exploration of Musculoskeletal Diseases - Invitation to review EMD-2026-00049",
-      "from": "ARES System <review@aressystem.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T06:29:56.000Z",
-      "reason": "unrelated",
-      "subject": "Only 2 days left to vote – How to cast your vote in the IOA Elections 2026",
-      "from": "\"Prof. Arun Kumar Sharma\" <dashingorthopedician@270084863.mailchimpapp.com>",
       "account": "drsathishmuthu@gmail.com"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:52:39.886Z",
+  "generatedAt": "2026-12-06T19:34:09.285Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -3025,6 +3025,74 @@
       "createdAt": "2026-08-23T18:34:27.000Z",
       "updatedAt": "2026-08-23T18:34:27.000Z",
       "reviewReason": "\"Wolters Kluwer\" is a publisher, not a journal. No journal is recorded for it (a book chapter has none) — set it, or leave it."
+    },
+    {
+      "id": "artificial-intelligence-driven-surgical-planning-in-orthopaedics-a-nar",
+      "title": "Artificial Intelligence-Driven Surgical Planning in Orthopaedics: A Narrative Review",
+      "titleNormalized": "artificial intelligence driven surgical planning in orthopaedics a narrative review",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "International Journal of Computer Assisted Radiology and Surgery",
+      "currentManuscriptNumber": "CARS-D-26-01999",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "International Journal of Computer Assisted Radiology and Surgery",
+          "manuscriptNumber": "CARS-D-26-01999",
+          "submittedDate": "2026-12-03T21:05:30.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T21:05:30.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been submitted to the journal and the recipient is listed as a co-author.",
+              "manuscriptNumber": "CARS-D-26-01999",
+              "source": {
+                "threadId": "1a23dba067528503",
+                "messageId": "1a23dba067528503",
+                "subject": "CARS-D-26-01999 - Submission Notification to co-author - [EMID:bd1a515206ad33f9]",
+                "from": "IJCARS <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-03T21:05:30.000Z",
+          "journal": "International Journal of Computer Assisted Radiology and Surgery",
+          "eventType": "new_submission",
+          "manuscriptNumber": "CARS-D-26-01999",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been submitted to the journal and the recipient is listed as a co-author.",
+          "source": {
+            "threadId": "1a23dba067528503",
+            "messageId": "1a23dba067528503",
+            "subject": "CARS-D-26-01999 - Submission Notification to co-author - [EMID:bd1a515206ad33f9]",
+            "from": "IJCARS <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-03T21:05:30.000Z",
+      "updatedAt": "2026-12-03T21:05:30.000Z"
     },
     {
       "id": "autologous-peripheral-blood-derived-orthobiologics-apbos-in-regenerati",
@@ -8311,6 +8379,115 @@
       "updatedAt": "2026-11-28T17:10:29.000Z"
     },
     {
+      "id": "do-bibliometric-growth-curves-forecast-research-and-patenting-activity",
+      "title": "Do bibliometric growth curves forecast research and patenting activity in medical technology? A non-overlapping rolling-origin evaluation of 22 spine- technology series against a naive benchmark",
+      "titleNormalized": "do bibliometric growth curves forecast research and patenting activity in medical technology a non overlapping rolling origin evaluation of 22 spine technology series against a naive benchmark",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Can bibliometric growth curves forecast the uptake of medical technologies? Rolling-origin backtesting of 22 spine-technology series against a naive benchmark\" (0.84). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "BMC Medical Informatics and Decision Making",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-06T14:10:57.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-06T14:10:57.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was submitted and the author is provided a link to track its status.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a24bb191e596df1",
+                "messageId": "1a24bb191e596df1",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "BMC Medical Informatics and Decision Making",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-06T14:24:54.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-06T14:24:54.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author's manuscript was received and a tracking dashboard was provided for monitoring its progress.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a24bbe5991cab67",
+                "messageId": "1a24bbe5991cab67",
+                "subject": "Track the status of your submission to BMC Medical Informatics and Decision Making",
+                "from": "info@researchsquare.com"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-06T14:10:57.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was submitted and the author is provided a link to track its status.",
+          "source": {
+            "threadId": "1a24bb191e596df1",
+            "messageId": "1a24bb191e596df1",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-06T14:24:54.000Z",
+          "journal": "BMC Medical Informatics and Decision Making",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author's manuscript was received and a tracking dashboard was provided for monitoring its progress.",
+          "source": {
+            "threadId": "1a24bbe5991cab67",
+            "messageId": "1a24bbe5991cab67",
+            "subject": "Track the status of your submission to BMC Medical Informatics and Decision Making",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-06T14:24:54.000Z",
+      "updatedAt": "2026-12-06T14:24:54.000Z"
+    },
+    {
       "id": "does-a-longer-wait-for-total-knee-arthroplasty-worsen-postoperative-ou",
       "title": "Does a longer wait for total knee arthroplasty worsen postoperative outcomes? A systematic review with exploratory meta-analysis",
       "titleNormalized": "does a longer wait for total knee arthroplasty worsen postoperative outcomes a systematic review with exploratory meta analysis",
@@ -8416,6 +8593,19 @@
                 "subject": "Re: Knee Surgery & Related Research-Amendment required",
                 "from": "Springer Nature Submissions <paolo.aragones@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-04T02:16:49.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned to the author after technical check, requesting corrections within 2 days.",
+              "manuscriptNumber": "9a8b83a6-4e5e-4fe7-9ec7-23066c905f08",
+              "source": {
+                "threadId": "1a23b2bd4a3975d8",
+                "messageId": "1a23ed70a6ccce24",
+                "subject": "Re: Knee Surgery & Related Research-Amendment required",
+                "from": "Springer Nature Submissions <paolo.aragones@springernature.com>"
+              }
             }
           ]
         }
@@ -8490,6 +8680,27 @@
             "messageId": "1a23ba789569278e",
             "subject": "Track the status of your manuscript",
             "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-04T02:16:49.000Z",
+          "journal": "Knee Surgery & Related Research",
+          "eventType": "sent_back",
+          "manuscriptNumber": "9a8b83a6-4e5e-4fe7-9ec7-23066c905f08",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-06T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned to the author after technical check, requesting corrections within 2 days.",
+          "source": {
+            "threadId": "1a23b2bd4a3975d8",
+            "messageId": "1a23ed70a6ccce24",
+            "subject": "Re: Knee Surgery & Related Research-Amendment required",
+            "from": "Springer Nature Submissions <paolo.aragones@springernature.com>"
           },
           "needsReview": false
         },
@@ -18467,6 +18678,74 @@
       "updatedAt": "2026-03-05T20:50:26.000Z"
     },
     {
+      "id": "is-machine-learning-better-than-logistic-regression-for-predicting-pre",
+      "title": "Is machine learning better than logistic regression for predicting preeclampsia? A systematic review and meta-analysis of within-study comparisons",
+      "titleNormalized": "is machine learning better than logistic regression for predicting preeclampsia a systematic review and meta analysis of within study comparisons",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-04T03:41:29.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-04T03:41:29.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been submitted and the author can track its status via the provided link.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23ed5beb98daa7",
+                "messageId": "1a23f248d3dbada1",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-04T03:41:29.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been submitted and the author can track its status via the provided link.",
+          "source": {
+            "threadId": "1a23ed5beb98daa7",
+            "messageId": "1a23f248d3dbada1",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-04T03:41:29.000Z",
+      "updatedAt": "2026-12-04T03:41:29.000Z"
+    },
+    {
       "id": "is-morbid-obesity-a-risk-factor-or-simply-a-surgical-challenge-a-syste",
       "title": "Is Morbid Obesity a Risk Factor or Simply a Surgical Challenge? A Systematic Review and Meta-Analysis of Spine Surgery Outcomes",
       "titleNormalized": "is morbid obesity a risk factor or simply a surgical challenge a systematic review and meta analysis of spine surgery outcomes",
@@ -20904,17 +21183,17 @@
       "id": "kinematic-versus-mechanical-alignment-in-an-asian-cohort-reported-p-va",
       "title": "Kinematic versus mechanical alignment in an Asian cohort: reported P values that cannot be reproduced and limb alignment that did not differ. Matters arising from Neo et al.",
       "titleNormalized": "kinematic versus mechanical alignment in an asian cohort reported p values that cannot be reproduced and limb alignment that did not differ matters arising from neo et al",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": true,
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Knee Surgery & Related Research",
-      "currentManuscriptNumber": "490079c4-d422-4dfd-9449-cbf95f6fdc02",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-06T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -20940,6 +21219,19 @@
               "source": {
                 "threadId": "1a23a619e366e1b8",
                 "messageId": "1a23bbdfe6635fd5",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-04T03:26:26.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been submitted and the author can track its status via the provided link.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23ed5beb98daa7",
+                "messageId": "1a23f16c9f96c478",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
@@ -21039,10 +21331,27 @@
             "from": "Springer Nature Submissions <paolo.aragones@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-04T03:26:26.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been submitted and the author can track its status via the provided link.",
+          "source": {
+            "threadId": "1a23ed5beb98daa7",
+            "messageId": "1a23f16c9f96c478",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-03T11:50:36.000Z",
-      "updatedAt": "2026-12-04T02:50:41.000Z"
+      "updatedAt": "2026-12-04T03:26:26.000Z"
     },
     {
       "id": "kinematic-versus-mechanical-alignment-in-an-asian-cohort-reported-p-va-2",
@@ -28940,6 +29249,74 @@
       "updatedAt": "2026-12-03T11:22:03.000Z"
     },
     {
+      "id": "prehabilitation-before-elective-spine-surgery-and-postoperative-compli-2",
+      "title": "Prehabilitation before elective spine surgery and postoperative complications and length of hospital stay: a systematic review and meta- analysis of randomised and non-randomised studies",
+      "titleNormalized": "prehabilitation before elective spine surgery and postoperative complications and length of hospital stay a systematic review and meta analysis of randomised and non randomised studies",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Prehabilitation before elective spine surgery and postoperative complications and length of hospital stay: a systematic review and meta-analysis of randomised and non-randomised studie\" (1.00). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-04T02:15:24.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-04T02:15:24.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and the author received a submission acknowledgement.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23ed5beb98daa7",
+                "messageId": "1a23ed5beb98daa7",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-04T02:15:24.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and the author received a submission acknowledgement.",
+          "source": {
+            "threadId": "1a23ed5beb98daa7",
+            "messageId": "1a23ed5beb98daa7",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-04T02:15:24.000Z",
+      "updatedAt": "2026-12-04T02:15:24.000Z"
+    },
+    {
       "id": "preparation-of-bone-marrow-aspirate-concentrate-bmac-a-standardized-cl",
       "title": "Preparation of Bone Marrow Aspirate Concentrate (BMAC): A Standardized Clinical Protocol for Wound Regeneration",
       "titleNormalized": "preparation of bone marrow aspirate concentrate bmac a standardized clinical protocol for wound regeneration",
@@ -30708,6 +31085,74 @@
       ],
       "createdAt": "2026-12-03T14:34:36.000Z",
       "updatedAt": "2026-12-03T14:34:36.000Z"
+    },
+    {
+      "id": "risk-and-benefit-of-pharmacological-thromboprophylaxis-in-patients-und",
+      "title": "Risk and benefit of pharmacological thromboprophylaxis in patients undergoing thoracolumbar spine surgery ­ an international survey short title: Risk and benefit of spinal surgery thromboprophylaxis",
+      "titleNormalized": "risk and benefit of pharmacological thromboprophylaxis in patients undergoing thoracolumbar spine surgery an international survey short title risk and benefit of spinal surgery thromboprophylaxis",
+      "bucket": "revisions_pending",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": true,
+      "actionLabel": "Revision  requested",
+      "currentJournal": "Scientific Reports",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Revision requested",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Scientific Reports",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-04T10:27:55.000Z",
+          "outcome": "active",
+          "status": "revision_requested",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-04T10:27:55.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "The authors have been asked to revise the manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a24098a9545a1e8",
+                "messageId": "1a24098a9545a1e8",
+                "subject": "Scientific Reports: Decision on \"Risk and benefit of pharmacological thromboprophylaxis in patients undergoing thoracolumbar spine surgery ­ an international survey short title: Risk and benefit of spinal surgery thromboprophylaxis\"",
+                "from": "Scientific Reports <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-04T10:27:55.000Z",
+          "journal": "Scientific Reports",
+          "eventType": "revision_requested",
+          "manuscriptNumber": null,
+          "label": "Revision requested",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The authors have been asked to revise the manuscript.",
+          "source": {
+            "threadId": "1a24098a9545a1e8",
+            "messageId": "1a24098a9545a1e8",
+            "subject": "Scientific Reports: Decision on \"Risk and benefit of pharmacological thromboprophylaxis in patients undergoing thoracolumbar spine surgery ­ an international survey short title: Risk and benefit of spinal surgery thromboprophylaxis\"",
+            "from": "Scientific Reports <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-04T10:27:55.000Z",
+      "updatedAt": "2026-12-04T10:27:55.000Z"
     },
     {
       "id": "role-of-extracellular-matrix-remodeling-in-diabetic-wound-healing",
@@ -36004,8 +36449,8 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
-      "currentManuscriptNumber": null,
+      "currentJournal": "Scientometrics",
+      "currentManuscriptNumber": "846daecd-e5ed-42a6-a932-0be6839f4fe8",
       "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
@@ -36038,6 +36483,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Scientometrics",
+          "manuscriptNumber": "846daecd-e5ed-42a6-a932-0be6839f4fe8",
+          "submittedDate": "2026-12-03T11:26:30.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T11:26:30.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author opted in to post their manuscript as a preprint, and the service acknowledges the submission.",
+              "manuscriptNumber": "846daecd-e5ed-42a6-a932-0be6839f4fe8",
+              "source": {
+                "threadId": "1a23ba7ec39b51b1",
+                "messageId": "1a23ba7ec39b51b1",
+                "subject": "Preprint opt-in confirmation for Scientometrics",
+                "from": "noreply@springernature.com"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -36057,10 +36526,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T11:26:30.000Z",
+          "journal": "Scientometrics",
+          "eventType": "new_submission",
+          "manuscriptNumber": "846daecd-e5ed-42a6-a932-0be6839f4fe8",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author opted in to post their manuscript as a preprint, and the service acknowledges the submission.",
+          "source": {
+            "threadId": "1a23ba7ec39b51b1",
+            "messageId": "1a23ba7ec39b51b1",
+            "subject": "Preprint opt-in confirmation for Scientometrics",
+            "from": "noreply@springernature.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-03T11:14:05.000Z",
-      "updatedAt": "2026-12-03T11:14:05.000Z"
+      "updatedAt": "2026-12-03T11:26:30.000Z"
     },
     {
       "id": "translational-advances-in-musculoskeletal-gene-therapy-perspectives-fr",
