@@ -1,6 +1,90 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-02T05:51:44.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01199 - [EMID:e465448e51703acc]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:47.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01566 - [EMID:91e4a0025c2715b3]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:53:54.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "JOIO - Weekly Overview Of Your Assignments (Sathish Muthu) - [EMID:c4d35e966679bdae]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-03T07:42:41.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "PLOS One: Request to handle manuscript PONE-D-25-54721R1 - [EMID:9d16ed221c2d6288]",
+      "from": "PLOS ONE <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-03T08:49:15.000Z",
+      "reason": "unrelated",
+      "subject": "A recommendation for Do bibliometric forecasts of medical technologies beat a naive benchmark? Rolling-origin backtesting of 22 spine-technology series and proposed minimum reporting items",
+      "from": "Elsevier transfer your manuscript service <no-reply@submissions.elsevier.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T03:02:44.000Z",
+      "reason": "unrelated",
+      "subject": "Springer Nature reprint offer for your article",
+      "from": "no-reply@email.copyright.com",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T03:19:33.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "PLOS One: Invitation to handle manuscript [PONE-D-26-60649] - [EMID:500e1ebd19792fb5]",
+      "from": "PLOS ONE <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T04:56:35.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Manuscript JOIO-D-25-01971  for review",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T05:04:27.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Request for Peer Review Certificates",
+      "from": "Aryan Aarabi <aryan.aarabi2019@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T06:07:36.000Z",
+      "reason": "unrelated",
+      "subject": "Remote Research Collaboration | orthopaedic research and clinical AI",
+      "from": "officialnoumanali@gmail.com",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T07:42:48.000Z",
+      "reason": "unrelated",
+      "subject": "Journal recommendations for Extent of tumour removal, vertebral level and denosumab use in giant cell tumour of the cervical spine: a systematic review with individual patient data synthesis",
+      "from": "Springer Nature <do-not-reply@springernature.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T10:04:50.000Z",
+      "reason": "unrelated",
+      "subject": "Transfer Not Completed",
+      "from": "Springer Nature <do-not-reply@springernature.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-12-02T19:08:27.000Z",
       "reason": "unrelated",
       "subject": "Re: Inviting you to please contribute a chapter",
@@ -2014,90 +2098,6 @@
       "reason": "forwarded_between_us",
       "subject": "Fwd: Your submission",
       "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-25T07:14:58.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "PLOS One: Invitation to handle manuscript [PONE-D-26-55475] - [EMID:7db98e59c7908430]",
-      "from": "PLOS ONE <em@editorialmanager.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T23:21:17.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Review Invitation Reminder: Health Informatics Journal - HIJ-26-0730",
-      "from": "Health Informatics Journal <onbehalfof@manuscriptcentral.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T00:18:04.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: SCOPE Study – Following up on IRB approval",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T00:24:52.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: SCOPE Study – Update from Clínica Portoazul Auna and IRB Submission",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T02:29:05.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Is this article of interest to you (ID 2038441)?",
-      "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T10:08:25.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Sharun Khan published a chapter",
-      "from": "ResearchGate <no-reply@researchgatemail.net>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T15:05:35.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Explore the September Issue of Innovations",
-      "from": "Innovations Journal on behalf of Arthrex <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T15:06:01.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Explore the September Issue of Innovations",
-      "from": "Innovations Journal on behalf of Arthrex <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-23T05:34:10.000Z",
-      "reason": "unrelated",
-      "subject": "RE: Phased Submission of Chapters – Textbook of Regenerative Orthopaedics (2‑Volume Set)",
-      "from": "\"Vishwakarma, Ravi\" <Ravi.Vishwakarma@wolterskluwer.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-25T19:43:05.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Reminder: Science Progress",
-      "from": "Science Progress <onbehalfof@manuscriptcentral.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T03:42:37.000Z",
-      "reason": "unrelated",
-      "subject": "Re: SCOPE Study – Checking in on IRB submission and next steps",
-      "from": "Win Boonsirikamchai <winbas23@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T06:27:45.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "Reviewer Declines Assignment for JOIO-D-26-01199 - [EMID:c4effd5fc056d6d4]",
-      "from": "JOIO Editorial Office <em@editorialmanager.com>",
       "account": "drsathishmuthu@gmail.com"
     }
   ]

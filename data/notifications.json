@@ -1341,7 +1341,8 @@
     "large-language-models-for-parents-of-children-with-flexible-flatfoot-w": {
       "number": 43,
       "title": "Amendment due today — Large language models for parents of children with flexible flatfoot:…",
-      "due": "2026-12-07T18:29:59.999Z"
+      "due": "2026-12-07T18:29:59.999Z",
+      "closed": true
     },
     "surgical-decision-making-in-ankylosed-and-ossified-spinal-disorders-a-": {
       "number": 44,
@@ -1351,14 +1352,19 @@
     },
     "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-": {
       "number": 45,
-      "title": "Amendment 1 day overdue — A risk calculator for severe complications after hip fracture surgery…",
-      "due": "2026-12-06T18:29:59.999Z"
+      "title": "Amendment 7 days left — A risk calculator for severe complications after hip fracture surgery…",
+      "due": "2026-12-14T18:29:59.999Z"
     },
     "kinematic-versus-mechanical-alignment-in-an-asian-cohort-reported-p-va": {
       "number": 46,
       "title": "Amendment due today — Kinematic versus mechanical alignment in an Asian cohort: reported P…",
       "due": "2026-12-06T18:29:59.999Z",
       "closed": true
+    },
+    "when-cervical-arthroplasty-ossifies-does-severe-heterotopic-ossificati": {
+      "number": 47,
+      "title": "Amendment 7 days left — When Cervical Arthroplasty Ossifies: Does Severe Heterotopic Ossifica…",
+      "due": "2026-12-14T18:29:59.999Z"
     }
   }
 }
