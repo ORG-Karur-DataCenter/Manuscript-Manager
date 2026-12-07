@@ -1,0 +1,99 @@
+# Searches Dr Sathish's inbox FOR the main tracker (DHIBIN-VIKASH/Manuscript-Manager).
+#
+# His Gmail token lives only in THIS repository's Actions secrets. Every hour
+# this searches his inbox card by card for the main tracker's active cards and
+# commits the findings to data/linked-search.json here; the main tracker reads
+# that file back after its own syncs. The token never leaves this repository.
+#
+# SAFETY: the search code is a frozen, reviewed copy vendored in this
+# repository under scripts/linked-search/ (see its PROVENANCE.md). The main
+# tracker is checked out ONLY for its JSON data and config — read-only, with
+# persist-credentials:false, and NO `npm install` or script of its own is ever
+# run from it. So the token is only ever handed to code reviewed and pinned
+# here, never to code fetched from another repository at run time.
+name: Search Sathish's inbox for the main tracker
+
+on:
+  schedule:
+    # At :47, half an hour after both trackers' :17 syncs, so the main
+    # tracker's next sync picks the findings up.
+    - cron: "47 * * * *"
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: "Commit & publish data/linked-search.json. Leave false to only upload it as an artifact for inspection."
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+# Same group as this repository's sync: both commit to this branch, so they
+# must not run at once.
+concurrency:
+  group: sync-manuscripts
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      # The main tracker, for its cards and config ONLY. Public; read-only;
+      # its credentials are not persisted and none of its code is executed.
+      - uses: actions/checkout@v4
+        with:
+          repository: DHIBIN-VIKASH/Manuscript-Manager
+          ref: claude/manuscript-tracking-app-jhj4p7
+          path: main-tracker
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      # Install THIS repository's reviewed dependencies only — never the main
+      # tracker's.
+      - run: npm install --omit=dev
+
+      - name: Search his inbox for the main tracker's active cards
+        env:
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+          GMAIL_REFRESH_TOKEN_SATHISH: ${{ secrets.GMAIL_REFRESH_TOKEN_SATHISH }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CLASSIFIER_PROVIDERS: groq,gemini-3.7-flash
+          GMAIL_PACING_MS: "400"
+          GMAIL_MAX_ATTEMPTS: "9"
+        run: node scripts/linked-search/search-for-linked.mjs main-tracker data/linked-search.json
+
+      # Always keep the result as an artifact so a run (especially a manual
+      # commit=false run) can be inspected before anything is published.
+      - name: Upload findings as an artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: linked-search
+          path: data/linked-search.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Commit the findings
+        if: github.event_name == 'schedule' || inputs.commit
+        run: |
+          git config user.name "manuscript-tracker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/linked-search.json
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Inbox search for the main tracker $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase --autostash origin "$GITHUB_REF_NAME" || exit 1
+            sleep $((attempt * 3))
+          done
+          exit 1
