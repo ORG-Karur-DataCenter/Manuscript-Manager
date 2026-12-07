@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:34:09.285Z",
+  "generatedAt": "2026-12-07T02:06:54.314Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -2797,7 +2797,7 @@
       "needsReview": false,
       "needsActionReason": null,
       "actionFlag": true,
-      "actionLabel": "Revision  requested",
+      "actionLabel": "Revision 1 requested",
       "currentJournal": "Frontiers in Surgery",
       "currentManuscriptNumber": "1970299",
       "currentStatus": "Revision requested",
@@ -2880,6 +2880,19 @@
                 "subject": "Review response deadline extended (ID 1970299) ",
                 "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>"
               }
+            },
+            {
+              "timestamp": "2026-12-02T18:51:38.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": 1,
+              "note": "The deadline for the author to respond to reviewers has been extended to 9 December 2026.",
+              "manuscriptNumber": "1970299",
+              "source": {
+                "threadId": "1a238191d7eb5bc7",
+                "messageId": "1a238191d7eb5bc7",
+                "subject": "Review response deadline extended (ID 1970299) ",
+                "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>"
+              }
             }
           ]
         }
@@ -2954,11 +2967,32 @@
             "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-02T18:51:38.000Z",
+          "journal": "Frontiers in Surgery",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "1970299",
+          "label": "Revision requested",
+          "revisionRound": 1,
+          "deadline": {
+            "due": "2026-12-09T18:29:59.999Z",
+            "source": "stated",
+            "basis": "09 December 2026"
+          },
+          "note": "The deadline for the author to respond to reviewers has been extended to 9 December 2026.",
+          "source": {
+            "threadId": "1a238191d7eb5bc7",
+            "messageId": "1a238191d7eb5bc7",
+            "subject": "Review response deadline extended (ID 1970299) ",
+            "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-17T11:01:11.000Z",
-      "updatedAt": "2026-11-25T18:49:31.000Z",
-      "deadline": "2026-12-02T18:29:59.999Z",
+      "updatedAt": "2026-12-02T18:51:38.000Z",
+      "deadline": "2026-12-09T18:29:59.999Z",
       "deadlineSource": "stated"
     },
     {
@@ -8314,15 +8348,15 @@
       "id": "do-bibliometric-forecasts-of-medical-technologies-beat-a-naive-benchma",
       "title": "Do bibliometric forecasts of medical technologies beat a naive benchmark? Rolling-origin backtesting of 22 spine-technology series and proposed minimum reporting items",
       "titleNormalized": "do bibliometric forecasts of medical technologies beat a naive benchmark rolling origin backtesting of 22 spine technology series and proposed minimum reporting items",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Journal of Clinical Epidemiology",
       "currentManuscriptNumber": "JCEPI-D-26-02301",
-      "currentStatus": "Submitted",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -8335,8 +8369,8 @@
           "journal": "Journal of Clinical Epidemiology",
           "manuscriptNumber": "JCEPI-D-26-02301",
           "submittedDate": "2026-11-28T17:10:29.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -8351,6 +8385,19 @@
                 "messageId": "1a22323112802bb7",
                 "subject": "Confirming handling editor for submission to Journal of Clinical Epidemiology",
                 "from": "Journal of Clinical Epidemiology <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-03T08:49:35.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected.",
+              "manuscriptNumber": "JCEPI-D-26-02301",
+              "source": {
+                "threadId": "1a23b1845560a4c3",
+                "messageId": "1a23b1845560a4c3",
+                "subject": "Decision on submission to Journal of Clinical Epidemiology",
+                "from": "Anneke Germeraad-Uriot <em@editorialmanager.com>"
               }
             }
           ]
@@ -8373,10 +8420,27 @@
             "from": "Journal of Clinical Epidemiology <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T08:49:35.000Z",
+          "journal": "Journal of Clinical Epidemiology",
+          "eventType": "rejected",
+          "manuscriptNumber": "JCEPI-D-26-02301",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected.",
+          "source": {
+            "threadId": "1a23b1845560a4c3",
+            "messageId": "1a23b1845560a4c3",
+            "subject": "Decision on submission to Journal of Clinical Epidemiology",
+            "from": "Anneke Germeraad-Uriot <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-28T17:10:29.000Z",
-      "updatedAt": "2026-11-28T17:10:29.000Z"
+      "updatedAt": "2026-12-03T08:49:35.000Z"
     },
     {
       "id": "do-bibliometric-growth-curves-forecast-research-and-patenting-activity",
@@ -9593,6 +9657,19 @@
                 "subject": "Clinical Spine Surgery Decision CSS-26-378R2",
                 "from": "Clinical Spine Surgery <em@editorialmanager.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-06T22:54:32.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The manuscript has been accepted for publication but is on hold pending authorship verification.",
+              "manuscriptNumber": "CSS-26-378R2",
+              "source": {
+                "threadId": "1a24d90ea98f02c0",
+                "messageId": "1a24d90ea98f02c0",
+                "subject": "Missing Authorship Verification Pending Acceptance-CSS-26-378R2 - [EMID:1c34b3388de9af19]",
+                "from": "Samantha Porter <em@editorialmanager.com>"
+              }
             }
           ]
         }
@@ -9833,10 +9910,27 @@
             "from": "Clinical Spine Surgery <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-06T22:54:32.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": "CSS-26-378R2",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been accepted for publication but is on hold pending authorship verification.",
+          "source": {
+            "threadId": "1a24d90ea98f02c0",
+            "messageId": "1a24d90ea98f02c0",
+            "subject": "Missing Authorship Verification Pending Acceptance-CSS-26-378R2 - [EMID:1c34b3388de9af19]",
+            "from": "Samantha Porter <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-06-21T16:30:33.000Z",
-      "updatedAt": "2026-12-03T17:43:32.000Z",
+      "updatedAt": "2026-12-06T22:54:32.000Z",
       "deadline": null,
       "deadlineSource": null
     },
@@ -11874,9 +11968,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "BMJ Global Health",
-      "currentManuscriptNumber": "bmjgh-2026-027600",
-      "currentStatus": "Submitted",
+      "currentJournal": "BMJ Open",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Transferred to another journal",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -11889,7 +11983,7 @@
           "journal": "BMJ Global Health",
           "manuscriptNumber": "bmjgh-2026-027600",
           "submittedDate": "2026-11-30T18:38:23.000Z",
-          "outcome": "active",
+          "outcome": "transferred",
           "status": "new_submission",
           "doi": null,
           "publicationLink": null,
@@ -11905,6 +11999,30 @@
                 "messageId": "1a22dc04071aa544",
                 "subject": "BMJ Global Health - Manuscript ID bmjgh-2026-027600",
                 "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "BMJ Open",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-03T08:47:23.000Z",
+          "outcome": "active",
+          "status": "transferred",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-03T08:47:23.000Z",
+              "eventType": "transferred",
+              "revisionRound": null,
+              "note": "The manuscript has been transferred to BMJ Open and is awaiting the author's completion of the transfer.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23b164031a7b04",
+                "messageId": "1a23b164031a7b04",
+                "subject": "Complete the transfer of your manuscript to BMJ Open",
+                "from": "BMJ Open <onbehalfof@manuscriptcentral.com>"
               }
             }
           ]
@@ -11927,10 +12045,27 @@
             "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T08:47:23.000Z",
+          "journal": "BMJ Open",
+          "eventType": "transferred",
+          "manuscriptNumber": null,
+          "label": "Transferred to another journal",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been transferred to BMJ Open and is awaiting the author's completion of the transfer.",
+          "source": {
+            "threadId": "1a23b164031a7b04",
+            "messageId": "1a23b164031a7b04",
+            "subject": "Complete the transfer of your manuscript to BMJ Open",
+            "from": "BMJ Open <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-30T18:38:23.000Z",
-      "updatedAt": "2026-11-30T18:38:23.000Z"
+      "updatedAt": "2026-12-03T08:47:23.000Z"
     },
     {
       "id": "exosomal-biomarkers-paving-the-way-for-precision-diagnosis-in-orthoped",
@@ -12786,14 +12921,14 @@
       "title": "Fibular intramedullary nailing versus plate fixation for ankle fractures stratified by patient risk and nail design: a systematic review and meta-analysis",
       "titleNormalized": "fibular intramedullary nailing versus plate fixation for ankle fractures stratified by patient risk and nail design a systematic review and meta analysis",
       "bucket": "in_review",
-      "needsReview": false,
+      "needsReview": true,
       "reviewReason": null,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Foot and Ankle Surgery",
       "currentManuscriptNumber": "FAS-D-26-00801",
-      "currentStatus": "Submitted",
+      "currentStatus": "Under review",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -12807,7 +12942,7 @@
           "manuscriptNumber": "FAS-D-26-00801",
           "submittedDate": "2026-11-23T15:22:34.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -12887,6 +13022,19 @@
                 "messageId": "1a237c3d2e4de258",
                 "subject": "Editor handles FAS-D-26-00801",
                 "from": "Foot and Ankle Surgery <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-03T04:59:19.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "The manuscript is currently under peer review.",
+              "manuscriptNumber": "FAS-D-26-00801",
+              "source": {
+                "threadId": "1a23a45778748acd",
+                "messageId": "1a23a45778748acd",
+                "subject": "Track the status of your submission to Foot and Ankle Surgery",
+                "from": "Track your Elsevier submission <no-reply@submissions.elsevier.com>"
               }
             }
           ]
@@ -13002,10 +13150,27 @@
             "from": "Foot and Ankle Surgery <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T04:59:19.000Z",
+          "journal": "Foot and Ankle Surgery",
+          "eventType": "under_review",
+          "manuscriptNumber": "FAS-D-26-00801",
+          "label": "Under review",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript is currently under peer review.",
+          "source": {
+            "threadId": "1a23a45778748acd",
+            "messageId": "1a23a45778748acd",
+            "subject": "Track the status of your submission to Foot and Ankle Surgery",
+            "from": "Track your Elsevier submission <no-reply@submissions.elsevier.com>"
+          },
+          "needsReview": true
         }
       ],
       "createdAt": "2026-11-23T15:22:34.000Z",
-      "updatedAt": "2026-12-02T17:18:29.000Z"
+      "updatedAt": "2026-12-03T04:59:19.000Z"
     },
     {
       "id": "filgotinib-jyseleca-in-orthopaedic-rheumatological-conditions-a-narrat",
@@ -17854,7 +18019,7 @@
           "manuscriptNumber": "a6b1072b-d815-479a-a74d-997270242ac5",
           "submittedDate": "2026-12-02T13:11:59.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -17882,6 +18047,19 @@
                 "messageId": "1a236e22437bba18",
                 "subject": "Your manuscript has been opted in to In Review",
                 "from": "noreply@springernature.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-03T03:55:56.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned to the author after technical check, requesting revisions within 2 days.",
+              "manuscriptNumber": "a6b1072b-d815-479a-a74d-997270242ac5",
+              "source": {
+                "threadId": "1a23a0b6d55a1785",
+                "messageId": "1a23a0b6d55a1785",
+                "subject": "Re: International Journal for Equity in Health-Amendment required",
+                "from": "Springer Nature Submissions <dishankar.divakar@springernature.com>"
               }
             }
           ]
@@ -17936,6 +18114,27 @@
             "messageId": "1a236e22437bba18",
             "subject": "Your manuscript has been opted in to In Review",
             "from": "noreply@springernature.com"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-03T03:55:56.000Z",
+          "journal": "International Journal for Equity in Health",
+          "eventType": "sent_back",
+          "manuscriptNumber": "a6b1072b-d815-479a-a74d-997270242ac5",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-05T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned to the author after technical check, requesting revisions within 2 days.",
+          "source": {
+            "threadId": "1a23a0b6d55a1785",
+            "messageId": "1a23a0b6d55a1785",
+            "subject": "Re: International Journal for Equity in Health-Amendment required",
+            "from": "Springer Nature Submissions <dishankar.divakar@springernature.com>"
           },
           "needsReview": false
         },
@@ -22816,6 +23015,74 @@
       ],
       "createdAt": "2026-11-25T11:26:32.000Z",
       "updatedAt": "2026-12-04T12:55:00.000Z"
+    },
+    {
+      "id": "lumbar-synovial-chondromatosis-masquerading-as-a-facet-joint-cyst-a-ca",
+      "title": "Lumbar Synovial Chondromatosis Masquerading as a Facet Joint Cyst: A Case Report and Review of the Literature",
+      "titleNormalized": "lumbar synovial chondromatosis masquerading as a facet joint cyst a case report and review of the literature",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Cureus Journal of Medical Science",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Cureus Journal of Medical Science",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-02T18:42:40.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-02T18:42:40.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "You have been listed as a co‑author of a manuscript submitted to Cureus and are asked to confirm or reject authorship.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a23810e2259a995",
+                "messageId": "1a23810e2259a995",
+                "subject": "Dr. Muthu, you've been listed as co-author of an article manuscript submitted to Cureus.",
+                "from": "Cureus <no-reply@cureus.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-02T18:42:40.000Z",
+          "journal": "Cureus Journal of Medical Science",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "You have been listed as a co‑author of a manuscript submitted to Cureus and are asked to confirm or reject authorship.",
+          "source": {
+            "threadId": "1a23810e2259a995",
+            "messageId": "1a23810e2259a995",
+            "subject": "Dr. Muthu, you've been listed as co-author of an article manuscript submitted to Cureus.",
+            "from": "Cureus <no-reply@cureus.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-02T18:42:40.000Z",
+      "updatedAt": "2026-12-02T18:42:40.000Z"
     },
     {
       "id": "management-and-prevention-of-iatrogenic-ipsilateral-femoral-neck-fract",

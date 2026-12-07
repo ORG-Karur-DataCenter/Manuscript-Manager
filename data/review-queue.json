@@ -1,6 +1,25 @@
 {
   "review": [
     {
+      "timestamp": "2026-12-03T04:59:19.000Z",
+      "reason": "The subject says \"Springer's tracking link, sent once on receipt\" (new_submission), but it was read as under_review. One of the two is wrong.",
+      "relevant": true,
+      "eventType": "under_review",
+      "title": "Fibular intramedullary nailing versus plate fixation for ankle fractures stratified by patient risk and nail design: a systematic review and meta-analysis",
+      "journal": "Foot and Ankle Surgery",
+      "subject": "Track the status of your submission to Foot and Ankle Surgery",
+      "from": "Track your Elsevier submission <no-reply@submissions.elsevier.com>",
+      "account": "drsathishmuthu@gmail.com",
+      "meta": {
+        "primaryProvider": "groq",
+        "primaryModel": "openai/gpt-oss-120b",
+        "primaryConfidence": "high",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off"
+      }
+    },
+    {
       "timestamp": "2026-11-30T09:10:41.000Z",
       "reason": "unverified medium-confidence call (second opinion switched off to save quota)",
       "relevant": true,
