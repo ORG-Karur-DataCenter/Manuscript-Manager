@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:04:29.380Z",
+  "generatedAt": "2026-12-08T02:32:27.809Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -785,17 +785,17 @@
       "id": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
       "title": "A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
       "titleNormalized": "a risk calculator for severe complications after hip fracture surgery needs more events preoperative predictors and validation before clinical use",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": true,
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Patient Safety in Surgery",
-      "currentManuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-14T18:29:59.999Z",
-      "deadlineSource": "assumed",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -821,6 +821,19 @@
               "source": {
                 "threadId": "1a23a619e366e1b8",
                 "messageId": "1a23bbf9c6c69d38",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-07T13:28:20.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been received and the submission is acknowledged.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a250b0eb351dc07",
+                "messageId": "1a250b0eb351dc07",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
@@ -954,10 +967,27 @@
             "from": "\"Sneha.anand\" <sneha.anand@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T13:28:20.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been received and the submission is acknowledged.",
+          "source": {
+            "threadId": "1a250b0eb351dc07",
+            "messageId": "1a250b0eb351dc07",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-03T11:52:22.000Z",
-      "updatedAt": "2026-12-07T05:09:25.000Z"
+      "updatedAt": "2026-12-07T13:28:20.000Z"
     },
     {
       "id": "access-surgeon-versus-spine-surgeon-exposure-in-anterior-lumbar-interb",
@@ -5395,7 +5425,7 @@
       "actionLabel": null,
       "currentJournal": "Global Spine Journal",
       "currentManuscriptNumber": "GSJ-26-2291",
-      "currentStatus": "Submitted",
+      "currentStatus": "Accepted (awaiting publication)",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -5409,7 +5439,7 @@
           "manuscriptNumber": "GSJ-26-2291",
           "submittedDate": "2026-10-29T16:42:18.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "accepted",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -5423,6 +5453,32 @@
                 "threadId": "1a1888a7b601dc7a",
                 "messageId": "1a1888a7b601dc7a",
                 "subject": "Global Spine Journal  GSJ-26-2291",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-07T15:38:26.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The journal informs the author that the manuscript will be processed this week after the authors' response",
+              "manuscriptNumber": "GSJ-26-2291",
+              "source": {
+                "threadId": "1a1888a7b601dc7a",
+                "messageId": "1a251282e9b842a9",
+                "subject": "Re: Global Spine Journal GSJ-26-2291 – Status enquiry",
+                "from": "Danielle Lieberman <daniellel@seattlesciencefoundation.org>"
+              }
+            },
+            {
+              "timestamp": "2026-12-07T21:13:43.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "Your manuscript was accepted and you will receive proofs in about 25 business days.",
+              "manuscriptNumber": "GSJ-26-2291",
+              "source": {
+                "threadId": "1a2525afa34911e7",
+                "messageId": "1a2525afa34911e7",
+                "subject": "Global Spine Journal - Next steps for your article",
                 "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
               }
             }
@@ -5446,10 +5502,44 @@
             "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T15:38:26.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "other",
+          "manuscriptNumber": "GSJ-26-2291",
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal informs the author that the manuscript will be processed this week after the authors' response",
+          "source": {
+            "threadId": "1a1888a7b601dc7a",
+            "messageId": "1a251282e9b842a9",
+            "subject": "Re: Global Spine Journal GSJ-26-2291 – Status enquiry",
+            "from": "Danielle Lieberman <daniellel@seattlesciencefoundation.org>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T21:13:43.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "accepted",
+          "manuscriptNumber": "GSJ-26-2291",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Your manuscript was accepted and you will receive proofs in about 25 business days.",
+          "source": {
+            "threadId": "1a2525afa34911e7",
+            "messageId": "1a2525afa34911e7",
+            "subject": "Global Spine Journal - Next steps for your article",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-10-29T16:42:18.000Z",
-      "updatedAt": "2026-10-29T16:42:18.000Z"
+      "updatedAt": "2026-12-07T21:13:43.000Z"
     },
     {
       "id": "comparative-efficacy-and-safety-of-osteobiologics-in-posterior-lumbar-",
@@ -8083,6 +8173,74 @@
       ],
       "createdAt": "2026-06-10T19:03:40.000Z",
       "updatedAt": "2026-07-17T09:09:56.000Z"
+    },
+    {
+      "id": "diagnostic-accuracy-of-intraoperative-neurophysiological-monitoring-in",
+      "title": "Diagnostic Accuracy of Intraoperative Neurophysiological Monitoring in Spine Surgery: An Umbrella Review and Study-Level Reanalysis",
+      "titleNormalized": "diagnostic accuracy of intraoperative neurophysiological monitoring in spine surgery an umbrella review and study level reanalysis",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "European Spine Journal",
+      "currentManuscriptNumber": "48e83c41-b808-426d-9cf4-b539c0c62259",
+      "currentStatus": "Under review",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "European Spine Journal",
+          "manuscriptNumber": "48e83c41-b808-426d-9cf4-b539c0c62259",
+          "submittedDate": "2026-12-07T12:09:09.000Z",
+          "outcome": "active",
+          "status": "under_review",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-07T12:09:09.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "The manuscript is currently with the editor for initial evaluation and will be assigned for review or a decision will be made.",
+              "manuscriptNumber": "48e83c41-b808-426d-9cf4-b539c0c62259",
+              "source": {
+                "threadId": "1a1b416e4bcf769e",
+                "messageId": "1a250686ad71e101",
+                "subject": "Re: European Spine Journal-Amendment required",
+                "from": "\"Kavinaya.palraj\" <kavinaya.palraj@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-07T12:09:09.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "under_review",
+          "manuscriptNumber": "48e83c41-b808-426d-9cf4-b539c0c62259",
+          "label": "Under review",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript is currently with the editor for initial evaluation and will be assigned for review or a decision will be made.",
+          "source": {
+            "threadId": "1a1b416e4bcf769e",
+            "messageId": "1a250686ad71e101",
+            "subject": "Re: European Spine Journal-Amendment required",
+            "from": "\"Kavinaya.palraj\" <kavinaya.palraj@springernature.com>"
+          },
+          "needsReview": true
+        }
+      ],
+      "createdAt": "2026-12-07T12:09:09.000Z",
+      "updatedAt": "2026-12-07T12:09:09.000Z"
     },
     {
       "id": "dickkopf-1-in-rheumatoid-arthritis-mechanistic-insights-imaging-associ",
@@ -19030,9 +19188,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentJournal": "SN Comprehensive Clinical Medicine",
+      "currentManuscriptNumber": "085aa0b5-6ce7-47d3-8a88-8447a9b4e658",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -19064,6 +19222,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "SN Comprehensive Clinical Medicine",
+          "manuscriptNumber": "085aa0b5-6ce7-47d3-8a88-8447a9b4e658",
+          "submittedDate": "2026-12-07T16:21:41.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-07T16:21:41.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected for publication in SN Comprehensive Clinical Medicine.",
+              "manuscriptNumber": "085aa0b5-6ce7-47d3-8a88-8447a9b4e658",
+              "source": {
+                "threadId": "1a2514fa1099999a",
+                "messageId": "1a2514fa1099999a",
+                "subject": "Decision on your submission to SN Comprehensive Clinical Medicine",
+                "from": "SN Comprehensive Clinical Medicine <mariafe.delaserna@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -19083,10 +19265,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T16:21:41.000Z",
+          "journal": "SN Comprehensive Clinical Medicine",
+          "eventType": "rejected",
+          "manuscriptNumber": "085aa0b5-6ce7-47d3-8a88-8447a9b4e658",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected for publication in SN Comprehensive Clinical Medicine.",
+          "source": {
+            "threadId": "1a2514fa1099999a",
+            "messageId": "1a2514fa1099999a",
+            "subject": "Decision on your submission to SN Comprehensive Clinical Medicine",
+            "from": "SN Comprehensive Clinical Medicine <mariafe.delaserna@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-04T03:41:29.000Z",
-      "updatedAt": "2026-12-04T03:41:29.000Z"
+      "updatedAt": "2026-12-07T16:21:41.000Z"
     },
     {
       "id": "is-morbid-obesity-a-risk-factor-or-simply-a-surgical-challenge-a-syste",
@@ -32614,10 +32813,10 @@
       "title": "Should spinal Ewing's sarcoma be managed differently from extremity disease? A systematic review of outcomes and treatment limitations",
       "titleNormalized": "should spinal ewing s sarcoma be managed differently from extremity disease a systematic review of outcomes and treatment limitations",
       "bucket": "in_review",
-      "needsReview": false,
+      "needsReview": true,
       "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "European Spine Journal",
       "currentManuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67 v2.0",
       "currentStatus": "In review",
@@ -32758,10 +32957,10 @@
         },
         {
           "journal": "European Spine Journal",
-          "manuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67 v2.0",
+          "manuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67",
           "submittedDate": "2026-08-05T17:45:00.000Z",
           "outcome": "active",
-          "status": "sent_back",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -32796,6 +32995,19 @@
               "source": {
                 "messageId": "esj-ewing-amendment-2026-08-10",
                 "account": "drsathishmuthu@gmail.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-07T12:07:28.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "One review has been submitted and the manuscript remains under peer review awaiting the remaining reviews.",
+              "manuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67",
+              "source": {
+                "threadId": "19fea7332c2393c8",
+                "messageId": "1a25066e04380210",
+                "subject": "Re: European Spine Journal-Amendment required",
+                "from": "\"Kavinaya.palraj\" <kavinaya.palraj@springernature.com>"
               }
             }
           ]
@@ -32987,12 +33199,29 @@
             "account": "drsathishmuthu@gmail.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-07T12:07:28.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "under_review",
+          "manuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67",
+          "label": "Under review",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "One review has been submitted and the manuscript remains under peer review awaiting the remaining reviews.",
+          "source": {
+            "threadId": "19fea7332c2393c8",
+            "messageId": "1a25066e04380210",
+            "subject": "Re: European Spine Journal-Amendment required",
+            "from": "\"Kavinaya.palraj\" <kavinaya.palraj@springernature.com>"
+          },
+          "needsReview": true
         }
       ],
       "createdAt": "2026-04-15T21:54:00.000Z",
-      "updatedAt": "2026-08-10T06:54:00.000Z",
-      "deadline": "2026-08-13T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "updatedAt": "2026-12-07T12:07:28.000Z",
+      "deadline": null,
+      "deadlineSource": null,
       "overrides": {
         "bucket": "in_review",
         "notes": "Amendment completed 11 Aug 2026 — Sathish removed all author details and uploaded the revised files through the Springer portal, confirmed by email. The journal has not acknowledged receipt, so there is no email in the trail saying so.",

@@ -1,6 +1,153 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-07T14:04:04.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Stanford to face Oregon State in Poinsettia Bowl",
+      "from": "Stanford Report <noreply@stanford.edu>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T14:33:37.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: isj Article not as per instructions: isj_170_26",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T17:09:36.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "🔐 The US told AI labs to stop breaking encryption",
+      "from": "GenAI Works via LinkedIn <newsletters-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T20:21:55.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "From Google's Medical AI to Robot Guide Dogs: Five Developments Worth Watching",
+      "from": "\"Bertalan Meskó, MD, PhD via LinkedIn\" <newsletters-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:41.000Z",
+      "reason": "unrelated",
+      "subject": "Reviewer un-invited for JOIO-D-26-01199 - [EMID:993f89116399e464]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:42.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01199 - [EMID:ba205eb3b266a539]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:42.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01575 - [EMID:906f1e189a145c32]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:42.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01624 - [EMID:1e13c23b4a404973]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:43.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01624 - [EMID:3d4a569812cc9419]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T11:11:13.000Z",
+      "reason": "unrelated",
+      "subject": "Fwd: SCOPE Study – Checking in on IRB submission and next steps",
+      "from": "Maria Auron <maria.r@windowslive.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T04:30:37.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Request for Peer Review Certificates",
+      "from": "Murali Poduval <muralipoduval@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T05:26:38.000Z",
+      "reason": "unrelated",
+      "subject": "Re: SCOPE Study – Status update request and revised Data Collection Sheet (v2)",
+      "from": "Professor Jason Cheung <cheungjp@hku.hk>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T07:30:47.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "PLOS One: Invitation to handle manuscript [PONE-D-26-56064] - [EMID:64da2bbb609bdbf2]",
+      "from": "PLOS ONE <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T14:26:35.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: SCOPE Study – Status update request and revised Data Collection Sheet (v2)",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T14:33:37.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: isj Article not as per instructions: isj_170_26",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T14:34:55.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Remote Research Collaboration | orthopaedic research and clinical AI",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T14:35:19.000Z",
+      "reason": "unrelated",
+      "subject": "Re: SCOPE Study – Status update request and revised Data Collection Sheet (v2)",
+      "from": "Professor Jason Cheung <cheungjp@hku.hk>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T14:36:26.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Paper retraction",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T15:14:25.000Z",
+      "reason": "unrelated",
+      "subject": "Re: SCOPE Study – Checking in on IRB submission and next steps",
+      "from": "Javier Quillo-Olvera <neuroqomd@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T17:28:15.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: SCOPE Study – Checking in on IRB submission and next steps",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T00:10:21.000Z",
+      "reason": "unrelated",
+      "subject": "Citation Alert: Your work has been cited 1 time",
+      "from": "Scilit Citation Alert <alert@scilit.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-12-02T05:51:44.000Z",
       "reason": "editorial_role_for_other_manuscript",
       "subject": "Reviewer un-invited for JOIO-D-26-01199 - [EMID:e465448e51703acc]",
@@ -1951,153 +2098,6 @@
       "reason": "unrelated",
       "subject": "Journal recommendations for REBOA and mortality in traumatic haemorrhagic shock: confounding, overlapping registries and the limits of causal language. Comment on Jia et al",
       "from": "Springer Nature <do-not-reply@springernature.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T09:41:08.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "Edit invitation: Operationalizing Enhanced Recovery in Hip and Knee...",
-      "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T12:55:55.000Z",
-      "reason": "unrelated",
-      "subject": "You have a new registration draft.",
-      "from": "openscienceframework-noreply@osf.io",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T13:07:00.000Z",
-      "reason": "unrelated",
-      "subject": "You have a new registration draft.",
-      "from": "openscienceframework-noreply@osf.io",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T13:07:01.000Z",
-      "reason": "unrelated",
-      "subject": "You have a new registration draft.",
-      "from": "openscienceframework-noreply@osf.io",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T13:10:54.000Z",
-      "reason": "unrelated",
-      "subject": "Pending Registration - Admin Notification",
-      "from": "openscienceframework-noreply@osf.io",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T13:33:21.000Z",
-      "reason": "unrelated",
-      "subject": "Pending Registration - Admin Notification",
-      "from": "openscienceframework-noreply@osf.io",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T13:34:40.000Z",
-      "reason": "unrelated",
-      "subject": "Pending Registration - Admin Notification",
-      "from": "openscienceframework-noreply@osf.io",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T13:49:22.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "SICOT-J CALL FOR APPLICATIONS - Section Editors",
-      "from": "SICOT <hq@sicot.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T14:00:00.000Z",
-      "reason": "unrelated",
-      "subject": "Fwd: latest manuscript version",
-      "from": "\"stjepan ivandić\" <stjepanivandic@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T14:47:12.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Second Reminder: Invitation to review Manuscript IPMT-2026-ST-0312.R1 - Pain Management",
-      "from": "Pain Management <onbehalfof@manuscriptcentral.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T15:04:30.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "New Issue Online - eTOC for October-December 2026 issue",
-      "from": "Indian Journal of Physiology and Pharmacology <etoc@scientificscholar.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T15:08:57.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: latest manuscript version",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T15:25:07.000Z",
-      "reason": "unrelated",
-      "subject": "[ORCID] Sathish Muthu you have new notifications",
-      "from": "ORCID - Do not reply <DoNotReply@notify.orcid.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T06:34:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "npj Quantum Materials Contents: 27 Nov 2026",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T08:13:26.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Explore your Open Access publishing options",
-      "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T12:05:22.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI - China's humanoid robot investment set to accelerate, selective commercial use expected in 2027: Morgan Stanley",
-      "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-26T14:33:41.000Z",
-      "reason": "unrelated",
-      "subject": "RE: Required confirmation on account holder name for Bank Details Form Sathish Muthu 1000186780 UK BPO",
-      "from": "EUSSC MDM <EUSSC-MDM@informa.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T07:26:04.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "PLOS One: Clinical Trial- Invitation to handle manuscript [PONE-D-26-55916] - [EMID:2832829deade09d2]",
-      "from": "PLOS ONE <em@editorialmanager.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T11:39:55.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Fwd: European Spine Journal-Amendment required",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T11:40:07.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Fwd: SMOA-D-26-01429 - Manuscript Sent Back",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T11:40:25.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Fwd: Your submission",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
       "account": "drsathishmuthu@gmail.com"
     }
   ]

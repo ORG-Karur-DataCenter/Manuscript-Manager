@@ -1,6 +1,44 @@
 {
   "review": [
     {
+      "timestamp": "2026-12-07T12:07:28.000Z",
+      "reason": "The subject says \"The editorial office wants the file changed before review\" (sent_back), but it was read as under_review. One of the two is wrong.",
+      "relevant": true,
+      "eventType": "under_review",
+      "title": "Should spinal Ewing’s sarcoma be managed differently from extremity disease? A systematic review of outcomes and treatment limitations",
+      "journal": "European Spine Journal",
+      "subject": "Re: European Spine Journal-Amendment required",
+      "from": "\"Kavinaya.palraj\" <kavinaya.palraj@springernature.com>",
+      "account": "drsathishmuthu@gmail.com",
+      "meta": {
+        "primaryProvider": "groq",
+        "primaryModel": "openai/gpt-oss-120b",
+        "primaryConfidence": "high",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off"
+      }
+    },
+    {
+      "timestamp": "2026-12-07T12:09:09.000Z",
+      "reason": "The subject says \"The editorial office wants the file changed before review\" (sent_back), but it was read as under_review. One of the two is wrong.",
+      "relevant": true,
+      "eventType": "under_review",
+      "title": "Diagnostic Accuracy of Intraoperative Neurophysiological Monitoring in Spine Surgery: An Umbrella Review and Study-Level Reanalysis",
+      "journal": "European Spine Journal",
+      "subject": "Re: European Spine Journal-Amendment required",
+      "from": "\"Kavinaya.palraj\" <kavinaya.palraj@springernature.com>",
+      "account": "drsathishmuthu@gmail.com",
+      "meta": {
+        "primaryProvider": "groq",
+        "primaryModel": "openai/gpt-oss-120b",
+        "primaryConfidence": "high",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off"
+      }
+    },
+    {
       "timestamp": "2026-12-03T04:59:19.000Z",
       "reason": "The subject says \"Springer's tracking link, sent once on receipt\" (new_submission), but it was read as under_review. One of the two is wrong.",
       "relevant": true,
