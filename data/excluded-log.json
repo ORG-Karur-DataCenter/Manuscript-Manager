@@ -1,6 +1,146 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-08T10:13:59.000Z",
+      "reason": "unrelated",
+      "subject": "Your research may still be a strong fit",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T11:55:08.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - AI and cloud services are priority, with more investigations coming, EU's Ribera says",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T13:09:44.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: Your open access article has been published in Patient Safety in Surgery",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T13:18:16.000Z",
+      "reason": "unrelated",
+      "subject": "Copyright agreement",
+      "from": "Indian Spine Journal <editor@isjonline.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:40.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01566 - [EMID:6809389df2af6fad]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:43.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01566 - [EMID:3452464260124f82]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T09:09:52.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "2026-12-07 09:09:49 RCA ID: 00000627 2026 Highlight Articles available for view",
+      "from": "RCA Subscribe <subscribe@rca.wjgnet.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-07T12:40:59.000Z",
+      "reason": "unrelated",
+      "subject": "Paper retraction",
+      "from": "\"Dünki Alexandro\" <Alexandro.Duenki@balgrist.ch>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T04:44:24.000Z",
+      "reason": "unrelated",
+      "subject": "NeSL - Request to Authenticate the Debt",
+      "from": "NESL <nesliu@nesl.co.in>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T05:05:20.000Z",
+      "reason": "unrelated",
+      "subject": "NeSL - Request to Authenticate the Debt",
+      "from": "NESL <nesliu@nesl.co.in>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T05:38:48.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Manuscript JOIO-D-26-01915  for review",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T05:52:50.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "PLOS One: Request to handle manuscript PONE-D-26-52419 - [EMID:ac85640d76bad184]",
+      "from": "PLOS ONE <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T07:45:33.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "PLOS One: Invitation to handle manuscript [PONE-D-26-60467] - [EMID:81c7999d1407f016]",
+      "from": "PLOS ONE <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T07:46:44.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Withdrawal of Invitation to Review DOM-26-5634-ResLet for Diabetes, Obesity and Metabolism",
+      "from": "DOM Editorial Office <onbehalfof@manuscriptcentral.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T08:00:37.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: SCOPE Study – Status update request and revised Data Collection Sheet (v2)",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T08:38:37.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Invite Referee",
+      "from": "DOM Editorial Office <onbehalfof@manuscriptcentral.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T09:18:59.000Z",
+      "reason": "unrelated",
+      "subject": "Reminder about Google's Terms of Service",
+      "from": "Google <google-noreply@google.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T13:04:39.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Submission: cervical GCT denosumab review to Journal of Orthopaedic Surgery and Research",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T13:09:44.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Fwd: Your open access article has been published in Patient Safety in Surgery",
+      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T13:13:28.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: Submission: cervical GCT denosumab review to Journal of Orthopaedic Surgery and Research",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-12-07T14:04:04.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "Stanford to face Oregon State in Poinsettia Bowl",
@@ -1958,146 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "7th Annual EOS Conference: Abstracts Deadline November 30",
       "from": "\"'Info@purespot.org' via EOS\" <EOS@egypure.net>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-29T08:01:22.000Z",
-      "reason": "unrelated",
-      "subject": "How was your experience with European Spine Journal?",
-      "from": "Springer Nature <donotreply@springernature.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-28T11:56:44.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI - How AI is disrupting UK courts with fake judgements and police statements",
-      "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-28T18:27:45.000Z",
-      "reason": "unrelated",
-      "subject": "Re: Document shared with you: \"Central_Cord_Syndrome_Study_Design.docx\"",
-      "from": "Harsh Desai <hhd@udel.edu>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-28T23:27:06.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Document shared with you: \"Central_Cord_Syndrome_Study_Design.docx\"",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-28T15:43:34.000Z",
-      "reason": "unrelated",
-      "subject": "Track your recent Co-Authored submission to The Lancet Regional Health – Southeast Asia",
-      "from": "The Lancet Regional Health - Southeast Asia Team <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-28T06:51:48.000Z",
-      "reason": "unrelated",
-      "subject": "Funds/Securities Balance",
-      "from": "nse_alerts <nse_alerts@nse.co.in>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-28T15:28:36.000Z",
-      "reason": "unrelated",
-      "subject": "Re: Full text needed - reg",
-      "from": "\"Hinojosa, Peyton N\" <pnhinojo@uab.edu>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-28T17:42:09.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "ijc Manuscript for review: ijc_625_26 Your comments are awaited",
-      "from": "Indian Journal of Cancer <editor@indianjcancer.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T18:22:16.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "🌌 AI takes on Einstein's gravity problem",
-      "from": "GenAI Works via LinkedIn <newsletters-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-28T07:45:12.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Follow-up: Invitation to Review for Science Progress",
-      "from": "Science Progress <onbehalfof@manuscriptcentral.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-28T08:25:37.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Full text needed - reg",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-28T09:41:14.000Z",
-      "reason": "editorial_role_for_other_manuscript",
-      "subject": "Can you help edit this manuscript?",
-      "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-28T11:39:21.000Z",
-      "reason": "unrelated",
-      "subject": "Transfer Not Completed",
-      "from": "Springer Nature <do-not-reply@springernature.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-28T02:24:59.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI - HSBC restructures India GCC operations amid AI-driven overhaul",
-      "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-28T00:13:24.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Invitation to Review Manuscript No. 130970 for World Journal of Gastrointestinal Endoscopy (Reviewer Code: 05395420)",
-      "from": "Baishideng_Peer_Review <bpg.peer.review@wjgnet.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T08:12:02.000Z",
-      "reason": "unrelated",
-      "subject": "Your research may still be a strong fit",
-      "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T12:59:47.000Z",
-      "reason": "unrelated",
-      "subject": "You have a new registration draft",
-      "from": "openscienceframework-noreply@osf.io",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T15:27:04.000Z",
-      "reason": "unrelated",
-      "subject": "Koita Foundation just posted something that might be of interest to you",
-      "from": "LinkedIn <updates-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T18:27:04.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Making Body Composition Part of Routine Medical Care",
-      "from": "Medscape Family Medicine <Medscape_Family_Medicine@mail.medscape.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-27T06:11:18.000Z",
-      "reason": "unrelated",
-      "subject": "Journal recommendations for REBOA and mortality in traumatic haemorrhagic shock: confounding, overlapping registries and the limits of causal language. Comment on Jia et al",
-      "from": "Springer Nature <do-not-reply@springernature.com>",
       "account": "drsathishmuthu@gmail.com"
     }
   ]
