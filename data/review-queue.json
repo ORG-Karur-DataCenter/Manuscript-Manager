@@ -1,6 +1,25 @@
 {
   "review": [
     {
+      "timestamp": "2026-12-08T18:32:11.000Z",
+      "reason": "The subject says \"The editorial office wants the file changed before review\" (sent_back), but it was read as under_review. One of the two is wrong.",
+      "relevant": true,
+      "eventType": "under_review",
+      "title": "The burden of knee osteoarthritis in older adults in India and South Asia, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023",
+      "journal": "International Orthopaedics",
+      "subject": "Re: International Orthopaedics-Amendment required",
+      "from": "Maria Merrie Jul Aguilar Ladag <mariamerriejul.ladag@springernature.com>",
+      "account": "drsathishmuthu@gmail.com",
+      "meta": {
+        "primaryProvider": "groq",
+        "primaryModel": "openai/gpt-oss-120b",
+        "primaryConfidence": "high",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off"
+      }
+    },
+    {
       "timestamp": "2026-12-07T12:07:28.000Z",
       "reason": "The subject says \"The editorial office wants the file changed before review\" (sent_back), but it was read as under_review. One of the two is wrong.",
       "relevant": true,

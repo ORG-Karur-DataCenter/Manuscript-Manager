@@ -1,6 +1,146 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-08T11:07:29.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Following up: What matters to journal article authors?",
+      "from": "Rebekah Shaw <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T14:01:58.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "What will it take to confront worsening wildfires?",
+      "from": "Stanford Report <noreply@stanford.edu>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T15:06:39.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "What’s Trending in Neurology – December 2026",
+      "from": "Sage Neurology <info@email.sagepub.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T18:41:27.000Z",
+      "reason": "unrelated",
+      "subject": "Journal recommendations for Where does the excess osteoarthritis come from? Unspecified codes, a non- immune exposure and an untested surveillance explanation in the UK Biobank immune-mediated disease analysis",
+      "from": "Springer Nature <do-not-reply@springernature.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T00:00:22.000Z",
+      "reason": "unrelated",
+      "subject": "Re: AO Spine KF Degenerative Fall meeting minutes and ppt",
+      "from": "\"Luke Kim 命醫\" <lukespinewalker@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T02:44:38.000Z",
+      "reason": "unrelated",
+      "subject": "Re: SCOPE Study – Data validation and clarifications for Irkutsk State Medical University (revised data sheet v2)",
+      "from": "Vadim Byvaltsev <vadim75byvaltsev@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T04:31:48.000Z",
+      "reason": "unrelated",
+      "subject": "Re: AO Spine KF Degenerative Fall meeting minutes and ppt",
+      "from": "\"Luke Kim 命醫\" <lukespinewalker@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:39.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01624 - [EMID:4dfc387fba47a164]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:39.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01199 - [EMID:a48dc9dcb086ff2d]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-02T05:51:39.000Z",
+      "reason": "editorial_role_for_other_manuscript",
+      "subject": "Reviewer un-invited for JOIO-D-26-01566 - [EMID:6623bc028d7eea19]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T05:51:37.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Reminder: Invitation to review a manuscript for Indian Journal of Orthopaedics - JOIO-D-25-01971 - [EMID:72e19d069206c156]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T08:32:43.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Paper retraction",
+      "from": "Andreas Demetriades <andreas.demetriades@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T14:07:23.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "DOM-26-5634-ResLet   Accounting for Insulin-on-board in Large Language Model Advice about Pediatric Hyperglycemia",
+      "from": "DOM Editorial Office <onbehalfof@manuscriptcentral.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T14:25:42.000Z",
+      "reason": "unrelated",
+      "subject": "David Gendelberg created the discussion Has your LLIF position ever changed because of your own neck? in Global Spine Journal Club Group",
+      "from": "\"myAO 2.0\" <no-reply@myao.aofoundation.org>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T15:16:19.000Z",
+      "reason": "unrelated",
+      "subject": "Tell us about your submission to BMC Medical Informatics and Decision Making",
+      "from": "\"Chloe O'Donnell, Springer Nature\" <donotreply@springernature.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T16:53:06.000Z",
+      "reason": "unrelated",
+      "subject": "incarcerated patients outcome",
+      "from": "Vibhu Krishnan <drvibu007@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T18:00:34.000Z",
+      "reason": "unrelated",
+      "subject": "Shipping Address Confirmation for your book - Evidence-based Regenerative Orthopaedics",
+      "from": "Springer Nature <compcopy@springernature.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T22:16:39.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "GBD Collaborator Newsletter, December 2026 Issue",
+      "from": "GBD Collaborator Newsletter <gbdsec@healthdata.org>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T22:55:31.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "European Journal of Orthopaedic Surgery & Traumatology: Reminder of our invitation to review a manuscript",
+      "from": "\"European Journal of Orthopaedic Surgery & Traumatology\" <peer-review@springernature.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-08T23:31:23.000Z",
+      "reason": "unrelated",
+      "subject": "RE: SCOPE Study – Status update request and revised Data Collection Sheet (v2)",
+      "from": "Wentian <wentian@brainandspinesurgery.com.au>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-12-08T10:13:59.000Z",
       "reason": "unrelated",
       "subject": "Your research may still be a strong fit",
@@ -1958,146 +2098,6 @@
       "reason": "forwarded_between_us",
       "subject": "Re: SCOPE Study – Checking in on IRB submission and next steps",
       "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-30T05:40:08.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: SCOPE Study – Checking in on IRB submission and next steps",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-30T06:03:26.000Z",
-      "reason": "unrelated",
-      "subject": "Intimation regarding inclusion as Co-Principal Investigator (Co-PI) in project proposal",
-      "from": "no-replyi@hq.icmr.org.in",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-30T06:49:43.000Z",
-      "reason": "unrelated",
-      "subject": "Updates on ONOS APC Application form #1699 submitted by DHIBIN VIKASH KOLARPATTI PONNUSAMY",
-      "from": "ONOS NoReply <noreply@onos.gov.in>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-30T07:57:06.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Expert Review of Vaccines - Manuscript ID IPMT-2026-ST-0312.R1",
-      "from": "Pain Management <onbehalfof@manuscriptcentral.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-30T09:50:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Proximal junctional odontoid fracture after cervical fusion: a distinct failure mechanism at the craniovertebral junction",
-      "from": "Nursing Virtual Conference 2026 <nursingvirtualconference@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-30T10:01:39.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Prognostic significance of R0 versus Non-R0 resection at the first surgery after neoadjuvant chemotherapy in paediatric head and neck rhabdomyosarcoma: a multivariable analysis",
-      "from": "Nursing Virtual Conference 2027 <nursingeducationmeeting022@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-30T11:18:11.000Z",
-      "reason": "unrelated",
-      "subject": "Re: PRP Delphi Study – Revised Manuscript for Final Review (Deadline: December 6)",
-      "from": "\"Rhim, Hye Chang,MD, MPH\" <HRHIM@mgh.harvard.edu>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-30T11:22:50.000Z",
-      "reason": "unrelated",
-      "subject": "AO Spine KF Degenerative Fall meeting minutes and ppt",
-      "from": "Nicola Di Marzio <nicola.dimarzio@aofoundation.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-30T11:36:07.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Breast cancer: six studies on therapy, survivorship and rare tumors",
-      "from": "Biomolecules and Biomedicine <office@mail.bjbms.org>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-29T19:33:14.000Z",
-      "reason": "unrelated",
-      "subject": "PRP Delphi Study – Revised Manuscript for Final Review (Deadline: December 6)",
-      "from": "\"Rhim, Hye Chang,MD, MPH\" <HRHIM@mgh.harvard.edu>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-29T20:34:36.000Z",
-      "reason": "predatory_solicitation",
-      "subject": "Invitation to submit to Wiley's Advanced Medicine",
-      "from": "\"Tee, Sui Seng\" <stee@wiley.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-30T00:03:39.000Z",
-      "reason": "unrelated",
-      "subject": "Fwd: SCOPE Study – Data validation and clarifications for Irkutsk State Medical University (revised data sheet v2)",
-      "from": "Vadim Byvaltsev <vadim75byvaltsev@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-30T01:20:08.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "[JCM] Manuscript ID: jcm-4762444 - Invitation to Review for JCM",
-      "from": "JCM Editorial Office <jcm@mdpi.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-29T11:54:08.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI - OpenAI cuts AI usage in GPT-6.2 models over 'billing mistake', users push back",
-      "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-29T03:28:15.000Z",
-      "reason": "unrelated",
-      "subject": "Re: Phased Submission of Chapters – Textbook of Regenerative Orthopaedics (2‑Volume Set)",
-      "from": "Jeyaraman Madhan <madhanjeyaraman@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-29T11:12:54.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: SCOPE Study – Data validation and clarifications for Middle East Private Hospital (revised data sheet v2)",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-29T18:45:59.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Invitation to Review for The American Journal of Sports Medicine",
-      "from": "The American Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-29T09:20:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Promote your research with just a few clicks",
-      "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-29T04:02:40.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Full text needed - reg",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-11-29T07:34:19.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "7th Annual EOS Conference: Abstracts Deadline November 30",
-      "from": "\"'Info@purespot.org' via EOS\" <EOS@egypure.net>",
       "account": "drsathishmuthu@gmail.com"
     }
   ]
