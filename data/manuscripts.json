@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:30:17.123Z",
+  "generatedAt": "2026-12-10T20:12:07.164Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -785,15 +785,15 @@
       "id": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
       "title": "A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
       "titleNormalized": "a risk calculator for severe complications after hip fracture surgery needs more events preoperative predictors and validation before clinical use",
-      "bucket": "revisions_pending",
+      "bucket": "in_review",
       "needsReview": true,
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
       "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Revision  requested",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Patient Safety in Surgery",
-      "currentManuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
-      "currentStatus": "Revision requested",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -834,6 +834,19 @@
               "source": {
                 "threadId": "1a250b0eb351dc07",
                 "messageId": "1a250b0eb351dc07",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-10T13:32:39.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been submitted and the author can track its status via the provided link.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a25eb80d867c5b6",
+                "messageId": "1a26027f2648a9f1",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
@@ -1014,10 +1027,27 @@
             "from": "Patient Safety in Surgery <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-10T13:32:39.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been submitted and the author can track its status via the provided link.",
+          "source": {
+            "threadId": "1a25eb80d867c5b6",
+            "messageId": "1a26027f2648a9f1",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-03T11:52:22.000Z",
-      "updatedAt": "2026-12-09T20:20:28.000Z"
+      "updatedAt": "2026-12-10T13:32:39.000Z"
     },
     {
       "id": "access-surgeon-versus-spine-surgeon-exposure-in-anterior-lumbar-interb",
@@ -3267,15 +3297,15 @@
       "id": "artificial-intelligence-driven-surgical-planning-in-orthopaedics-a-nar",
       "title": "Artificial Intelligence-Driven Surgical Planning in Orthopaedics: A Narrative Review",
       "titleNormalized": "artificial intelligence driven surgical planning in orthopaedics a narrative review",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "International Journal of Computer Assisted Radiology and Surgery",
       "currentManuscriptNumber": "CARS-D-26-01999",
-      "currentStatus": "Submitted",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -3288,8 +3318,8 @@
           "journal": "International Journal of Computer Assisted Radiology and Surgery",
           "manuscriptNumber": "CARS-D-26-01999",
           "submittedDate": "2026-12-03T21:05:30.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -3303,6 +3333,19 @@
                 "threadId": "1a23dba067528503",
                 "messageId": "1a23dba067528503",
                 "subject": "CARS-D-26-01999 - Submission Notification to co-author - [EMID:bd1a515206ad33f9]",
+                "from": "IJCARS <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-10T13:50:39.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected because it exceeded the journal's word and page limits.",
+              "manuscriptNumber": "CARS-D-26-01999",
+              "source": {
+                "threadId": "1a26038682a1238b",
+                "messageId": "1a26038682a1238b",
+                "subject": "IJCARS : Your manuscript entitled Artificial Intelligence-Driven Surgical Planning in Orthopaedics: A Narrative Review - [EMID:aa7e30a839b8b8f4]",
                 "from": "IJCARS <em@editorialmanager.com>"
               }
             }
@@ -3326,10 +3369,27 @@
             "from": "IJCARS <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-10T13:50:39.000Z",
+          "journal": "International Journal of Computer Assisted Radiology and Surgery",
+          "eventType": "rejected",
+          "manuscriptNumber": "CARS-D-26-01999",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected because it exceeded the journal's word and page limits.",
+          "source": {
+            "threadId": "1a26038682a1238b",
+            "messageId": "1a26038682a1238b",
+            "subject": "IJCARS : Your manuscript entitled Artificial Intelligence-Driven Surgical Planning in Orthopaedics: A Narrative Review - [EMID:aa7e30a839b8b8f4]",
+            "from": "IJCARS <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-03T21:05:30.000Z",
-      "updatedAt": "2026-12-03T21:05:30.000Z"
+      "updatedAt": "2026-12-10T13:50:39.000Z"
     },
     {
       "id": "autologous-peripheral-blood-derived-orthobiologics-apbos-in-regenerati",
@@ -13042,9 +13102,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Journal of Orthopaedics and Traumatology",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentJournal": "Journal of Orthopaedic Surgery and Research",
+      "currentManuscriptNumber": "bd453fd5-24a1-4aac-abe4-4d5bfc627cee",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -13114,6 +13174,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "manuscriptNumber": "bd453fd5-24a1-4aac-abe4-4d5bfc627cee",
+          "submittedDate": "2026-12-10T10:23:38.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-10T10:23:38.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected for publication.",
+              "manuscriptNumber": "bd453fd5-24a1-4aac-abe4-4d5bfc627cee",
+              "source": {
+                "threadId": "1a25f7ae5e719423",
+                "messageId": "1a25f7ae5e719423",
+                "subject": "Decision on your submission to Journal of Orthopaedic Surgery and Research",
+                "from": "Journal of Orthopaedic Surgery and Research <jonlauren.rendon@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -13167,10 +13251,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-10T10:23:38.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "rejected",
+          "manuscriptNumber": "bd453fd5-24a1-4aac-abe4-4d5bfc627cee",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected for publication.",
+          "source": {
+            "threadId": "1a25f7ae5e719423",
+            "messageId": "1a25f7ae5e719423",
+            "subject": "Decision on your submission to Journal of Orthopaedic Surgery and Research",
+            "from": "Journal of Orthopaedic Surgery and Research <jonlauren.rendon@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-22T05:26:56.000Z",
-      "updatedAt": "2026-12-08T13:31:55.000Z"
+      "updatedAt": "2026-12-10T10:23:38.000Z"
     },
     {
       "id": "factor-xiiia-controls-fibrin-ultrastructure-and-protein-release-in-inj",
@@ -19283,6 +19384,19 @@
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-10T06:50:49.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author's manuscript was successfully submitted and a confirmation email was sent.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a25eb80d867c5b6",
+                "messageId": "1a25eb80d867c5b6",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
             }
           ]
         }
@@ -19304,10 +19418,95 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-10T06:50:49.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author's manuscript was successfully submitted and a confirmation email was sent.",
+          "source": {
+            "threadId": "1a25eb80d867c5b6",
+            "messageId": "1a25eb80d867c5b6",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T01:20:02.000Z",
-      "updatedAt": "2026-12-09T01:20:02.000Z"
+      "updatedAt": "2026-12-10T06:50:49.000Z"
+    },
+    {
+      "id": "informed-consent-for-bone-marrow-aspirate-concentrate-injections-in-or",
+      "title": "Informed consent for bone marrow aspirate concentrate injections in orthopaedics: Development and content validation of an evidence-based, legally reviewed consent form",
+      "titleNormalized": "informed consent for bone marrow aspirate concentrate injections in orthopaedics development and content validation of an evidence based legally reviewed consent form",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Informed consent for adipose tissue-derived biologic injections in orthopaedics: development and content validation of an evidence-based, legally reviewed consent form\" (0.83). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Indian Journal of Orthopaedics",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Indian Journal of Orthopaedics",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-10T08:00:39.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-10T08:00:39.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed receipt of the manuscript submission.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a25ef7fb50d974f",
+                "messageId": "1a25ef7fb50d974f",
+                "subject": "Indian Journal of Orthopaedics - Submission Confirmation Informed consent for bone marrow aspirate concentrate injections in orthopaedics: Development and content validation of an evidence-based, legally reviewed consent form for co-author - [EMID:6ac6f0eb101e2d88]",
+                "from": "JOIO Editorial Office <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-10T08:00:39.000Z",
+          "journal": "Indian Journal of Orthopaedics",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed receipt of the manuscript submission.",
+          "source": {
+            "threadId": "1a25ef7fb50d974f",
+            "messageId": "1a25ef7fb50d974f",
+            "subject": "Indian Journal of Orthopaedics - Submission Confirmation Informed consent for bone marrow aspirate concentrate injections in orthopaedics: Development and content validation of an evidence-based, legally reviewed consent form for co-author - [EMID:6ac6f0eb101e2d88]",
+            "from": "JOIO Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-10T08:00:39.000Z",
+      "updatedAt": "2026-12-10T08:00:39.000Z"
     },
     {
       "id": "infrared-thermography-as-adjunctive-imaging-in-spine-surgery-evaluatin",
@@ -25318,6 +25517,78 @@
       "updatedAt": "2026-12-02T09:13:02.000Z"
     },
     {
+      "id": "metabolic-syndrome-and-joint-degeneration-systemic-determinants-of-suc",
+      "title": "Metabolic Syndrome and Joint Degeneration: Systemic Determinants of Success and Failure in Joint Preservation",
+      "titleNormalized": "metabolic syndrome and joint degeneration systemic determinants of success and failure in joint preservation",
+      "bucket": "needs_action",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
+      "currentJournal": "Journal of Orthopedic Case Reports",
+      "currentManuscriptNumber": "11348",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-16T18:29:59.999Z",
+      "deadlineSource": "assumed",
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Journal of Orthopedic Case Reports",
+          "manuscriptNumber": "11348",
+          "submittedDate": "2026-12-09T09:40:01.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-09T09:40:01.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The journal returned the manuscript for corrections and requested author photos",
+              "manuscriptNumber": "11348",
+              "source": {
+                "threadId": "1a25a2cd8c3b2a90",
+                "messageId": "1a25a2cd8c3b2a90",
+                "subject": "11348-RA : Metabolic Syndrome and Joint Degeneration: Systemic Determinants of Success and Failure in Joint Preservation",
+                "from": "Nutan Saroj <sarojnutan@gmail.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-09T09:40:01.000Z",
+          "journal": "Journal of Orthopedic Case Reports",
+          "eventType": "sent_back",
+          "manuscriptNumber": "11348",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-16T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The journal returned the manuscript for corrections and requested author photos",
+          "source": {
+            "threadId": "1a25a2cd8c3b2a90",
+            "messageId": "1a25a2cd8c3b2a90",
+            "subject": "11348-RA : Metabolic Syndrome and Joint Degeneration: Systemic Determinants of Success and Failure in Joint Preservation",
+            "from": "Nutan Saroj <sarojnutan@gmail.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-09T09:40:01.000Z",
+      "updatedAt": "2026-12-09T09:40:01.000Z"
+    },
+    {
       "id": "methodological-advances-in-synovial-fluid-sequencing-standardization-v",
       "title": "Methodological Advances in Synovial Fluid Sequencing: Standardization, Validation, and Clinical Translation",
       "titleNormalized": "methodological advances in synovial fluid sequencing standardization validation and clinical translation",
@@ -27231,7 +27502,7 @@
       "id": "national-and-subnational-burden-of-low-back-pain-in-india-1990-2023-a-",
       "title": "National and subnational burden of low back pain in India, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023",
       "titleNormalized": "national and subnational burden of low back pain in india 1990 2023 a systematic analysis for the global burden of disease study 2023",
-      "bucket": "published",
+      "bucket": "in_review",
       "needsReview": false,
       "needsActionReason": null,
       "actionFlag": false,
@@ -27648,6 +27919,43 @@
                 "messageId": "1a12b4725635725a",
                 "subject": "isj - Manuscript withdrawn as per your request: isj_110_26",
                 "from": "Indian Spine Journal <editor@isjonline.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "JBJS Open Access",
+          "manuscriptNumber": "JBJSOA-D-26-00213R3",
+          "submittedDate": "2026-12-10T09:41:04.000Z",
+          "outcome": "active",
+          "status": "accepted",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-10T08:30:41.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "Proofs of the author's article are ready for review and must be approved within 2 working days.",
+              "manuscriptNumber": "JBJSOA-D-26-00213R3",
+              "source": {
+                "threadId": "1a25f137b99441e9",
+                "messageId": "1a25f137b99441e9",
+                "subject": "Please Pick Up Your Proofs of Your Article in JBJS Open Access (JBJSOA-D-26-00213R3) - [EMID:1cd3140a9b7e704d]",
+                "from": "LWW TnQ <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-10T09:41:04.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The publisher confirmed receipt of proof corrections and noted the article is being finalized for publication.",
+              "manuscriptNumber": "JBJSOA-D-26-00213",
+              "source": {
+                "threadId": "1a25f53ecbb03a01",
+                "messageId": "1a25f53ecbb03a01",
+                "subject": "Corrections received - [JBJSOA_JBJSOA-D-26-00213]",
+                "from": "pctest@tnqtech.com"
               }
             }
           ]
@@ -28138,10 +28446,44 @@
             "from": "no-reply@email.copyright.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-10T08:30:41.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "accepted",
+          "manuscriptNumber": "JBJSOA-D-26-00213R3",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Proofs of the author's article are ready for review and must be approved within 2 working days.",
+          "source": {
+            "threadId": "1a25f137b99441e9",
+            "messageId": "1a25f137b99441e9",
+            "subject": "Please Pick Up Your Proofs of Your Article in JBJS Open Access (JBJSOA-D-26-00213R3) - [EMID:1cd3140a9b7e704d]",
+            "from": "LWW TnQ <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-10T09:41:04.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "accepted",
+          "manuscriptNumber": "JBJSOA-D-26-00213",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The publisher confirmed receipt of proof corrections and noted the article is being finalized for publication.",
+          "source": {
+            "threadId": "1a25f53ecbb03a01",
+            "messageId": "1a25f53ecbb03a01",
+            "subject": "Corrections received - [JBJSOA_JBJSOA-D-26-00213]",
+            "from": "pctest@tnqtech.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-23T10:35:04.000Z",
-      "updatedAt": "2026-10-21T05:49:52.000Z",
+      "updatedAt": "2026-12-10T09:41:04.000Z",
       "deadline": "2026-08-19T18:29:59.999Z",
       "deadlineSource": null,
       "overrides": {
@@ -32937,21 +33279,22 @@
       "id": "revision-surgery-after-suture-button-fixation-of-the-distal-tibiofibul",
       "title": "Revision surgery after suture-button fixation of the distal tibiofibular syndesmosis: a systematic review and meta-analysis of 67 studies",
       "titleNormalized": "revision surgery after suture button fixation of the distal tibiofibular syndesmosis a systematic review and meta analysis of 67 studies",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": true,
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": null,
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
+      "currentJournal": "Journal of Orthopaedic Surgery and Research",
+      "currentManuscriptNumber": "f45ec8fc-c5a1-4d42-ba09-3dfc5bd4c17a",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-12T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "submissions": [
         {
@@ -32977,6 +33320,43 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "manuscriptNumber": "f45ec8fc-c5a1-4d42-ba09-3dfc5bd4c17a",
+          "submittedDate": "2026-12-10T07:06:46.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-09T13:57:48.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author received a submission acknowledgement and dashboard access for their manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a25b189b8584928",
+                "messageId": "1a25b189b8584928",
+                "subject": "Track the status of your submission to Journal of Orthopaedic Surgery and Research",
+                "from": "info@researchsquare.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-10T07:06:46.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was sent back after technical check, and the author must provide amended files within 2 days.",
+              "manuscriptNumber": "f45ec8fc-c5a1-4d42-ba09-3dfc5bd4c17a",
+              "source": {
+                "threadId": "1a25ec6a9021ae58",
+                "messageId": "1a25ec6a9021ae58",
+                "subject": "Re: Journal of Orthopaedic Surgery and Research-Amendment required | MSID : f45ec8fc-c5a1-4d42-ba09-3dfc5bd4c17a",
+                "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -32996,10 +33376,48 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-09T13:57:48.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author received a submission acknowledgement and dashboard access for their manuscript.",
+          "source": {
+            "threadId": "1a25b189b8584928",
+            "messageId": "1a25b189b8584928",
+            "subject": "Track the status of your submission to Journal of Orthopaedic Surgery and Research",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-10T07:06:46.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "sent_back",
+          "manuscriptNumber": "f45ec8fc-c5a1-4d42-ba09-3dfc5bd4c17a",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-12T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was sent back after technical check, and the author must provide amended files within 2 days.",
+          "source": {
+            "threadId": "1a25ec6a9021ae58",
+            "messageId": "1a25ec6a9021ae58",
+            "subject": "Re: Journal of Orthopaedic Surgery and Research-Amendment required | MSID : f45ec8fc-c5a1-4d42-ba09-3dfc5bd4c17a",
+            "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T13:41:21.000Z",
-      "updatedAt": "2026-12-09T13:41:21.000Z"
+      "updatedAt": "2026-12-10T07:06:46.000Z"
     },
     {
       "id": "risk-and-benefit-of-pharmacological-thromboprophylaxis-in-patients-und",
@@ -39325,7 +39743,7 @@
       "currentJournal": "Journal of Evaluation in Clinical Practice",
       "currentManuscriptNumber": "4623523",
       "currentStatus": "Accepted (awaiting publication)",
-      "doi": null,
+      "doi": "10.1111/jep.70824",
       "publicationLink": null,
       "authorAccounts": [
         "Sathish Muthu",
@@ -39334,11 +39752,11 @@
       "submissions": [
         {
           "journal": "Journal of Evaluation in Clinical Practice",
-          "manuscriptNumber": "4623523",
+          "manuscriptNumber": "JEP70824",
           "submittedDate": "2026-08-17T10:52:38.000Z",
           "outcome": "active",
           "status": "accepted",
-          "doi": null,
+          "doi": "10.1111/jep.70824",
           "publicationLink": null,
           "statusHistory": [
             {
@@ -39433,6 +39851,45 @@
                 "messageId": "1a25a4c88e2f07a0",
                 "subject": "Your manuscript is moving into production: 4623523",
                 "from": "Journal of Evaluation in Clinical Practice <jecpoffice@wiley.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-09T10:20:03.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "Your article was accepted and you need to confirm the author list within 12 days.",
+              "manuscriptNumber": "JEP70824",
+              "source": {
+                "threadId": "1a25a5142bf07a6b",
+                "messageId": "1a25a5142bf07a6b",
+                "subject": "ACTION REQUIRED: Confirm Corresponding Author(s) for When do Bayesian age–period–cohort forecasts of Global Burden of Disease estimates outperform naïve baselines? An out-of-sample evaluation across four conditions, 31 Indian states and three forecast origins",
+                "from": "cs-author@wiley.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-10T11:28:29.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The article was accepted and is now in production.",
+              "manuscriptNumber": "JEP70824",
+              "source": {
+                "threadId": "1a25fb66779fb33a",
+                "messageId": "1a25fb66779fb33a",
+                "subject": "In Production: Your article accepted in Journal of Evaluation in Clinical Practice",
+                "from": "cs-author@wiley.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-10T13:06:09.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The author’s license agreement for the article was successfully completed.",
+              "manuscriptNumber": "JEP70824",
+              "source": {
+                "threadId": "1a2600fac2fbc54f",
+                "messageId": "1a2600fac2fbc54f",
+                "subject": "Your license was successfully submitted",
+                "from": "noreply@wiley.com"
               }
             }
           ]
@@ -39562,10 +40019,61 @@
             "from": "Journal of Evaluation in Clinical Practice <jecpoffice@wiley.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-09T10:20:03.000Z",
+          "journal": "Journal of Evaluation in Clinical Practice",
+          "eventType": "accepted",
+          "manuscriptNumber": "JEP70824",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Your article was accepted and you need to confirm the author list within 12 days.",
+          "source": {
+            "threadId": "1a25a5142bf07a6b",
+            "messageId": "1a25a5142bf07a6b",
+            "subject": "ACTION REQUIRED: Confirm Corresponding Author(s) for When do Bayesian age–period–cohort forecasts of Global Burden of Disease estimates outperform naïve baselines? An out-of-sample evaluation across four conditions, 31 Indian states and three forecast origins",
+            "from": "cs-author@wiley.com"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-10T11:28:29.000Z",
+          "journal": "Journal of Evaluation in Clinical Practice",
+          "eventType": "accepted",
+          "manuscriptNumber": "JEP70824",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The article was accepted and is now in production.",
+          "source": {
+            "threadId": "1a25fb66779fb33a",
+            "messageId": "1a25fb66779fb33a",
+            "subject": "In Production: Your article accepted in Journal of Evaluation in Clinical Practice",
+            "from": "cs-author@wiley.com"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-10T13:06:09.000Z",
+          "journal": "Journal of Evaluation in Clinical Practice",
+          "eventType": "other",
+          "manuscriptNumber": "JEP70824",
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author’s license agreement for the article was successfully completed.",
+          "source": {
+            "threadId": "1a2600fac2fbc54f",
+            "messageId": "1a2600fac2fbc54f",
+            "subject": "Your license was successfully submitted",
+            "from": "noreply@wiley.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-17T10:52:38.000Z",
-      "updatedAt": "2026-12-09T10:14:54.000Z",
+      "updatedAt": "2026-12-10T13:06:09.000Z",
       "deadline": null,
       "deadlineSource": null
     },
