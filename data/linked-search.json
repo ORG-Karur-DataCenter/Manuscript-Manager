@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:59:14.010Z",
+  "generatedAt": "2026-12-10T23:36:08.024Z",
   "inbox": "drsathishmuthu@gmail.com",
   "label": "Sathish Muthu",
   "seenIds": [
@@ -79,7 +79,12 @@
     "1a256f4359089ba1",
     "1a25c76f54348a94",
     "1a25ae52179c7b98",
-    "1a25bd21ac74975b"
+    "1a25bd21ac74975b",
+    "1a25f91cd930aa04",
+    "1a26027f2648a9f1",
+    "1a26061df1bb2e0d",
+    "1a2604d70d41f1bb",
+    "1a2603336b5ab7e4"
   ],
   "cards": {
     "a-patho-mechanical-classification-of-proximal-radius-fractures-predict": {
@@ -108,7 +113,7 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T04:39:05.837Z"
@@ -118,7 +123,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -128,7 +133,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -148,7 +153,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -158,7 +163,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -168,7 +173,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -221,7 +226,7 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-12-07T09:20:35.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -231,7 +236,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -241,7 +246,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-11-29T15:37:14.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -251,8 +256,8 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-08T15:59:39.129Z",
-        "since": "2026-12-06T07:40:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
+        "since": "2026-12-09T10:23:38.000Z",
         "found": 0,
         "lastFoundAt": null
       }
@@ -261,7 +266,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -271,7 +276,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-08-20T04:44:52.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -397,7 +402,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -450,7 +455,7 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -486,7 +491,7 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -496,7 +501,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-10-20T18:06:31.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -506,7 +511,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
         "lastFoundAt": null
@@ -595,7 +600,7 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -605,7 +610,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -615,27 +620,49 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
         "lastFoundAt": null
       }
     },
     "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-": {
-      "events": [],
+      "events": [
+        {
+          "timestamp": "2026-12-10T13:32:39.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature acknowledged receipt of the submitted manuscript and provided a link to track its status.",
+          "source": {
+            "threadId": "1a25eb80d867c5b6",
+            "messageId": "1a26027f2648a9f1",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
+        }
+      ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-12-08T20:20:28.000Z",
-        "found": 0,
-        "lastFoundAt": null
+        "found": 1,
+        "lastFoundAt": "2026-12-10T23:35:55.976Z"
       }
     },
     "behind-the-operating-room-door-what-do-we-know-about-burnout-among-spi": {
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-10T05:57:52.000Z",
+        "checkedAt": "2026-12-10T23:35:55.976Z",
         "since": "2026-12-08T13:01:34.000Z",
         "found": 0,
         "lastFoundAt": null
