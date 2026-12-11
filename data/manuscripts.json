@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:12:07.164Z",
+  "generatedAt": "2026-12-11T10:25:26.242Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -1963,17 +1963,17 @@
       "id": "alcohol-attributable-injury-burden-across-indian-states-1990-2023-a-su",
       "title": "Alcohol-attributable injury burden across Indian states, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023",
       "titleNormalized": "alcohol attributable injury burden across indian states 1990 2023 a subnational analysis from the global burden of disease study 2023",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
       "currentJournal": "BMC Global and Public Health",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentManuscriptNumber": "6494dddd-4f43-4440-82db-13a03dc4bec3",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-13T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -2006,10 +2006,10 @@
         },
         {
           "journal": "BMC Global and Public Health",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "6494dddd-4f43-4440-82db-13a03dc4bec3",
           "submittedDate": "2026-12-09T15:39:54.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -2024,6 +2024,19 @@
                 "messageId": "1a25b7613c049c60",
                 "subject": "Track the status of your submission to BMC Global and Public Health",
                 "from": "info@researchsquare.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-11T10:10:24.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "Technical check returned the manuscript, requesting author to amend files within 2 days before it can progress further",
+              "manuscriptNumber": "6494dddd-4f43-4440-82db-13a03dc4bec3",
+              "source": {
+                "threadId": "1a2649525dbbb8c2",
+                "messageId": "1a2649525dbbb8c2",
+                "subject": "Re: BMC Global and Public Health-Amendment required | MSID : 6494dddd-4f43-4440-82db-13a03dc4bec3",
+                "from": "Springer Nature Submissions <vincy.rosaryf@springernature.com>"
               }
             }
           ]
@@ -2063,10 +2076,99 @@
             "from": "info@researchsquare.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-11T10:10:24.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "sent_back",
+          "manuscriptNumber": "6494dddd-4f43-4440-82db-13a03dc4bec3",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-13T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "Technical check returned the manuscript, requesting author to amend files within 2 days before it can progress further",
+          "source": {
+            "threadId": "1a2649525dbbb8c2",
+            "messageId": "1a2649525dbbb8c2",
+            "subject": "Re: BMC Global and Public Health-Amendment required | MSID : 6494dddd-4f43-4440-82db-13a03dc4bec3",
+            "from": "Springer Nature Submissions <vincy.rosaryf@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T15:39:54.000Z",
-      "updatedAt": "2026-12-09T15:39:54.000Z"
+      "updatedAt": "2026-12-11T10:10:24.000Z"
+    },
+    {
+      "id": "alcohol-attributable-injury-burden-across-indian-states-1990-2023-a-su-2",
+      "title": "Alcohol-attributable injury burden across Indian states, 1990–2023: a subnational...",
+      "titleNormalized": "alcohol attributable injury burden across indian states 1990 2023 a subnational",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Alcohol-attributable injury burden across Indian states, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023\" (0.83). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "BMC Global and Public Health",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "BMC Global and Public Health",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-11T07:13:19.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-11T07:13:19.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author received a submission acknowledgement for their manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a263f3014c46fcc",
+                "messageId": "1a263f3014c46fcc",
+                "subject": "Your manuscript is submitted. Here's what happens next.",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-11T07:13:19.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author received a submission acknowledgement for their manuscript.",
+          "source": {
+            "threadId": "1a263f3014c46fcc",
+            "messageId": "1a263f3014c46fcc",
+            "subject": "Your manuscript is submitted. Here's what happens next.",
+            "from": "Springer Nature <springernature@research.springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-11T07:13:19.000Z",
+      "updatedAt": "2026-12-11T07:13:19.000Z"
     },
     {
       "id": "andrology-current-progress-and-clinical-challenges-in-male-health",
@@ -26993,6 +27095,78 @@
       "updatedAt": "2026-10-12T15:29:41.000Z"
     },
     {
+      "id": "myokine-activin-crosstalk-in-sarcopenia-driven-osteoarthritis",
+      "title": "Myokine–Activin Crosstalk in Sarcopenia-Driven Osteoarthritis",
+      "titleNormalized": "myokine activin crosstalk in sarcopenia driven osteoarthritis",
+      "bucket": "revisions_pending",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": true,
+      "actionLabel": "Revision  requested",
+      "currentJournal": "World Journal of Orthopedics",
+      "currentManuscriptNumber": "130418",
+      "currentStatus": "Revision requested",
+      "deadline": "2026-12-18T18:29:59.999Z",
+      "deadlineSource": "stated",
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "World Journal of Orthopedics",
+          "manuscriptNumber": "130418",
+          "submittedDate": "2026-12-11T08:31:18.000Z",
+          "outcome": "active",
+          "status": "revision_requested",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-11T08:31:18.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "The editorial office requested further revisions to the manuscript and set a 7‑day deadline for resubmission.",
+              "manuscriptNumber": "130418",
+              "source": {
+                "threadId": "1a2643a665acc9ac",
+                "messageId": "1a2643a665acc9ac",
+                "subject": "World Journal of Orthopedics Manuscript NO: 130418 – Manuscript comment from the Editorial Office",
+                "from": "BPG Editorial Office <editorialoffice@wjgnet.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-11T08:31:18.000Z",
+          "journal": "World Journal of Orthopedics",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "130418",
+          "label": "Revision requested",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-18T18:29:59.999Z",
+            "source": "stated",
+            "basis": "7 days from the email"
+          },
+          "note": "The editorial office requested further revisions to the manuscript and set a 7‑day deadline for resubmission.",
+          "source": {
+            "threadId": "1a2643a665acc9ac",
+            "messageId": "1a2643a665acc9ac",
+            "subject": "World Journal of Orthopedics Manuscript NO: 130418 – Manuscript comment from the Editorial Office",
+            "from": "BPG Editorial Office <editorialoffice@wjgnet.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-11T08:31:18.000Z",
+      "updatedAt": "2026-12-11T08:31:18.000Z"
+    },
+    {
       "id": "naive-baselines-outperform-bayesian-age-period-cohort-forecasts-of-glo",
       "title": "Naive baselines outperform Bayesian age-period-cohort forecasts of Global Burden of Disease estimates: an out-of-sample evaluation of low back pain in India",
       "titleNormalized": "naive baselines outperform bayesian age period cohort forecasts of global burden of disease estimates an out of sample evaluation of low back pain in india",
@@ -39754,8 +39928,8 @@
           "journal": "Journal of Evaluation in Clinical Practice",
           "manuscriptNumber": "JEP70824",
           "submittedDate": "2026-08-17T10:52:38.000Z",
-          "outcome": "active",
-          "status": "accepted",
+          "outcome": "published",
+          "status": "published",
           "doi": "10.1111/jep.70824",
           "publicationLink": null,
           "statusHistory": [
@@ -39877,6 +40051,19 @@
                 "messageId": "1a25fb66779fb33a",
                 "subject": "In Production: Your article accepted in Journal of Evaluation in Clinical Practice",
                 "from": "cs-author@wiley.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-10T11:38:41.000Z",
+              "eventType": "published",
+              "revisionRound": null,
+              "note": "The author’s open access order was confirmed for a published article, providing the DOI.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a25fbf9b951c5d6",
+                "messageId": "1a25fbf9b951c5d6",
+                "subject": "Your open access order was submitted",
+                "from": "noreply@wiley.com"
               }
             },
             {
@@ -40051,6 +40238,23 @@
             "messageId": "1a25fb66779fb33a",
             "subject": "In Production: Your article accepted in Journal of Evaluation in Clinical Practice",
             "from": "cs-author@wiley.com"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-10T11:38:41.000Z",
+          "journal": "Journal of Evaluation in Clinical Practice",
+          "eventType": "published",
+          "manuscriptNumber": null,
+          "label": "Published",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author’s open access order was confirmed for a published article, providing the DOI.",
+          "source": {
+            "threadId": "1a25fbf9b951c5d6",
+            "messageId": "1a25fbf9b951c5d6",
+            "subject": "Your open access order was submitted",
+            "from": "noreply@wiley.com"
           },
           "needsReview": false
         },
