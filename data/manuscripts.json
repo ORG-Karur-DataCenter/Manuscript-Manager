@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:25:26.242Z",
+  "generatedAt": "2026-12-12T04:28:35.056Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -785,17 +785,17 @@
       "id": "a-risk-calculator-for-severe-complications-after-hip-fracture-surgery-",
       "title": "A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use",
       "titleNormalized": "a risk calculator for severe complications after hip fracture surgery needs more events preoperative predictors and validation before clinical use",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": true,
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
       "currentJournal": "Patient Safety in Surgery",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentManuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-13T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -858,7 +858,7 @@
           "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
           "submittedDate": "2026-12-03T12:08:37.000Z",
           "outcome": "active",
-          "status": "revision_requested",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -912,6 +912,19 @@
                 "messageId": "1a25c76f54348a94",
                 "subject": "Patient Safety in Surgery: Decision on \"A risk calculator for severe complications after hip fracture surgery needs more events, preoperative predictors and validation before clinical use\"",
                 "from": "Patient Safety in Surgery <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-11T17:34:06.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "Technical check returned the manuscript, requesting corrections and asking the author to resubmit within 2 days",
+              "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+              "source": {
+                "threadId": "1a2662b7b59cf456",
+                "messageId": "1a2662b7b59cf456",
+                "subject": "Re: Patient Safety in Surgery-Amendment required | MSID : f3eba47c-4a71-4924-9139-d6dbbe84745e",
+                "from": "Springer Nature Submissions <sneha.anand@springernature.com>"
               }
             }
           ]
@@ -1044,10 +1057,31 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-11T17:34:06.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "sent_back",
+          "manuscriptNumber": "f3eba47c-4a71-4924-9139-d6dbbe84745e",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-13T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "Technical check returned the manuscript, requesting corrections and asking the author to resubmit within 2 days",
+          "source": {
+            "threadId": "1a2662b7b59cf456",
+            "messageId": "1a2662b7b59cf456",
+            "subject": "Re: Patient Safety in Surgery-Amendment required | MSID : f3eba47c-4a71-4924-9139-d6dbbe84745e",
+            "from": "Springer Nature Submissions <sneha.anand@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-03T11:52:22.000Z",
-      "updatedAt": "2026-12-10T13:32:39.000Z"
+      "updatedAt": "2026-12-11T17:34:06.000Z"
     },
     {
       "id": "access-surgeon-versus-spine-surgeon-exposure-in-anterior-lumbar-interb",
@@ -1963,17 +1997,17 @@
       "id": "alcohol-attributable-injury-burden-across-indian-states-1990-2023-a-su",
       "title": "Alcohol-attributable injury burden across Indian states, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023",
       "titleNormalized": "alcohol attributable injury burden across indian states 1990 2023 a subnational analysis from the global burden of disease study 2023",
-      "bucket": "needs_action",
-      "needsReview": false,
-      "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "BMC Global and Public Health",
-      "currentManuscriptNumber": "6494dddd-4f43-4440-82db-13a03dc4bec3",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-13T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -1998,6 +2032,19 @@
               "source": {
                 "threadId": "1a25b098931b6f1a",
                 "messageId": "1a25b697ccc62df5",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-11T13:25:21.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been received and a submission acknowledgement was sent.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a265479e8d7cc9b",
+                "messageId": "1a265479e8d7cc9b",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
@@ -2097,10 +2144,27 @@
             "from": "Springer Nature Submissions <vincy.rosaryf@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-11T13:25:21.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been received and a submission acknowledgement was sent.",
+          "source": {
+            "threadId": "1a265479e8d7cc9b",
+            "messageId": "1a265479e8d7cc9b",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T15:39:54.000Z",
-      "updatedAt": "2026-12-11T10:10:24.000Z"
+      "updatedAt": "2026-12-11T13:25:21.000Z"
     },
     {
       "id": "alcohol-attributable-injury-burden-across-indian-states-1990-2023-a-su-2",
@@ -14778,6 +14842,74 @@
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal. This paper has been at: Frontiers in Public Health, Indian Journal of Orthopaedics — set the right one.",
       "deadline": null,
       "deadlineSource": null
+    },
+    {
+      "id": "flexor-carpi-radialis-brevis-encountered-during-volar-fixation-of-a-di",
+      "title": "Flexor carpi radialis brevis encountered during volar fixation of a distal radius Malunion: A case report and review of literature",
+      "titleNormalized": "flexor carpi radialis brevis encountered during volar fixation of a distal radius malunion a case report and review of literature",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "JOIO",
+      "currentManuscriptNumber": "JOIO-D-26-01598",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "JOIO",
+          "manuscriptNumber": "JOIO-D-26-01598",
+          "submittedDate": "2026-12-11T23:24:32.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-11T23:24:32.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and acknowledged by the journal.",
+              "manuscriptNumber": "JOIO-D-26-01598",
+              "source": {
+                "threadId": "1a2676c2cbd297bf",
+                "messageId": "1a2676c2cbd297bf",
+                "subject": "JOIO-D-26-01598 - New ms received",
+                "from": "JOIO Editorial Office <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-11T23:24:32.000Z",
+          "journal": "JOIO",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JOIO-D-26-01598",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and acknowledged by the journal.",
+          "source": {
+            "threadId": "1a2676c2cbd297bf",
+            "messageId": "1a2676c2cbd297bf",
+            "subject": "JOIO-D-26-01598 - New ms received",
+            "from": "JOIO Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-11T23:24:32.000Z",
+      "updatedAt": "2026-12-11T23:24:32.000Z"
     },
     {
       "id": "fragility-fracture-risk-prediction-using-quantitative-magnetic-resonan",
@@ -30808,6 +30940,74 @@
       "updatedAt": "2026-05-19T07:26:09.000Z"
     },
     {
+      "id": "pharmacological-thromboprophylaxis-in-thoracolumbar-spinal-surgery-an-",
+      "title": "Pharmacological thromboprophylaxis in thoracolumbar spinal surgery ­ an international survey",
+      "titleNormalized": "pharmacological thromboprophylaxis in thoracolumbar spinal surgery an international survey",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Brain and Spine",
+      "currentManuscriptNumber": "BAS-D-26-00760",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Brain and Spine",
+          "manuscriptNumber": "BAS-D-26-00760",
+          "submittedDate": "2026-12-11T12:29:35.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-11T12:29:35.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was submitted and the recipient is asked to confirm co-authorship.",
+              "manuscriptNumber": "BAS-D-26-00760",
+              "source": {
+                "threadId": "1a265148c8140d38",
+                "messageId": "1a265148c8140d38",
+                "subject": "Confirm co-authorship of submission to Brain and Spine",
+                "from": "Brain and Spine <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-11T12:29:35.000Z",
+          "journal": "Brain and Spine",
+          "eventType": "new_submission",
+          "manuscriptNumber": "BAS-D-26-00760",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was submitted and the recipient is asked to confirm co-authorship.",
+          "source": {
+            "threadId": "1a265148c8140d38",
+            "messageId": "1a265148c8140d38",
+            "subject": "Confirm co-authorship of submission to Brain and Spine",
+            "from": "Brain and Spine <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-11T12:29:35.000Z",
+      "updatedAt": "2026-12-11T12:29:35.000Z"
+    },
+    {
       "id": "piezo-channels-and-mechanotransduction-in-osteoarthritis-emerging-mole",
       "title": "Piezo Channels and Mechanotransduction in Osteoarthritis: Emerging Molecular Targets",
       "titleNormalized": "piezo channels and mechanotransduction in osteoarthritis emerging molecular targets",
@@ -31021,6 +31221,19 @@
                 "subject": "Orthopaedic Journal of Sports Medicine - Manuscript ID OJS-26-0990.R1",
                 "from": "Orthopaedic Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-11T10:35:59.000Z",
+              "eventType": "new_submission",
+              "revisionRound": 1,
+              "note": "Acknowledgement confirming the receipt and submission of revised manuscript R1.",
+              "manuscriptNumber": "OJS-26-0990.R1",
+              "source": {
+                "threadId": "1a264ac8f9cce336",
+                "messageId": "1a264ac8f9cce336",
+                "subject": "Orthopaedic Journal of Sports Medicine - Manuscript ID OJS-26-0990.R1",
+                "from": "Orthopaedic Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>"
+              }
             }
           ]
         }
@@ -31107,10 +31320,27 @@
             "from": "Orthopaedic Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-11T10:35:59.000Z",
+          "journal": "Orthopaedic Journal of Sports Medicine",
+          "eventType": "new_submission",
+          "manuscriptNumber": "OJS-26-0990.R1",
+          "label": "Submitted",
+          "revisionRound": 1,
+          "deadline": null,
+          "note": "Acknowledgement confirming the receipt and submission of revised manuscript R1.",
+          "source": {
+            "threadId": "1a264ac8f9cce336",
+            "messageId": "1a264ac8f9cce336",
+            "subject": "Orthopaedic Journal of Sports Medicine - Manuscript ID OJS-26-0990.R1",
+            "from": "Orthopaedic Journal of Sports Medicine <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-19T13:56:10.000Z",
-      "updatedAt": "2026-12-09T11:42:02.000Z",
+      "updatedAt": "2026-12-11T10:35:59.000Z",
       "deadline": null,
       "deadlineSource": null
     },
@@ -33594,6 +33824,74 @@
       "updatedAt": "2026-12-10T07:06:46.000Z"
     },
     {
+      "id": "revision-surgery-after-suture-button-fixation-of-the-distal-tibiofibul-2",
+      "title": "Revision surgery after suture-button fixation of the distal tibiofibular...",
+      "titleNormalized": "revision surgery after suture button fixation of the distal tibiofibular",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Journal of Orthopaedic Surgery and Research",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-11T07:13:22.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-11T07:13:22.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author received a submission acknowledgement for their manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a263f3014c46fcc",
+                "messageId": "1a263f30e784fcae",
+                "subject": "Your manuscript is submitted. Here's what happens next.",
+                "from": "Springer Nature <springernature@research.springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-11T07:13:22.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author received a submission acknowledgement for their manuscript.",
+          "source": {
+            "threadId": "1a263f3014c46fcc",
+            "messageId": "1a263f30e784fcae",
+            "subject": "Your manuscript is submitted. Here's what happens next.",
+            "from": "Springer Nature <springernature@research.springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-11T07:13:22.000Z",
+      "updatedAt": "2026-12-11T07:13:22.000Z"
+    },
+    {
       "id": "risk-and-benefit-of-pharmacological-thromboprophylaxis-in-patients-und",
       "title": "Risk and benefit of pharmacological thromboprophylaxis in patients undergoing thoracolumbar spine surgery ­ an international survey short title: Risk and benefit of spinal surgery thromboprophylaxis",
       "titleNormalized": "risk and benefit of pharmacological thromboprophylaxis in patients undergoing thoracolumbar spine surgery an international survey short title risk and benefit of spinal surgery thromboprophylaxis",
@@ -33660,6 +33958,74 @@
       ],
       "createdAt": "2026-12-04T10:27:55.000Z",
       "updatedAt": "2026-12-04T10:27:55.000Z"
+    },
+    {
+      "id": "risk-calculator-for-hip-fracture-surgery-in-frail-patients-a-critical-",
+      "title": "Risk calculator for hip fracture surgery in frail patients: a critical appraisal",
+      "titleNormalized": "risk calculator for hip fracture surgery in frail patients a critical appraisal",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-11T17:46:21.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-11T17:46:21.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was submitted and the author received a submission acknowledgement.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a265479e8d7cc9b",
+                "messageId": "1a2663695d66ab76",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-11T17:46:21.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was submitted and the author received a submission acknowledgement.",
+          "source": {
+            "threadId": "1a265479e8d7cc9b",
+            "messageId": "1a2663695d66ab76",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-11T17:46:21.000Z",
+      "updatedAt": "2026-12-11T17:46:21.000Z"
     },
     {
       "id": "role-of-extracellular-matrix-remodeling-in-diabetic-wound-healing",
@@ -40078,6 +40444,43 @@
                 "subject": "Your license was successfully submitted",
                 "from": "noreply@wiley.com"
               }
+            },
+            {
+              "timestamp": "2026-12-11T14:46:04.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The author submitted corrections to the proof of their article.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a26591841c2bfbb",
+                "messageId": "1a26591841c2bfbb",
+                "subject": "Corrections successfully submitted f=?utf-8?B?b3IgSkVQX0VWX0pFUDcwODI0LCBXaGVuIERvIEJheWVzaWFuIEFnZeKA?= =?utf-8?B?k1BlcmlvZOKAk0NvaG9ydCBGb3JlY2FzdHMgb2YgR2xvYmFsIEJ1cmRl?= n of Disease Estimates Outperform Naïve Baselines? An Out-of-Sample Evaluation Across Four Conditions, 31 Indian States and Three Forecast Origins.",
+                "from": "Wiley Online Proofing <onlineproofing@wiley.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Journal of Evaluation in Clinical Practice",
+          "manuscriptNumber": "JEP_EV_JEP70824",
+          "submittedDate": "2026-12-11T13:53:59.000Z",
+          "outcome": "active",
+          "status": "accepted",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-11T13:53:59.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "Proofs are ready for review; the author must check and submit corrections within 48 hours.",
+              "manuscriptNumber": "JEP_EV_JEP70824",
+              "source": {
+                "threadId": "1a26561d2e835d3c",
+                "messageId": "1a26561d2e835d3c",
+                "subject": "Action: Proof of JEP_EV_JEP70824 for Journal of Evaluation in Clinical Practice ready for review",
+                "from": "Wiley Online Proofing <onlineproofing@wiley.com>"
+              }
             }
           ]
         }
@@ -40274,10 +40677,44 @@
             "from": "noreply@wiley.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-11T13:53:59.000Z",
+          "journal": "Journal of Evaluation in Clinical Practice",
+          "eventType": "accepted",
+          "manuscriptNumber": "JEP_EV_JEP70824",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Proofs are ready for review; the author must check and submit corrections within 48 hours.",
+          "source": {
+            "threadId": "1a26561d2e835d3c",
+            "messageId": "1a26561d2e835d3c",
+            "subject": "Action: Proof of JEP_EV_JEP70824 for Journal of Evaluation in Clinical Practice ready for review",
+            "from": "Wiley Online Proofing <onlineproofing@wiley.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-11T14:46:04.000Z",
+          "journal": "Journal of Evaluation in Clinical Practice",
+          "eventType": "other",
+          "manuscriptNumber": null,
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author submitted corrections to the proof of their article.",
+          "source": {
+            "threadId": "1a26591841c2bfbb",
+            "messageId": "1a26591841c2bfbb",
+            "subject": "Corrections successfully submitted f=?utf-8?B?b3IgSkVQX0VWX0pFUDcwODI0LCBXaGVuIERvIEJheWVzaWFuIEFnZeKA?= =?utf-8?B?k1BlcmlvZOKAk0NvaG9ydCBGb3JlY2FzdHMgb2YgR2xvYmFsIEJ1cmRl?= n of Disease Estimates Outperform Naïve Baselines? An Out-of-Sample Evaluation Across Four Conditions, 31 Indian States and Three Forecast Origins.",
+            "from": "Wiley Online Proofing <onlineproofing@wiley.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-17T10:52:38.000Z",
-      "updatedAt": "2026-12-10T13:06:09.000Z",
+      "updatedAt": "2026-12-11T14:46:04.000Z",
       "deadline": null,
       "deadlineSource": null
     },
