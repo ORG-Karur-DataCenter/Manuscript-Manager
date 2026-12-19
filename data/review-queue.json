@@ -1,6 +1,25 @@
 {
   "review": [
     {
+      "timestamp": "2026-12-15T01:11:06.000Z",
+      "reason": "unverified medium-confidence call (second opinion switched off to save quota)",
+      "relevant": true,
+      "eventType": "new_submission",
+      "title": null,
+      "journal": "Springer Nature",
+      "subject": "Your manuscript is submitted. Here's what happens next.",
+      "from": "Springer Nature <springernature@research.springernature.com>",
+      "account": "dhibinvikash1@gmail.com",
+      "meta": {
+        "primaryProvider": "gemini-3.7-flash",
+        "primaryModel": "gemini-3.7-flash",
+        "primaryConfidence": "medium",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off"
+      }
+    },
+    {
       "timestamp": "2026-12-08T18:32:11.000Z",
       "reason": "The subject says \"The editorial office wants the file changed before review\" (sent_back), but it was read as under_review. One of the two is wrong.",
       "relevant": true,

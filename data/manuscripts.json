@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:55:36.888Z",
+  "generatedAt": "2026-12-19T13:40:14.852Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -4271,21 +4271,22 @@
       "id": "behind-the-operating-room-door-what-do-we-know-about-burnout-among-spi",
       "title": "Behind the operating room door: what do we know about burnout among spine surgeons? A systematic review and meta-analysis",
       "titleNormalized": "behind the operating room door what do we know about burnout among spine surgeons a systematic review and meta analysis",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "BJS Open",
       "currentManuscriptNumber": "BJS5-2026-12-1124",
-      "currentStatus": "Submitted",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "submissions": [
         {
@@ -4316,8 +4317,8 @@
           "journal": "BJS Open",
           "manuscriptNumber": "BJS5-2026-12-1124",
           "submittedDate": "2026-12-15T13:19:12.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -4332,6 +4333,19 @@
                 "messageId": "1a279db6d403c0ba",
                 "subject": "BJS Open - Manuscript ID BJS5-2026-12-1124 [email ref: SE-6-a]",
                 "from": "BJS Open <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-18T13:29:31.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was desk‑rejected and will not be published.",
+              "manuscriptNumber": "BJS5-2026-12-1124",
+              "source": {
+                "threadId": "1a28957f250b4bdc",
+                "messageId": "1a28957f250b4bdc",
+                "subject": "BJS Open - Decision on Manuscript ID BJS5-2026-12-1124 [email ref: DL-SW-5-a]",
+                "from": "Ville Sallinen <onbehalfof@manuscriptcentral.com>"
               }
             }
           ]
@@ -4371,10 +4385,27 @@
             "from": "BJS Open <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T13:29:31.000Z",
+          "journal": "BJS Open",
+          "eventType": "rejected",
+          "manuscriptNumber": "BJS5-2026-12-1124",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was desk‑rejected and will not be published.",
+          "source": {
+            "threadId": "1a28957f250b4bdc",
+            "messageId": "1a28957f250b4bdc",
+            "subject": "BJS Open - Decision on Manuscript ID BJS5-2026-12-1124 [email ref: DL-SW-5-a]",
+            "from": "Ville Sallinen <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T13:01:34.000Z",
-      "updatedAt": "2026-12-15T13:19:12.000Z"
+      "updatedAt": "2026-12-18T13:29:31.000Z"
     },
     {
       "id": "beyond-body-mass-index-obesity-and-adult-spinal-deformity-surgery-sepa",
@@ -7284,14 +7315,14 @@
       "id": "comparative-physicochemical-biochemical-growth-factor-and-cytokine-cha",
       "title": "Comparative Physicochemical, Biochemical, Growth Factor and Cytokine Characterization of Platelet-Rich Plasma and Plasma Rich in Growth Factors (PRGF)",
       "titleNormalized": "comparative physicochemical biochemical growth factor and cytokine characterization of platelet rich plasma and plasma rich in growth factors prgf",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": false,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "World Journal of Experimental Medicine",
       "currentManuscriptNumber": "126815",
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentStatus": "Published",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -7302,8 +7333,8 @@
           "journal": "World Journal of Experimental Medicine",
           "manuscriptNumber": "126815",
           "submittedDate": "2026-08-24T04:13:17.000Z",
-          "outcome": "active",
-          "status": "accepted",
+          "outcome": "published",
+          "status": "published",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -7383,6 +7414,19 @@
                 "messageId": "1a20ce4d3af352ae",
                 "subject": "Acceptance of Manuscript No: 126815 for Publication in World Journal of Experimental Medicine",
                 "from": "BPG Publication Fee <publicationfee@wjgnet.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-18T07:14:05.000Z",
+              "eventType": "published",
+              "revisionRound": null,
+              "note": "The manuscript has been published online and the author is asked to complete a mandatory evaluation within one week.",
+              "manuscriptNumber": "126815",
+              "source": {
+                "threadId": "1a288003bd184438",
+                "messageId": "1a288003bd184438",
+                "subject": "World Journal of Experimental Medicine Manuscript Publication-Manuscript NO: 126815",
+                "from": "BPG Editorial Office <editorialoffice@wjgnet.com>"
               }
             }
           ]
@@ -7492,10 +7536,27 @@
             "from": "BPG Publication Fee <publicationfee@wjgnet.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T07:14:05.000Z",
+          "journal": "World Journal of Experimental Medicine",
+          "eventType": "published",
+          "manuscriptNumber": "126815",
+          "label": "Published",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been published online and the author is asked to complete a mandatory evaluation within one week.",
+          "source": {
+            "threadId": "1a288003bd184438",
+            "messageId": "1a288003bd184438",
+            "subject": "World Journal of Experimental Medicine Manuscript Publication-Manuscript NO: 126815",
+            "from": "BPG Editorial Office <editorialoffice@wjgnet.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-24T04:13:17.000Z",
-      "updatedAt": "2026-11-24T09:30:47.000Z",
+      "updatedAt": "2026-12-18T07:14:05.000Z",
       "deadline": null,
       "deadlineSource": null
     },
@@ -17036,15 +17097,15 @@
       "id": "hidden-clocks-a-census-of-manuscript-timeline-disclosure-in-5-188-medl",
       "title": "Hidden clocks: a census of manuscript timeline disclosure in 5,188 MEDLINE journals and an audit of advertised review times in 36 orthopaedic journals",
       "titleNormalized": "hidden clocks a census of manuscript timeline disclosure in 5 188 medline journals and an audit of advertised review times in 36 orthopaedic journals",
-      "bucket": "in_review",
+      "bucket": "revisions_pending",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "actionFlag": true,
+      "actionLabel": "Revision  requested",
       "currentJournal": "Humanities and Social Sciences Communications",
       "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentStatus": "Revision requested",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -17133,7 +17194,7 @@
           "manuscriptNumber": null,
           "submittedDate": "2026-10-27T13:10:51.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "revision_requested",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -17148,6 +17209,19 @@
                 "messageId": "1a17d7c2b48facb2",
                 "subject": "Track the status of your submission to Humanities and Social Sciences Communications",
                 "from": "info@researchsquare.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-15T05:33:36.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": null,
+              "note": "The authors are requested to revise the manuscript and verify author details before resubmission.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2783138cbf4bdb",
+                "messageId": "1a2783138cbf4bdb",
+                "subject": "Humanities and Social Sciences Communications: Decision on \"Hidden clocks: a census of manuscript timeline disclosure in 5,188 MEDLINE journals and an audit of advertised review times in 36 orthopaedic journals\"",
+                "from": "Humanities and Social Sciences Communications <do-not-reply@springernature.com>"
               }
             }
           ]
@@ -17238,10 +17312,27 @@
             "from": "info@researchsquare.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T05:33:36.000Z",
+          "journal": "Humanities and Social Sciences Communications",
+          "eventType": "revision_requested",
+          "manuscriptNumber": null,
+          "label": "Revision requested",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The authors are requested to revise the manuscript and verify author details before resubmission.",
+          "source": {
+            "threadId": "1a2783138cbf4bdb",
+            "messageId": "1a2783138cbf4bdb",
+            "subject": "Humanities and Social Sciences Communications: Decision on \"Hidden clocks: a census of manuscript timeline disclosure in 5,188 MEDLINE journals and an audit of advertised review times in 36 orthopaedic journals\"",
+            "from": "Humanities and Social Sciences Communications <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-10-06T13:54:23.000Z",
-      "updatedAt": "2026-10-27T13:10:51.000Z"
+      "updatedAt": "2026-12-15T05:33:36.000Z"
     },
     {
       "id": "high-body-mass-index-attributable-musculoskeletal-burden-across-indian",
@@ -25357,7 +25448,7 @@
       "actionLabel": null,
       "currentJournal": "Sports Medicine - Open",
       "currentManuscriptNumber": "SMOA-D-26-01470",
-      "currentStatus": "Submitted",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -25371,8 +25462,8 @@
           "journal": "Sports Medicine - Open",
           "manuscriptNumber": "SMOA-D-26-01470",
           "submittedDate": "2026-12-03T11:07:48.000Z",
-          "outcome": "active",
-          "status": "sent_back",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -25412,6 +25503,19 @@
                 "threadId": "1a25096b741be369",
                 "messageId": "1a25096b741be369",
                 "subject": "Thank you for approving your submission to  Sports Medicine - Open",
+                "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-15T00:29:29.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The editor rejected the submitted letter, stating it does not add sufficient value to the literature.",
+              "manuscriptNumber": "SMOA-D-26-01470",
+              "source": {
+                "threadId": "1a2771abb5102951",
+                "messageId": "1a2771abb5102951",
+                "subject": "Decision on your submission to Sports Medicine - Open - SMOA-D-26-01470 - [EMID:cbe092633569eee1]",
                 "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
               }
             }
@@ -25514,10 +25618,27 @@
             "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T00:29:29.000Z",
+          "journal": "Sports Medicine - Open",
+          "eventType": "rejected",
+          "manuscriptNumber": "SMOA-D-26-01470",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The editor rejected the submitted letter, stating it does not add sufficient value to the literature.",
+          "source": {
+            "threadId": "1a2771abb5102951",
+            "messageId": "1a2771abb5102951",
+            "subject": "Decision on your submission to Sports Medicine - Open - SMOA-D-26-01470 - [EMID:cbe092633569eee1]",
+            "from": "Sports Medicine - Open Editorial Office <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-03T11:07:48.000Z",
-      "updatedAt": "2026-12-07T12:59:44.000Z"
+      "updatedAt": "2026-12-15T00:29:29.000Z"
     },
     {
       "id": "letter-to-the-editor-regarding-early-spine-surgery-is-associated-with-",
@@ -25752,6 +25873,19 @@
                 "subject": "Verify your authorship and copyright for a submission to JOT",
                 "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-14T18:01:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author is asked to verify authorship and complete disclosures for a submitted manuscript.",
+              "manuscriptNumber": "JOT-26-1058",
+              "source": {
+                "threadId": "1a275b7acd9ded2a",
+                "messageId": "1a275b7acd9ded2a",
+                "subject": "Verify your authorship and copyright for a submission to JOT",
+                "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
+              }
             }
           ]
         }
@@ -25790,10 +25924,27 @@
             "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-14T18:01:34.000Z",
+          "journal": "Journal of Orthopaedic Trauma",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JOT-26-1058",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author is asked to verify authorship and complete disclosures for a submitted manuscript.",
+          "source": {
+            "threadId": "1a275b7acd9ded2a",
+            "messageId": "1a275b7acd9ded2a",
+            "subject": "Verify your authorship and copyright for a submission to JOT",
+            "from": "The Journal of Orthopaedic Trauma <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-30T21:00:32.000Z",
-      "updatedAt": "2026-12-09T08:07:33.000Z"
+      "updatedAt": "2026-12-14T18:01:34.000Z"
     },
     {
       "id": "letter-to-the-editor-regarding-rod-geometry-and-material-characteristi",
@@ -26197,9 +26348,34 @@
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Sathish Muthu"
+        "Sathish Muthu",
+        "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
       "submissions": [
+        {
+          "journal": "RMD Open",
+          "manuscriptNumber": "rmdopen-2026-008029",
+          "submittedDate": "2026-12-13T16:50:33.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-13T16:50:33.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "rmdopen-2026-008029",
+              "source": {
+                "threadId": "1a270503288b5b49",
+                "messageId": "1a270503288b5b49",
+                "subject": "rmdopen-2026-008029 - Manuscript",
+                "from": "RMD Open <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        },
         {
           "journal": "Global Spine Journal",
           "manuscriptNumber": "GSJ-26-2691",
@@ -26226,6 +26402,23 @@
         }
       ],
       "timeline": [
+        {
+          "timestamp": "2026-12-13T16:50:33.000Z",
+          "journal": "RMD Open",
+          "eventType": "new_submission",
+          "manuscriptNumber": "rmdopen-2026-008029",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "1a270503288b5b49",
+            "messageId": "1a270503288b5b49",
+            "subject": "rmdopen-2026-008029 - Manuscript",
+            "from": "RMD Open <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
         {
           "timestamp": "2026-12-18T18:39:54.000Z",
           "journal": "Global Spine Journal",
@@ -40172,6 +40365,19 @@
                 "subject": "Copyright Agreement - The burden of mental disorders across the states of India, 1990–2023, and the gap between need and provision: a subnational analysis from the Global Burden of Disease Study 2023",
                 "from": "Indian Journal of Psychiatry <donotreply_uniprr@wolterskluwer.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-15T12:56:12.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The journal requests the co-author to complete the copyright agreement for a submitted manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a279c571bdff306",
+                "messageId": "1a279c65c6154613",
+                "subject": "Copyright Agreement - The burden of mental disorders across the states of India, 1990–2023, and the gap between need and provision: a subnational analysis from the Global Burden of Disease Study 2023",
+                "from": "Indian Journal of Psychiatry <donotreply_uniprr@wolterskluwer.com>"
+              }
             }
           ]
         }
@@ -40193,10 +40399,27 @@
             "from": "Indian Journal of Psychiatry <donotreply_uniprr@wolterskluwer.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T12:56:12.000Z",
+          "journal": "Indian Journal of Psychiatry",
+          "eventType": "other",
+          "manuscriptNumber": null,
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal requests the co-author to complete the copyright agreement for a submitted manuscript.",
+          "source": {
+            "threadId": "1a279c571bdff306",
+            "messageId": "1a279c65c6154613",
+            "subject": "Copyright Agreement - The burden of mental disorders across the states of India, 1990–2023, and the gap between need and provision: a subnational analysis from the Global Burden of Disease Study 2023",
+            "from": "Indian Journal of Psychiatry <donotreply_uniprr@wolterskluwer.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-15T12:55:12.000Z",
-      "updatedAt": "2026-12-15T12:55:12.000Z"
+      "updatedAt": "2026-12-15T12:56:12.000Z"
     },
     {
       "id": "the-burden-of-mental-disorders-in-india-and-its-states-1990-2023-and-t",
@@ -43726,6 +43949,74 @@
       ],
       "createdAt": "2026-11-23T12:18:22.000Z",
       "updatedAt": "2026-11-23T12:18:22.000Z"
+    },
+    {
+      "id": "wound-regeneration",
+      "title": "Wound Regeneration",
+      "titleNormalized": "wound regeneration",
+      "bucket": "published",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Published",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-18T10:52:36.000Z",
+          "outcome": "published",
+          "status": "published",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-18T10:52:36.000Z",
+              "eventType": "published",
+              "revisionRound": null,
+              "note": "Springer Nature confirmed the publication of the eBook 'Wound Regeneration' on Springer Nature Link.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a288c848cdc3bdf",
+                "messageId": "1a288c848cdc3bdf",
+                "subject": "Your personal eBook: Wound Regeneration",
+                "from": "alerts@springernature.com"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-18T10:52:36.000Z",
+          "journal": "Springer Nature",
+          "eventType": "published",
+          "manuscriptNumber": null,
+          "label": "Published",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Springer Nature confirmed the publication of the eBook 'Wound Regeneration' on Springer Nature Link.",
+          "source": {
+            "threadId": "1a288c848cdc3bdf",
+            "messageId": "1a288c848cdc3bdf",
+            "subject": "Your personal eBook: Wound Regeneration",
+            "from": "alerts@springernature.com"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-18T10:52:36.000Z",
+      "updatedAt": "2026-12-18T10:52:36.000Z"
     }
   ],
   "editedAt": "2026-09-16T19:36:12.297Z"
