@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:17:33.631Z",
+  "generatedAt": "2026-12-19T00:55:36.888Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -1323,23 +1323,24 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentJournal": "BMC Global and Public Health",
+      "currentManuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Sathish Muthu"
+        "Sathish Muthu",
+        "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
       "submissions": [
         {
           "journal": "BMC Global and Public Health",
           "manuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
           "submittedDate": "2026-12-17T05:52:50.000Z",
-          "outcome": "active",
-          "status": "sent_back",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -1354,6 +1355,19 @@
                 "messageId": "1a2828f7ef7412a4",
                 "subject": "Re: BMC Global and Public Health-Amendment required | MSID : 7c0c3b01-334b-4937-839c-82dafcb89541",
                 "from": "Madhavan C <madhavan.c2402@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-18T10:51:51.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected by BMC Global and Public Health.",
+              "manuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
+              "source": {
+                "threadId": "1a288c3e8f84dc02",
+                "messageId": "1a288c799b4579b6",
+                "subject": "Decision on your submission to BMC Global and Public Health",
+                "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
               }
             }
           ]
@@ -1421,10 +1435,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T10:51:51.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "rejected",
+          "manuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected by BMC Global and Public Health.",
+          "source": {
+            "threadId": "1a288c3e8f84dc02",
+            "messageId": "1a288c799b4579b6",
+            "subject": "Decision on your submission to BMC Global and Public Health",
+            "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-17T05:53:56.000Z",
-      "updatedAt": "2026-12-17T05:53:56.000Z"
+      "updatedAt": "2026-12-18T10:51:51.000Z"
     },
     {
       "id": "adopter-or-innovator-india-s-and-the-who-south-east-asia-region-s-cont",
@@ -2206,9 +2237,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "BMC Global and Public Health",
-      "currentManuscriptNumber": "6494dddd-4f43-4440-82db-13a03dc4bec3",
-      "currentStatus": "Rejected",
+      "currentJournal": "Drug and Alcohol Dependence Reports",
+      "currentManuscriptNumber": "DADR-D-26-00320",
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -2304,6 +2335,43 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Drug and Alcohol Dependence Reports",
+          "manuscriptNumber": "DADR-D-26-00320",
+          "submittedDate": "2026-12-18T19:15:30.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-18T19:15:30.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and assigned a manuscript number.",
+              "manuscriptNumber": "DADR-D-26-00320",
+              "source": {
+                "threadId": "1a28a94b3ea82944",
+                "messageId": "1a28a94b3ea82944",
+                "subject": "DADR-D-26-00320 - Confirming your submission to Drug and Alcohol Dependence Reports",
+                "from": "Drug and Alcohol Dependence Reports <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-18T19:15:30.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The journal requests the co-author to confirm their contribution to the submitted manuscript.",
+              "manuscriptNumber": "DADR-D-26-00320",
+              "source": {
+                "threadId": "1a28a94b3ba6a33c",
+                "messageId": "1a28a94b3ba6a33c",
+                "subject": "Please verify your contribution to Alcohol-attributable injury burden across Indian states, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023",
+                "from": "Drug and Alcohol Dependence Reports <em@editorialmanager.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -2395,10 +2463,44 @@
             "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T19:15:30.000Z",
+          "journal": "Drug and Alcohol Dependence Reports",
+          "eventType": "new_submission",
+          "manuscriptNumber": "DADR-D-26-00320",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and assigned a manuscript number.",
+          "source": {
+            "threadId": "1a28a94b3ea82944",
+            "messageId": "1a28a94b3ea82944",
+            "subject": "DADR-D-26-00320 - Confirming your submission to Drug and Alcohol Dependence Reports",
+            "from": "Drug and Alcohol Dependence Reports <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T19:15:30.000Z",
+          "journal": "Drug and Alcohol Dependence Reports",
+          "eventType": "other",
+          "manuscriptNumber": "DADR-D-26-00320",
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal requests the co-author to confirm their contribution to the submitted manuscript.",
+          "source": {
+            "threadId": "1a28a94b3ba6a33c",
+            "messageId": "1a28a94b3ba6a33c",
+            "subject": "Please verify your contribution to Alcohol-attributable injury burden across Indian states, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023",
+            "from": "Drug and Alcohol Dependence Reports <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T15:39:54.000Z",
-      "updatedAt": "2026-12-14T12:58:49.000Z"
+      "updatedAt": "2026-12-18T19:15:30.000Z"
     },
     {
       "id": "alcohol-attributable-injury-burden-across-indian-states-1990-2023-a-su-2",
@@ -3724,6 +3826,74 @@
       "reviewReason": "\"Wolters Kluwer\" is a publisher, not a journal. No journal is recorded for it (a book chapter has none) — set it, or leave it."
     },
     {
+      "id": "are-health-inequalities-between-india-s-states-narrowing-a-theory-guid",
+      "title": "Are health inequalities between India's states narrowing? A theory-guided, robustness-tested analysis of ten conditions, 1990–2023",
+      "titleNormalized": "are health inequalities between india s states narrowing a theory guided robustness tested analysis of ten conditions 1990 2023",
+      "bucket": "needs_action",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Are health inequalities between India's states narrowing? A robustness-tested analysis of ten conditions, 1990–2023\" (0.95). Confirm these are different papers.",
+      "needsActionReason": "rejected_needs_resubmission",
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "International Journal for Equity in Health",
+      "currentManuscriptNumber": "ddd01f21-5746-47b4-a95f-3286701799de",
+      "currentStatus": "Rejected",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "International Journal for Equity in Health",
+          "manuscriptNumber": "ddd01f21-5746-47b4-a95f-3286701799de",
+          "submittedDate": "2026-12-18T18:18:59.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-18T18:18:59.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected as out of scope.",
+              "manuscriptNumber": "ddd01f21-5746-47b4-a95f-3286701799de",
+              "source": {
+                "threadId": "1a28a6109a217b59",
+                "messageId": "1a28a6109a217b59",
+                "subject": "Decision on your submission to International Journal for Equity in Health",
+                "from": "International Journal for Equity in Health <dishankar.divakar@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-18T18:18:59.000Z",
+          "journal": "International Journal for Equity in Health",
+          "eventType": "rejected",
+          "manuscriptNumber": "ddd01f21-5746-47b4-a95f-3286701799de",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected as out of scope.",
+          "source": {
+            "threadId": "1a28a6109a217b59",
+            "messageId": "1a28a6109a217b59",
+            "subject": "Decision on your submission to International Journal for Equity in Health",
+            "from": "International Journal for Equity in Health <dishankar.divakar@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-18T18:18:59.000Z",
+      "updatedAt": "2026-12-18T18:18:59.000Z"
+    },
+    {
       "id": "armed-conflict-as-a-cause-of-spinal-cord-injury-in-204-countries-and-t",
       "title": "Armed conflict as a cause of spinal cord injury in 204 countries and territories, 1990–2023: an analysis of the Global Burden of Disease Study 2023",
       "titleNormalized": "armed conflict as a cause of spinal cord injury in 204 countries and territories 1990 2023 an analysis of the global burden of disease study 2023",
@@ -4014,7 +4184,7 @@
       "currentStatus": "Accepted (awaiting publication)",
       "deadline": null,
       "deadlineSource": null,
-      "doi": null,
+      "doi": "10.1007/978-981-92-9819-8",
       "publicationLink": null,
       "authorAccounts": [
         "Sathish Muthu"
@@ -4026,7 +4196,7 @@
           "submittedDate": "2026-12-17T15:56:46.000Z",
           "outcome": "active",
           "status": "accepted",
-          "doi": null,
+          "doi": "10.1007/978-981-92-9819-8",
           "publicationLink": null,
           "statusHistory": [
             {
@@ -4039,6 +4209,19 @@
                 "threadId": "1a284b869f3b5c55",
                 "messageId": "1a284b869f3b5c55",
                 "subject": "978-981-92-9818-1, 683448_1_En, (Chapter 12), Madhan Jeyaraman et al. (Eds): Evidence-based Regenerative Orthopaedics",
+                "from": "eproofing@springernature.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-18T14:30:39.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The author's corrections for the chapter have been received and will be processed for final publication.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28990263bec86e",
+                "messageId": "1a28990263bec86e",
+                "subject": "Confirmation mail for Chapter 10.1007/978-981-92-9819-8_12 Evidence-based Regenerative Orthopaedics",
                 "from": "eproofing@springernature.com"
               }
             }
@@ -4062,24 +4245,41 @@
             "from": "eproofing@springernature.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T14:30:39.000Z",
+          "journal": "Springer Nature",
+          "eventType": "other",
+          "manuscriptNumber": null,
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author's corrections for the chapter have been received and will be processed for final publication.",
+          "source": {
+            "threadId": "1a28990263bec86e",
+            "messageId": "1a28990263bec86e",
+            "subject": "Confirmation mail for Chapter 10.1007/978-981-92-9819-8_12 Evidence-based Regenerative Orthopaedics",
+            "from": "eproofing@springernature.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-17T15:56:46.000Z",
-      "updatedAt": "2026-12-17T15:56:46.000Z"
+      "updatedAt": "2026-12-18T14:30:39.000Z"
     },
     {
       "id": "behind-the-operating-room-door-what-do-we-know-about-burnout-among-spi",
       "title": "Behind the operating room door: what do we know about burnout among spine surgeons? A systematic review and meta-analysis",
       "titleNormalized": "behind the operating room door what do we know about burnout among spine surgeons a systematic review and meta analysis",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "rejected_needs_resubmission",
+      "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Human Resources for Health",
-      "currentManuscriptNumber": "44e62e89-7f80-4fcb-9883-311cd1bed9bc",
-      "currentStatus": "Rejected",
+      "currentJournal": "BJS Open",
+      "currentManuscriptNumber": "BJS5-2026-12-1124",
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -4111,6 +4311,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "BJS Open",
+          "manuscriptNumber": "BJS5-2026-12-1124",
+          "submittedDate": "2026-12-15T13:19:12.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-15T13:19:12.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "BJS5-2026-12-1124",
+              "source": {
+                "threadId": "1a279db6d403c0ba",
+                "messageId": "1a279db6d403c0ba",
+                "subject": "BJS Open - Manuscript ID BJS5-2026-12-1124 [email ref: SE-6-a]",
+                "from": "BJS Open <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -4130,10 +4354,27 @@
             "from": "Human Resources for Health <pia.sustal@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T13:19:12.000Z",
+          "journal": "BJS Open",
+          "eventType": "new_submission",
+          "manuscriptNumber": "BJS5-2026-12-1124",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "1a279db6d403c0ba",
+            "messageId": "1a279db6d403c0ba",
+            "subject": "BJS Open - Manuscript ID BJS5-2026-12-1124 [email ref: SE-6-a]",
+            "from": "BJS Open <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T13:01:34.000Z",
-      "updatedAt": "2026-12-09T13:01:34.000Z"
+      "updatedAt": "2026-12-15T13:19:12.000Z"
     },
     {
       "id": "beyond-body-mass-index-obesity-and-adult-spinal-deformity-surgery-sepa",
@@ -5438,6 +5679,74 @@
       ],
       "createdAt": "2026-12-12T17:28:29.000Z",
       "updatedAt": "2026-12-12T17:28:29.000Z"
+    },
+    {
+      "id": "cervical-spinal-cord-injury-across-the-states-of-india-1990-2023-falli-2",
+      "title": "Cervical spinal cord injury across the states of India, 1990–2023: falling rates, rising cases and a shifting cause mix in a subnational analysis of the Global Burden of Disease Study 2023",
+      "titleNormalized": "cervical spinal cord injury across the states of india 1990 2023 falling rates rising cases and a shifting cause mix in a subnational analysis of the global burden of disease study 2023",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Cervical spinal cord injury across the states of India, 1990–2023: falling rates, rising cases and a shifting cause mix in the Global Burden of Disease Study 2023\" (0.97). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "BMJ Global Health",
+      "currentManuscriptNumber": "bmjgh-2026-027823",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "BMJ Global Health",
+          "manuscriptNumber": "bmjgh-2026-027823",
+          "submittedDate": "2026-12-18T18:13:34.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-18T18:13:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "bmjgh-2026-027823",
+              "source": {
+                "threadId": "1a28a5c006daaf23",
+                "messageId": "1a28a5c006daaf23",
+                "subject": "BMJ Global Health - Manuscript ID bmjgh-2026-027823",
+                "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-18T18:13:34.000Z",
+          "journal": "BMJ Global Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": "bmjgh-2026-027823",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "1a28a5c006daaf23",
+            "messageId": "1a28a5c006daaf23",
+            "subject": "BMJ Global Health - Manuscript ID bmjgh-2026-027823",
+            "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-18T18:13:34.000Z",
+      "updatedAt": "2026-12-18T18:13:34.000Z"
     },
     {
       "id": "cervical-spinal-cord-injury-by-external-cause-in-204-countries-and-ter",
@@ -14661,7 +14970,7 @@
         },
         {
           "journal": "The Lancet Healthy Longevity",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "THELANCETHEALTHYLONGEVITY-D-26-01666",
           "submittedDate": "2026-12-17T06:18:51.000Z",
           "outcome": "active",
           "status": "new_submission",
@@ -14678,6 +14987,32 @@
                 "threadId": "1a282a5461cbffa3",
                 "messageId": "1a282a74d4998d11",
                 "subject": "Your PDF has been built and requires approval in The Lancet Healthy Longevity",
+                "from": "The Lancet Healthy Longevity Team <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-18T20:11:30.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The email informs the recipient they are listed as a contributing author and provides a link to track the manuscript's status.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28ac7fa5b10029",
+                "messageId": "1a28ac7fa5b10029",
+                "subject": "Track your recent Co-Authored submission to The Lancet Healthy Longevity",
+                "from": "The Lancet Healthy Longevity Team <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-18T20:11:31.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and will be assigned to an editor",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28ac7fb14a6ad7",
+                "messageId": "1a28ac7fb14a6ad7",
+                "subject": "The Lancet Healthy Longevity: Submission Confirmation",
                 "from": "The Lancet Healthy Longevity Team <em@editorialmanager.com>"
               }
             }
@@ -14735,10 +15070,44 @@
             "from": "The Lancet Healthy Longevity Team <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T20:11:30.000Z",
+          "journal": "The Lancet Healthy Longevity",
+          "eventType": "other",
+          "manuscriptNumber": null,
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The email informs the recipient they are listed as a contributing author and provides a link to track the manuscript's status.",
+          "source": {
+            "threadId": "1a28ac7fa5b10029",
+            "messageId": "1a28ac7fa5b10029",
+            "subject": "Track your recent Co-Authored submission to The Lancet Healthy Longevity",
+            "from": "The Lancet Healthy Longevity Team <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T20:11:31.000Z",
+          "journal": "The Lancet Healthy Longevity",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and will be assigned to an editor",
+          "source": {
+            "threadId": "1a28ac7fb14a6ad7",
+            "messageId": "1a28ac7fb14a6ad7",
+            "subject": "The Lancet Healthy Longevity: Submission Confirmation",
+            "from": "The Lancet Healthy Longevity Team <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-14T05:24:40.000Z",
-      "updatedAt": "2026-12-17T06:18:51.000Z"
+      "updatedAt": "2026-12-18T20:11:31.000Z"
     },
     {
       "id": "ferroptosis-in-osteoarthritis-a-novel-mechanism-of-chondrocyte-death",
@@ -25712,6 +26081,173 @@
       "updatedAt": "2026-12-15T17:58:37.000Z"
     },
     {
+      "id": "longer-lives-more-years-in-ill-health-healthy-life-expectancy-across-3-2",
+      "title": "Longer lives, more years in ill health: healthy life expectancy across 31 Indian states and union territories benchmarked against Socio-demographic Index expectations, 1990–2023",
+      "titleNormalized": "longer lives more years in ill health healthy life expectancy across 31 indian states and union territories benchmarked against socio demographic index expectations 1990 2023",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Longer lives, more years in ill health: healthy life expectancy across 31 Indian states and union territories benchmarked against Socio-demographic Index expectations, 1990–2023. An analysis of the Global Burden of Disease Study 2023\" (0.92). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "SSM - Population Health",
+      "currentManuscriptNumber": "SSMPH-D-26-02805",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu",
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "SSM - Population Health",
+          "manuscriptNumber": "SSMPH-D-26-02805",
+          "submittedDate": "2026-12-18T18:23:35.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-18T18:23:35.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and assigned a number, confirming submission",
+              "manuscriptNumber": "SSMPH-D-26-02805",
+              "source": {
+                "threadId": "1a28a652cc987830",
+                "messageId": "1a28a652cc987830",
+                "subject": "Submission to SSM - Population Health - manuscript number",
+                "from": "SSM - Population Health <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-18T18:23:35.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The recipient is requested to verify their co-authorship for a submitted manuscript.",
+              "manuscriptNumber": "SSMPH-D-26-02805",
+              "source": {
+                "threadId": "1a28a652d95a9061",
+                "messageId": "1a28a652d95a9061",
+                "subject": "Confirm co-authorship of submission to SSM - Population Health",
+                "from": "SSM - Population Health <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-18T18:23:35.000Z",
+          "journal": "SSM - Population Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": "SSMPH-D-26-02805",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and assigned a number, confirming submission",
+          "source": {
+            "threadId": "1a28a652cc987830",
+            "messageId": "1a28a652cc987830",
+            "subject": "Submission to SSM - Population Health - manuscript number",
+            "from": "SSM - Population Health <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T18:23:35.000Z",
+          "journal": "SSM - Population Health",
+          "eventType": "other",
+          "manuscriptNumber": "SSMPH-D-26-02805",
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The recipient is requested to verify their co-authorship for a submitted manuscript.",
+          "source": {
+            "threadId": "1a28a652d95a9061",
+            "messageId": "1a28a652d95a9061",
+            "subject": "Confirm co-authorship of submission to SSM - Population Health",
+            "from": "SSM - Population Health <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-18T18:23:35.000Z",
+      "updatedAt": "2026-12-18T18:23:35.000Z"
+    },
+    {
+      "id": "low-back-pain-attributable-to-occupational-ergonomic-factors-across-in",
+      "title": "Low Back Pain Attributable to Occupational Ergonomic Factors Across Indian States, 1990–2023: Estimates and Uncertainty From the Global Burden of Disease Study 2023",
+      "titleNormalized": "low back pain attributable to occupational ergonomic factors across indian states 1990 2023 estimates and uncertainty from the global burden of disease study 2023",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Global Spine Journal",
+      "currentManuscriptNumber": "GSJ-26-2691",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-26-2691",
+          "submittedDate": "2026-12-18T18:39:54.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-18T18:39:54.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": "GSJ-26-2691",
+              "source": {
+                "threadId": "1a28a741cfc56446",
+                "messageId": "1a28a741cfc56446",
+                "subject": "Global Spine Journal  GSJ-26-2691",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-18T18:39:54.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": "GSJ-26-2691",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "1a28a741cfc56446",
+            "messageId": "1a28a741cfc56446",
+            "subject": "Global Spine Journal  GSJ-26-2691",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-18T18:39:54.000Z",
+      "updatedAt": "2026-12-18T18:39:54.000Z"
+    },
+    {
       "id": "low-dose-olanzapine-for-postoperative-nausea-a-comparator-below-guidel",
       "title": "Low-dose olanzapine for postoperative nausea: a comparator below guideline prophylaxis and an endpoint altered by rescue treatment. Comment on Prueksaritanond et al.",
       "titleNormalized": "low dose olanzapine for postoperative nausea a comparator below guideline prophylaxis and an endpoint altered by rescue treatment comment on prueksaritanond et al",
@@ -34579,6 +35115,105 @@
       "updatedAt": "2026-12-14T10:06:28.000Z"
     },
     {
+      "id": "regional-plane-blocks-and-local-infiltration-for-analgesia-after-lumba",
+      "title": "Regional plane blocks and local infiltration for analgesia after lumbar spine surgery: a systematic review and network meta-analysis of 118 randomised trials",
+      "titleNormalized": "regional plane blocks and local infiltration for analgesia after lumbar spine surgery a systematic review and network meta analysis of 118 randomised trials",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "eClinicalMedicine",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu",
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "eClinicalMedicine",
+          "manuscriptNumber": "eclinm-D-26-07013",
+          "submittedDate": "2026-12-18T17:41:34.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-18T17:41:34.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and will be assigned to an editor.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28a3eb29180aa3",
+                "messageId": "1a28a3eb29180aa3",
+                "subject": "eClinicalMedicine: Submission Confirmation",
+                "from": "eClinicalMedicine Team <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-18T17:41:34.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The recipient is listed as a co‑author and invited to track the status of the submitted manuscript",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28a3eb49967163",
+                "messageId": "1a28a3eb49967163",
+                "subject": "Track your recent Co-Authored submission to eClinicalMedicine",
+                "from": "eClinicalMedicine Team <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-18T17:41:34.000Z",
+          "journal": "eClinicalMedicine",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and will be assigned to an editor.",
+          "source": {
+            "threadId": "1a28a3eb29180aa3",
+            "messageId": "1a28a3eb29180aa3",
+            "subject": "eClinicalMedicine: Submission Confirmation",
+            "from": "eClinicalMedicine Team <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T17:41:34.000Z",
+          "journal": "eClinicalMedicine",
+          "eventType": "other",
+          "manuscriptNumber": null,
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The recipient is listed as a co‑author and invited to track the status of the submitted manuscript",
+          "source": {
+            "threadId": "1a28a3eb49967163",
+            "messageId": "1a28a3eb49967163",
+            "subject": "Track your recent Co-Authored submission to eClinicalMedicine",
+            "from": "eClinicalMedicine Team <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-18T17:41:34.000Z",
+      "updatedAt": "2026-12-18T17:41:34.000Z"
+    },
+    {
       "id": "reoperation-and-severity-graded-complications-after-three-level-hybrid",
       "title": "Reoperation and severity-graded complications after three-level hybrid...",
       "titleNormalized": "reoperation and severity graded complications after three level hybrid",
@@ -35301,7 +35936,8 @@
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Sathish Muthu"
+        "Sathish Muthu",
+        "Dhibin Vikash Kolarpatti Ponnusamy"
       ],
       "submissions": [
         {
@@ -35349,6 +35985,19 @@
                 "subject": "Patient Safety in Surgery: Decision on \"Risk calculator for hip fracture surgery in frail patients: a critical appraisal\"",
                 "from": "Patient Safety in Surgery <do-not-reply@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-17T12:46:04.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The author's manuscript has been accepted for publication and the author is asked to complete publishing steps.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28409ce2b65a4c",
+                "messageId": "1a28409ce2b65a4c",
+                "subject": "Patient Safety in Surgery: Next steps for publishing your article",
+                "from": "do-not-reply@springernature.com"
+              }
             }
           ]
         }
@@ -35387,10 +36036,95 @@
             "from": "Patient Safety in Surgery <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-17T12:46:04.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": null,
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author's manuscript has been accepted for publication and the author is asked to complete publishing steps.",
+          "source": {
+            "threadId": "1a28409ce2b65a4c",
+            "messageId": "1a28409ce2b65a4c",
+            "subject": "Patient Safety in Surgery: Next steps for publishing your article",
+            "from": "do-not-reply@springernature.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-11T17:46:21.000Z",
-      "updatedAt": "2026-12-14T13:19:42.000Z"
+      "updatedAt": "2026-12-17T12:46:04.000Z"
+    },
+    {
+      "id": "road-users-and-cervical-spinal-cord-injury-in-204-countries-and-territ",
+      "title": "Road users and cervical spinal cord injury in 204 countries and territories, 1990–2023: the rising burden among motorcyclists in the Global Burden of Disease Study 2023",
+      "titleNormalized": "road users and cervical spinal cord injury in 204 countries and territories 1990 2023 the rising burden among motorcyclists in the global burden of disease study 2023",
+      "bucket": "needs_action",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Armed conflict as a cause of spinal cord injury in 204 countries and territories, 1990–2023: an analysis of the Global Burden of Disease Study 2023\" (0.83). Confirm these are different papers.",
+      "needsActionReason": "rejected_needs_resubmission",
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "BMC Global and Public Health",
+      "currentManuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+      "currentStatus": "Rejected",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "BMC Global and Public Health",
+          "manuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+          "submittedDate": "2026-12-18T10:47:49.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-18T10:47:49.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected.",
+              "manuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+              "source": {
+                "threadId": "1a288c3e8f84dc02",
+                "messageId": "1a288c3e8f84dc02",
+                "subject": "Decision on your submission to BMC Global and Public Health",
+                "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-18T10:47:49.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "rejected",
+          "manuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected.",
+          "source": {
+            "threadId": "1a288c3e8f84dc02",
+            "messageId": "1a288c3e8f84dc02",
+            "subject": "Decision on your submission to BMC Global and Public Health",
+            "from": "BMC Global and Public Health <bmcglobalpublichealth@biomedcentral.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-18T10:47:49.000Z",
+      "updatedAt": "2026-12-18T10:47:49.000Z"
     },
     {
       "id": "role-of-extracellular-matrix-remodeling-in-diabetic-wound-healing",
@@ -37861,19 +38595,19 @@
     },
     {
       "id": "supplemental-rods-clinical-consequences-and-salvage-of-rod-fracture-af",
-      "title": "Supplemental Rods, Clinical Consequences and Salvage of Rod Fracture After Adult Spinal Deformity Surgery: A Systematic Review and Meta-Analysis",
+      "title": "Supplemental Rods, Clinical Consequences and Salvage of Rod Fracture After Adult Spinal Deformity Surgery: A Systematic Review and Meta- Analysis",
       "titleNormalized": "supplemental rods clinical consequences and salvage of rod fracture after adult spinal deformity surgery a systematic review and meta analysis",
       "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "rejected_needs_resubmission",
-      "actionFlag": false,
-      "actionLabel": null,
-      "currentJournal": "Journal of Orthopaedic Translation",
-      "currentManuscriptNumber": "JOTr-D-26-02263",
-      "currentStatus": "Rejected",
-      "deadline": null,
-      "deadlineSource": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
+      "currentJournal": "Neurosurgical Review",
+      "currentManuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-20T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -37926,6 +38660,30 @@
                 "messageId": "1a25d3bdaac88ee4",
                 "subject": "Decision on submission to Journal of Orthopaedic Translation",
                 "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Neurosurgical Review",
+          "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa",
+          "submittedDate": "2026-12-18T14:05:32.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-18T14:05:32.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned after technical check and the author must correct it within 2 days.",
+              "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa",
+              "source": {
+                "threadId": "1a28978ef5e4916c",
+                "messageId": "1a28978ef5e4916c",
+                "subject": "Re: Neurosurgical Review-Amendment required",
+                "from": "Springer Nature Submissions <jenine.navarro@springernature.com>"
               }
             }
           ]
@@ -37982,10 +38740,31 @@
             "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T14:05:32.000Z",
+          "journal": "Neurosurgical Review",
+          "eventType": "sent_back",
+          "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-20T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned after technical check and the author must correct it within 2 days.",
+          "source": {
+            "threadId": "1a28978ef5e4916c",
+            "messageId": "1a28978ef5e4916c",
+            "subject": "Re: Neurosurgical Review-Amendment required",
+            "from": "Springer Nature Submissions <jenine.navarro@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-28T17:36:29.000Z",
-      "updatedAt": "2026-12-09T23:55:33.000Z"
+      "updatedAt": "2026-12-18T14:05:32.000Z"
     },
     {
       "id": "surgery-versus-botulinum-toxin-for-poststroke-spasticity-a-selected-po",
@@ -39350,6 +40129,74 @@
       "deadline": null,
       "deadlineSource": null,
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with."
+    },
+    {
+      "id": "the-burden-of-mental-disorders-across-the-states-of-india-1990-2023-an",
+      "title": "The burden of mental disorders across the states of India, 1990–2023, and the gap between need and provision: a subnational analysis from the Global Burden of Disease Study 2023",
+      "titleNormalized": "the burden of mental disorders across the states of india 1990 2023 and the gap between need and provision a subnational analysis from the global burden of disease study 2023",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"The burden of mental disorders in India and its states, 1990-2023, and the mental health system response: a subnational analysis from the Global Burden of Disease Study 2023\" (0.83). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Indian Journal of Psychiatry",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Accepted (awaiting publication)",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Indian Journal of Psychiatry",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-15T12:55:12.000Z",
+          "outcome": "active",
+          "status": "accepted",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-15T12:55:12.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The journal asks the co-author to complete a copyright agreement for their submitted manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a279c571bdff306",
+                "messageId": "1a279c571bdff306",
+                "subject": "Copyright Agreement - The burden of mental disorders across the states of India, 1990–2023, and the gap between need and provision: a subnational analysis from the Global Burden of Disease Study 2023",
+                "from": "Indian Journal of Psychiatry <donotreply_uniprr@wolterskluwer.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-15T12:55:12.000Z",
+          "journal": "Indian Journal of Psychiatry",
+          "eventType": "accepted",
+          "manuscriptNumber": null,
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal asks the co-author to complete a copyright agreement for their submitted manuscript.",
+          "source": {
+            "threadId": "1a279c571bdff306",
+            "messageId": "1a279c571bdff306",
+            "subject": "Copyright Agreement - The burden of mental disorders across the states of India, 1990–2023, and the gap between need and provision: a subnational analysis from the Global Burden of Disease Study 2023",
+            "from": "Indian Journal of Psychiatry <donotreply_uniprr@wolterskluwer.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-15T12:55:12.000Z",
+      "updatedAt": "2026-12-15T12:55:12.000Z"
     },
     {
       "id": "the-burden-of-mental-disorders-in-india-and-its-states-1990-2023-and-t",
