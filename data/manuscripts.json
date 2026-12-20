@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:39:54.958Z",
+  "generatedAt": "2026-12-20T22:38:06.756Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -14284,6 +14284,74 @@
       "updatedAt": "2026-05-02T16:59:06.000Z"
     },
     {
+      "id": "exposome-and-musculoskeletal-health-environmental-determinants-biologi",
+      "title": "Exposome and Musculoskeletal Health: Environmental Determinants, Biological Mechanisms, and Implications for Precision Musculoskeletal Medicine. A Scoping Review",
+      "titleNormalized": "exposome and musculoskeletal health environmental determinants biological mechanisms and implications for precision musculoskeletal medicine a scoping review",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-16T12:33:02.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-16T12:33:02.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and a submission acknowledgement was sent.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a27ed787dcc10d1",
+                "messageId": "1a27ed787dcc10d1",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-16T12:33:02.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and a submission acknowledgement was sent.",
+          "source": {
+            "threadId": "1a27ed787dcc10d1",
+            "messageId": "1a27ed787dcc10d1",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-16T12:33:02.000Z",
+      "updatedAt": "2026-12-16T12:33:02.000Z"
+    },
+    {
       "id": "extended-antibiotic-prophylaxis-in-primary-total-knee-arthroplasty-a-n",
       "title": "Extended antibiotic prophylaxis in primary total knee arthroplasty: A narrative review of current evidence and controversies",
       "titleNormalized": "extended antibiotic prophylaxis in primary total knee arthroplasty a narrative review of current evidence and controversies",
@@ -21769,8 +21837,8 @@
           "journal": "Therapeutic Advances in Neurological Disorders",
           "manuscriptNumber": "TAN-26-MA-0034",
           "submittedDate": "2026-11-28T17:10:02.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -21823,6 +21891,19 @@
                 "threadId": "1a24745872ba0de6",
                 "messageId": "1a24745872ba0de6",
                 "subject": "Therapeutic Advances in Neurological Disorders  TAN-26-MA-0034",
+                "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-16T09:05:25.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected, with optional transfer offers to other journals.",
+              "manuscriptNumber": "TAN-26-MA-0034",
+              "source": {
+                "threadId": "1a27e196f43ded58",
+                "messageId": "1a27e196f43ded58",
+                "subject": "Therapeutic Advances in Neurological Disorders - Decision on Manuscript ID TAN-26-MA-0034",
                 "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
               }
             }
@@ -21946,6 +22027,23 @@
             "threadId": "1a24745872ba0de6",
             "messageId": "1a24745872ba0de6",
             "subject": "Therapeutic Advances in Neurological Disorders  TAN-26-MA-0034",
+            "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-16T09:05:25.000Z",
+          "journal": "Therapeutic Advances in Neurological Disorders",
+          "eventType": "rejected",
+          "manuscriptNumber": "TAN-26-MA-0034",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected, with optional transfer offers to other journals.",
+          "source": {
+            "threadId": "1a27e196f43ded58",
+            "messageId": "1a27e196f43ded58",
+            "subject": "Therapeutic Advances in Neurological Disorders - Decision on Manuscript ID TAN-26-MA-0034",
             "from": "Therapeutic Advances in Neurological Disorders <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
@@ -26819,7 +26917,7 @@
           "journal": "RMD Open",
           "manuscriptNumber": "rmdopen-2026-008029",
           "submittedDate": "2026-12-13T16:50:33.000Z",
-          "outcome": "active",
+          "outcome": "transferred",
           "status": "new_submission",
           "doi": null,
           "publicationLink": null,
@@ -26840,10 +26938,34 @@
           ]
         },
         {
+          "journal": "BMJ Connections Rheumatology",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-16T16:57:13.000Z",
+          "outcome": "active",
+          "status": "transferred",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-16T16:57:13.000Z",
+              "eventType": "transferred",
+              "revisionRound": null,
+              "note": "The manuscript has been transferred to BMJ Connections Rheumatology and is awaiting the author's completion of the transfer.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a27fc96281136dd",
+                "messageId": "1a27fc96281136dd",
+                "subject": "Complete your transfer to BMJ Connections Rheumatology",
+                "from": "BMJ Connections Rheumatology <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
+        },
+        {
           "journal": "Global Spine Journal",
           "manuscriptNumber": "GSJ-26-2691",
           "submittedDate": "2026-12-18T18:39:54.000Z",
-          "outcome": "active",
+          "outcome": "transferred",
           "status": "new_submission",
           "doi": null,
           "publicationLink": null,
@@ -26879,6 +27001,23 @@
             "messageId": "1a270503288b5b49",
             "subject": "rmdopen-2026-008029 - Manuscript",
             "from": "RMD Open <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-16T16:57:13.000Z",
+          "journal": "BMJ Connections Rheumatology",
+          "eventType": "transferred",
+          "manuscriptNumber": null,
+          "label": "Transferred to another journal",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been transferred to BMJ Connections Rheumatology and is awaiting the author's completion of the transfer.",
+          "source": {
+            "threadId": "1a27fc96281136dd",
+            "messageId": "1a27fc96281136dd",
+            "subject": "Complete your transfer to BMJ Connections Rheumatology",
+            "from": "BMJ Connections Rheumatology <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
         },
@@ -38443,7 +38582,7 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Spine Deformity",
+      "currentJournal": "Indian Spine Journal",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -38525,6 +38664,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Indian Spine Journal",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-16T15:57:10.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-16T15:57:10.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The recipient was added as a co-author on a submitted manuscript and requested to review and sign the copyright agreement form.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a27f926977d8d86",
+                "messageId": "1a27f926977d8d86",
+                "subject": "Copyright agreement",
+                "from": "Indian Spine Journal <editor@isjonline.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -38578,10 +38741,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-16T15:57:10.000Z",
+          "journal": "Indian Spine Journal",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The recipient was added as a co-author on a submitted manuscript and requested to review and sign the copyright agreement form.",
+          "source": {
+            "threadId": "1a27f926977d8d86",
+            "messageId": "1a27f926977d8d86",
+            "subject": "Copyright agreement",
+            "from": "Indian Spine Journal <editor@isjonline.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-29T06:16:05.000Z",
-      "updatedAt": "2026-10-08T10:27:18.000Z",
+      "updatedAt": "2026-12-16T15:57:10.000Z",
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with."
     },
     {
@@ -39556,13 +39736,26 @@
         },
         {
           "journal": "Neurosurgical Review",
-          "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa",
+          "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa v1.0",
           "submittedDate": "2026-12-18T14:05:32.000Z",
           "outcome": "active",
           "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-12-17T05:48:28.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "Technical check returned the manuscript, requesting author to amend files within 2 days.",
+              "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa v1.0",
+              "source": {
+                "threadId": "1a27c4141d7bff84",
+                "messageId": "1a2828b80a02011a",
+                "subject": "Re: Neurosurgical Review-Amendment required | MSID : 587912c5-a03e-453e-8a43-2850f34cedaa",
+                "from": "Madhavan C <madhavan.c2402@gmail.com>"
+              }
+            },
             {
               "timestamp": "2026-12-18T14:05:32.000Z",
               "eventType": "sent_back",
@@ -39587,6 +39780,19 @@
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-12-17T05:49:47.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and a submission acknowledgement was sent.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28276d3e2aef15",
+                "messageId": "1a2828cb309a2112",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-12-19T16:52:46.000Z",
               "eventType": "new_submission",
@@ -39652,6 +39858,44 @@
             "messageId": "1a25d3bdaac88ee4",
             "subject": "Decision on submission to Journal of Orthopaedic Translation",
             "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-17T05:48:28.000Z",
+          "journal": "Neurosurgical Review",
+          "eventType": "sent_back",
+          "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa v1.0",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-19T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "Technical check returned the manuscript, requesting author to amend files within 2 days.",
+          "source": {
+            "threadId": "1a27c4141d7bff84",
+            "messageId": "1a2828b80a02011a",
+            "subject": "Re: Neurosurgical Review-Amendment required | MSID : 587912c5-a03e-453e-8a43-2850f34cedaa",
+            "from": "Madhavan C <madhavan.c2402@gmail.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-17T05:49:47.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and a submission acknowledgement was sent.",
+          "source": {
+            "threadId": "1a28276d3e2aef15",
+            "messageId": "1a2828cb309a2112",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
         },
