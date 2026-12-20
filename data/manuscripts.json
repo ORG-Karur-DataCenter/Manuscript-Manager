@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:46:09.052Z",
+  "generatedAt": "2026-12-20T18:39:54.958Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -2833,17 +2833,17 @@
       "id": "antinuclear-antibody-positivity-in-rheumatoid-arthritis-tracks-anti-ci",
       "title": "Antinuclear antibody positivity in rheumatoid arthritis tracks anti-citrullinated protein antibody status rather than rheumatoid factor: a serotype-stratified cross-sectional study",
       "titleNormalized": "antinuclear antibody positivity in rheumatoid arthritis tracks anti citrullinated protein antibody status rather than rheumatoid factor a serotype stratified cross sectional study",
-      "bucket": "in_review",
+      "bucket": "revisions_pending",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "actionFlag": true,
+      "actionLabel": "Revision 1 requested",
       "currentJournal": "Journal of Clinical Laboratory Analysis",
       "currentManuscriptNumber": "JCLA-26-01177",
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentStatus": "Revision requested",
+      "deadline": "2027-01-16T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -2855,7 +2855,7 @@
           "manuscriptNumber": "JCLA-26-01177",
           "submittedDate": "2026-11-24T10:54:11.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "revision_requested",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -2896,6 +2896,19 @@
                 "messageId": "1a21b7c606b34de4",
                 "subject": "Open access article publication charge, Manuscript ID: JCLA-26-01177",
                 "from": "cs-openaccess@wiley.com"
+              }
+            },
+            {
+              "timestamp": "2026-12-19T14:54:22.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": 1,
+              "note": "The editor requested major revisions and set a deadline of January 16, 2027 to submit the revised manuscript.",
+              "manuscriptNumber": "JCLA-26-01177",
+              "source": {
+                "threadId": "1a28ecbfc336c46a",
+                "messageId": "1a28ecbfc336c46a",
+                "subject": "Major revision requested: JCLA-26-01177",
+                "from": "Journal of Clinical Laboratory Analysis <jcla.eo@wiley.com>"
               }
             }
           ]
@@ -2956,10 +2969,31 @@
             "from": "cs-openaccess@wiley.com"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-19T14:54:22.000Z",
+          "journal": "Journal of Clinical Laboratory Analysis",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "JCLA-26-01177",
+          "label": "Revision requested",
+          "revisionRound": 1,
+          "deadline": {
+            "due": "2027-01-16T18:29:59.999Z",
+            "source": "stated",
+            "basis": "January 16, 2027"
+          },
+          "note": "The editor requested major revisions and set a deadline of January 16, 2027 to submit the revised manuscript.",
+          "source": {
+            "threadId": "1a28ecbfc336c46a",
+            "messageId": "1a28ecbfc336c46a",
+            "subject": "Major revision requested: JCLA-26-01177",
+            "from": "Journal of Clinical Laboratory Analysis <jcla.eo@wiley.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-24T10:54:11.000Z",
-      "updatedAt": "2026-11-27T05:31:05.000Z"
+      "updatedAt": "2026-12-19T14:54:22.000Z"
     },
     {
       "id": "ao-eans-eurospine-clinical-practice-guidelines-on-the-use-of-pharmacol",
@@ -3596,14 +3630,14 @@
       "id": "apprehensions-of-orthopaedic-surgeons-regarding-the-use-of-orthobiolog",
       "title": "Apprehensions of Orthopaedic Surgeons Regarding the Use of Orthobiologics: A Cross-Sectional Survey Study",
       "titleNormalized": "apprehensions of orthopaedic surgeons regarding the use of orthobiologics a cross sectional survey study",
-      "bucket": "revisions_pending",
+      "bucket": "needs_action",
       "needsReview": false,
-      "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Revision  requested",
+      "needsActionReason": "rejected_needs_resubmission",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Frontiers in Surgery",
       "currentManuscriptNumber": "1970299",
-      "currentStatus": "Revision requested",
+      "currentStatus": "Rejected",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -3653,8 +3687,8 @@
           "journal": "Frontiers in Surgery",
           "manuscriptNumber": "1970299",
           "submittedDate": "2026-09-18T16:23:38.000Z",
-          "outcome": "active",
-          "status": "revision_requested",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -3708,6 +3742,19 @@
                 "messageId": "1a27220d06fe7022",
                 "subject": "Independent Review Report Submitted - 1970299",
                 "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>"
+              }
+            },
+            {
+              "timestamp": "2026-12-18T02:37:59.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected after editorial and reviewer evaluation.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2870372feb0e25",
+                "messageId": "1a2870372feb0e25",
+                "subject": "Decision on your manuscript",
+                "from": "\"Jaimo Ahn (Via FrontiersIn)\" <noreply@frontiersin.org>"
               }
             }
           ]
@@ -3821,10 +3868,27 @@
             "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-18T02:37:59.000Z",
+          "journal": "Frontiers in Surgery",
+          "eventType": "rejected",
+          "manuscriptNumber": null,
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected after editorial and reviewer evaluation.",
+          "source": {
+            "threadId": "1a2870372feb0e25",
+            "messageId": "1a2870372feb0e25",
+            "subject": "Decision on your manuscript",
+            "from": "\"Jaimo Ahn (Via FrontiersIn)\" <noreply@frontiersin.org>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-17T11:01:11.000Z",
-      "updatedAt": "2026-12-14T01:18:02.000Z",
+      "updatedAt": "2026-12-18T02:37:59.000Z",
       "deadline": null,
       "deadlineSource": null
     },
@@ -18010,6 +18074,78 @@
       ],
       "createdAt": "2026-06-10T14:44:53.000Z",
       "updatedAt": "2026-06-10T14:44:53.000Z"
+    },
+    {
+      "id": "how-do-incarcerated-adults-fare-after-orthopaedic-surgery-a-systematic",
+      "title": "How Do Incarcerated Adults Fare After Orthopaedic Surgery? A Systematic Review and Meta-analysis of Postoperative Outcomes",
+      "titleNormalized": "how do incarcerated adults fare after orthopaedic surgery a systematic review and meta analysis of postoperative outcomes",
+      "bucket": "needs_action",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
+      "currentJournal": "Journal of Orthopaedic Surgery and Research",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-23T18:29:59.999Z",
+      "deadlineSource": "stated",
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-20T15:34:51.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-20T15:34:51.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The journal reminded the author to finalize the submission, warning it will be removed in 3 days if no action is taken.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2941768dca48af",
+                "messageId": "1a2941768dca48af",
+                "subject": "Re: Final reminder about your submission, \"How Do Incarcerated Adults Fare After Orthopaedic Surgery? A Systematic Review and Meta-analysis of Postoperative Outcomes\"",
+                "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-20T15:34:51.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "sent_back",
+          "manuscriptNumber": null,
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-23T18:29:59.999Z",
+            "source": "stated",
+            "basis": "3 days from the email"
+          },
+          "note": "The journal reminded the author to finalize the submission, warning it will be removed in 3 days if no action is taken.",
+          "source": {
+            "threadId": "1a2941768dca48af",
+            "messageId": "1a2941768dca48af",
+            "subject": "Re: Final reminder about your submission, \"How Do Incarcerated Adults Fare After Orthopaedic Surgery? A Systematic Review and Meta-analysis of Postoperative Outcomes\"",
+            "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-20T15:34:51.000Z",
+      "updatedAt": "2026-12-20T15:34:51.000Z"
     },
     {
       "id": "how-does-pelvic-fixation-fail-in-adult-spinal-deformity-a-construct",
@@ -36193,17 +36329,17 @@
       "id": "revision-surgery-after-suture-button-fixation-of-the-distal-tibiofibul",
       "title": "Revision surgery after suture-button fixation of the distal tibiofibular syndesmosis: a systematic review and meta-analysis of 67 studies",
       "titleNormalized": "revision surgery after suture button fixation of the distal tibiofibular syndesmosis a systematic review and meta analysis of 67 studies",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": true,
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Journal of Orthopaedic Surgery and Research",
-      "currentManuscriptNumber": "f45ec8fc-c5a1-4d42-ba09-3dfc5bd4c17a",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-19T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -36229,6 +36365,19 @@
               "source": {
                 "threadId": "1a25b098de0c42e8",
                 "messageId": "1a25b098de0c42e8",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-19T15:13:56.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was submitted and the author received a submission acknowledgement.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28eddea7e4b314",
+                "messageId": "1a28eddea7e4b314",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
               }
@@ -36362,10 +36511,27 @@
             "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-19T15:13:56.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was submitted and the author received a submission acknowledgement.",
+          "source": {
+            "threadId": "1a28eddea7e4b314",
+            "messageId": "1a28eddea7e4b314",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T13:41:21.000Z",
-      "updatedAt": "2026-12-16T15:31:00.000Z"
+      "updatedAt": "2026-12-19T15:13:56.000Z"
     },
     {
       "id": "revision-surgery-after-suture-button-fixation-of-the-distal-tibiofibul-2",
@@ -39321,17 +39487,17 @@
       "id": "supplemental-rods-clinical-consequences-and-salvage-of-rod-fracture-af",
       "title": "Supplemental Rods, Clinical Consequences and Salvage of Rod Fracture After Adult Spinal Deformity Surgery: A Systematic Review and Meta- Analysis",
       "titleNormalized": "supplemental rods clinical consequences and salvage of rod fracture after adult spinal deformity surgery a systematic review and meta analysis",
-      "bucket": "needs_action",
-      "needsReview": false,
-      "reviewReason": null,
-      "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Neurosurgical Review",
-      "currentManuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa",
-      "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-20T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -39411,6 +39577,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-19T16:52:46.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-19T16:52:46.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been received and the submission is now recorded.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a28eddea7e4b314",
+                "messageId": "1a28f3863c53150f",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -39485,10 +39675,27 @@
             "from": "Springer Nature Submissions <jenine.navarro@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-19T16:52:46.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been received and the submission is now recorded.",
+          "source": {
+            "threadId": "1a28eddea7e4b314",
+            "messageId": "1a28f3863c53150f",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-28T17:36:29.000Z",
-      "updatedAt": "2026-12-18T14:05:32.000Z"
+      "updatedAt": "2026-12-19T16:52:46.000Z"
     },
     {
       "id": "surgery-versus-botulinum-toxin-for-poststroke-spasticity-a-selected-po",
