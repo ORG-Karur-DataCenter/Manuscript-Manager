@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:38:06.756Z",
+  "generatedAt": "2026-12-21T02:24:10.289Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -11682,6 +11682,19 @@
                 "subject": "Missing Authorship Verification Pending Acceptance-CSS-26-378R2 - [EMID:1c34b3388de9af19]",
                 "from": "Samantha Porter <em@editorialmanager.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-15T17:31:05.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The manuscript has been accepted for publication but is on hold until all co-authors complete authorship verification.",
+              "manuscriptNumber": "CSS-26-378R2",
+              "source": {
+                "threadId": "1a24d90ea98f02c0",
+                "messageId": "1a27ac215506371d",
+                "subject": "RE: Missing Authorship Verification Pending Acceptance-CSS-26-378R2 - [EMID:1c34b3388de9af19]",
+                "from": "\"Porter, Samantha\" <samantha.porter@wolterskluwer.com>"
+              }
             }
           ]
         }
@@ -11939,10 +11952,27 @@
             "from": "Samantha Porter <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T17:31:05.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": "CSS-26-378R2",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been accepted for publication but is on hold until all co-authors complete authorship verification.",
+          "source": {
+            "threadId": "1a24d90ea98f02c0",
+            "messageId": "1a27ac215506371d",
+            "subject": "RE: Missing Authorship Verification Pending Acceptance-CSS-26-378R2 - [EMID:1c34b3388de9af19]",
+            "from": "\"Porter, Samantha\" <samantha.porter@wolterskluwer.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-06-21T16:30:33.000Z",
-      "updatedAt": "2026-12-06T22:54:32.000Z",
+      "updatedAt": "2026-12-15T17:31:05.000Z",
       "deadline": null,
       "deadlineSource": null
     },
@@ -14078,6 +14108,185 @@
       "updatedAt": "2026-09-22T05:52:10.000Z",
       "deadline": null,
       "deadlineSource": null
+    },
+    {
+      "id": "evaluation-of-allelic-variants-of-the-single-nucleotide-polymorphism-p-2",
+      "title": "Evaluation of allelic variants of the single-nucleotide polymorphism PTHLH (rs267606985) in stem cell therapy for knee osteoarthritis",
+      "titleNormalized": "evaluation of allelic variants of the single nucleotide polymorphism pthlh rs267606985 in stem cell therapy for knee osteoarthritis",
+      "bucket": "revisions_pending",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Evaluation of allelic variants of the single-nucleotide polymorphism PTHLH (rs267606985) in patients undergoing stem cell therapy for knee osteoarthritis\" (0.95). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": true,
+      "actionLabel": "Revision 1 requested",
+      "currentJournal": "World Journal of Experimental Medicine",
+      "currentManuscriptNumber": "130726",
+      "currentStatus": "Revision requested",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "World Journal of Experimental Medicine",
+          "manuscriptNumber": "130726",
+          "submittedDate": "2026-12-16T07:08:03.000Z",
+          "outcome": "active",
+          "status": "revision_requested",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-16T07:08:03.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": 1,
+              "note": "A reviewer completed the review and requested major revision of the manuscript.",
+              "manuscriptNumber": "130726",
+              "source": {
+                "threadId": "1a27dae1e02ab56b",
+                "messageId": "1a27dae1e02ab56b",
+                "subject": "World Journal of Experimental Medicine Manuscript review of Manuscript NO: 130726",
+                "from": "Baishideng_PeerReview_Service <bpg.peer.review@service.wjgnet.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-16T07:08:03.000Z",
+          "journal": "World Journal of Experimental Medicine",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "130726",
+          "label": "Revision requested",
+          "revisionRound": 1,
+          "deadline": null,
+          "note": "A reviewer completed the review and requested major revision of the manuscript.",
+          "source": {
+            "threadId": "1a27dae1e02ab56b",
+            "messageId": "1a27dae1e02ab56b",
+            "subject": "World Journal of Experimental Medicine Manuscript review of Manuscript NO: 130726",
+            "from": "Baishideng_PeerReview_Service <bpg.peer.review@service.wjgnet.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-16T07:08:03.000Z",
+      "updatedAt": "2026-12-16T07:08:03.000Z"
+    },
+    {
+      "id": "evidence-based-regenerative-orthopedics",
+      "title": "Evidence based Regenerative Orthopedics",
+      "titleNormalized": "evidence based regenerative orthopedics",
+      "bucket": "submissions",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Evidence based Regenerative Orthopedics - Intro Mail\" (0.86). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": null,
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [],
+      "timeline": [
+        {
+          "timestamp": "2026-12-15T17:48:24.000Z",
+          "journal": "Springer",
+          "eventType": "other",
+          "manuscriptNumber": null,
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author is asked to review and correct the chapter page proofs within 7 days.",
+          "source": {
+            "threadId": "1a278779189a6017",
+            "messageId": "1a27ad212b7258a5",
+            "subject": "Re: Your Book: 978-981-92-9818-1_683448_1_En_Muthu: Evidence based Regenerative Orthopedics - Intro Mail",
+            "from": "Jeyaraman Madhan <madhanjeyaraman@gmail.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-15T17:48:24.000Z",
+      "updatedAt": "2026-12-15T17:48:24.000Z"
+    },
+    {
+      "id": "evidence-based-regenerative-orthopedics-intro-mail",
+      "title": "Evidence based Regenerative Orthopedics - Intro Mail",
+      "titleNormalized": "evidence based regenerative orthopedics intro mail",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Accepted (awaiting publication)",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-15T17:49:47.000Z",
+          "outcome": "active",
+          "status": "accepted",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-15T17:49:47.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The production manager sent the author a proof schedule, giving 7 days to review chapter proofs.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a278779189a6017",
+                "messageId": "1a27ad3663ff8413",
+                "subject": "Re: Your Book: 978-981-92-9818-1_683448_1_En_Muthu: Evidence based Regenerative Orthopedics - Intro Mail",
+                "from": "Naveen Jeyaraman <naveenjeyaraman@yahoo.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-15T17:49:47.000Z",
+          "journal": "Springer",
+          "eventType": "accepted",
+          "manuscriptNumber": null,
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The production manager sent the author a proof schedule, giving 7 days to review chapter proofs.",
+          "source": {
+            "threadId": "1a278779189a6017",
+            "messageId": "1a27ad3663ff8413",
+            "subject": "Re: Your Book: 978-981-92-9818-1_683448_1_En_Muthu: Evidence based Regenerative Orthopedics - Intro Mail",
+            "from": "Naveen Jeyaraman <naveenjeyaraman@yahoo.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-15T17:49:47.000Z",
+      "updatedAt": "2026-12-15T17:49:47.000Z"
     },
     {
       "id": "evidence-generation-for-spine-surgical-technologies-in-india-and-the-w",
@@ -16607,6 +16816,30 @@
       ],
       "submissions": [
         {
+          "journal": "Frontiers in Extracellular Vesicle Imaging",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-16T08:48:21.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-16T08:48:21.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The chapter submission was received and will be reviewed by the editor team.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a27e09cf4941fd0",
+                "messageId": "1a27e09cf4941fd0",
+                "subject": "Gangadaran_Frontiers in Extracellular Vesicle Imaging: Thank you for your submission!",
+                "from": "Elsa <elsa@notification.elsevier.com>"
+              }
+            }
+          ]
+        },
+        {
           "journal": "Elsevier",
           "manuscriptNumber": null,
           "submittedDate": "2026-12-17T08:03:19.000Z",
@@ -16632,6 +16865,23 @@
         }
       ],
       "timeline": [
+        {
+          "timestamp": "2026-12-16T08:48:21.000Z",
+          "journal": "Frontiers in Extracellular Vesicle Imaging",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The chapter submission was received and will be reviewed by the editor team.",
+          "source": {
+            "threadId": "1a27e09cf4941fd0",
+            "messageId": "1a27e09cf4941fd0",
+            "subject": "Gangadaran_Frontiers in Extracellular Vesicle Imaging: Thank you for your submission!",
+            "from": "Elsa <elsa@notification.elsevier.com>"
+          },
+          "needsReview": false
+        },
         {
           "timestamp": "2026-12-17T08:03:19.000Z",
           "journal": "Elsevier",
@@ -17430,15 +17680,15 @@
       "id": "hidden-clocks-a-census-of-manuscript-timeline-disclosure-in-5-188-medl",
       "title": "Hidden clocks: a census of manuscript timeline disclosure in 5,188 MEDLINE journals and an audit of advertised review times in 36 orthopaedic journals",
       "titleNormalized": "hidden clocks a census of manuscript timeline disclosure in 5 188 medline journals and an audit of advertised review times in 36 orthopaedic journals",
-      "bucket": "revisions_pending",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Revision  requested",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Humanities and Social Sciences Communications",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Revision requested",
+      "currentManuscriptNumber": "d687c620-4bab-49ed-bc32-99a4350492d0",
+      "currentStatus": "Under review",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -17524,10 +17774,10 @@
         },
         {
           "journal": "Humanities and Social Sciences Communications",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "d687c620-4bab-49ed-bc32-99a4350492d0",
           "submittedDate": "2026-10-27T13:10:51.000Z",
           "outcome": "active",
-          "status": "revision_requested",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -17555,6 +17805,19 @@
                 "messageId": "1a2783138cbf4bdb",
                 "subject": "Humanities and Social Sciences Communications: Decision on \"Hidden clocks: a census of manuscript timeline disclosure in 5,188 MEDLINE journals and an audit of advertised review times in 36 orthopaedic journals\"",
                 "from": "Humanities and Social Sciences Communications <do-not-reply@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-15T17:29:10.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "The manuscript has been submitted for review.",
+              "manuscriptNumber": "d687c620-4bab-49ed-bc32-99a4350492d0",
+              "source": {
+                "threadId": "1a24978dbfa995ff",
+                "messageId": "1a27ac046479e30d",
+                "subject": "Re: Humanities and Social Sciences Communications d687c620-4bab-49ed-bc32-99a4350492d0 – Status enquiry",
+                "from": "\"Lavanya.rajendran\" <hsscomms@springernature.com>"
               }
             }
           ]
@@ -17662,10 +17925,27 @@
             "from": "Humanities and Social Sciences Communications <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T17:29:10.000Z",
+          "journal": "Humanities and Social Sciences Communications",
+          "eventType": "under_review",
+          "manuscriptNumber": "d687c620-4bab-49ed-bc32-99a4350492d0",
+          "label": "Under review",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been submitted for review.",
+          "source": {
+            "threadId": "1a24978dbfa995ff",
+            "messageId": "1a27ac046479e30d",
+            "subject": "Re: Humanities and Social Sciences Communications d687c620-4bab-49ed-bc32-99a4350492d0 – Status enquiry",
+            "from": "\"Lavanya.rajendran\" <hsscomms@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-10-06T13:54:23.000Z",
-      "updatedAt": "2026-12-15T05:33:36.000Z"
+      "updatedAt": "2026-12-15T17:29:10.000Z"
     },
     {
       "id": "high-body-mass-index-attributable-musculoskeletal-burden-across-indian",
@@ -19206,6 +19486,74 @@
       ],
       "createdAt": "2026-03-08T20:20:04.000Z",
       "updatedAt": "2026-05-01T13:08:36.000Z"
+    },
+    {
+      "id": "hydrotherapy-in-musculoskeletal-disorders-current-concepts",
+      "title": "Hydrotherapy in Musculoskeletal Disorders: Current Concepts",
+      "titleNormalized": "hydrotherapy in musculoskeletal disorders current concepts",
+      "bucket": "needs_action",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Wiener Medizinische Wochenschrift",
+      "currentManuscriptNumber": "WMWO-D-26-00172",
+      "currentStatus": "Rejected",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Wiener Medizinische Wochenschrift",
+          "manuscriptNumber": "WMWO-D-26-00172",
+          "submittedDate": "2026-12-15T21:40:30.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-15T21:40:30.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected after peer review.",
+              "manuscriptNumber": "WMWO-D-26-00172",
+              "source": {
+                "threadId": "1a27ba65f8e3288d",
+                "messageId": "1a27ba65f8e3288d",
+                "subject": "Your Submission WMWO-D-26-00172 - [EMID:6a0d1d18bddead15]",
+                "from": "Wiener Medizinische Wochenschrift <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-15T21:40:30.000Z",
+          "journal": "Wiener Medizinische Wochenschrift",
+          "eventType": "rejected",
+          "manuscriptNumber": "WMWO-D-26-00172",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected after peer review.",
+          "source": {
+            "threadId": "1a27ba65f8e3288d",
+            "messageId": "1a27ba65f8e3288d",
+            "subject": "Your Submission WMWO-D-26-00172 - [EMID:6a0d1d18bddead15]",
+            "from": "Wiener Medizinische Wochenschrift <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-15T21:40:30.000Z",
+      "updatedAt": "2026-12-15T21:40:30.000Z"
     },
     {
       "id": "icm-on-spinal-infections",
@@ -35813,7 +36161,7 @@
           "manuscriptNumber": "SAEE-D-26-00594",
           "submittedDate": "2026-12-14T10:06:28.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -35841,6 +36189,19 @@
                 "messageId": "1a27404c4bc37173",
                 "subject": "Re: SAEE-D-26-00594 - Manuscript Sent Back",
                 "from": "Madhavan C <madhavan.c2402@gmail.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-16T05:57:29.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was sent back to the author for correction before further processing.",
+              "manuscriptNumber": "SAEE-D-26-00594",
+              "source": {
+                "threadId": "1a27d6d600ade933",
+                "messageId": "1a27d6d600ade933",
+                "subject": "SAEE-D-26-00594 - Manuscript Sent Back",
+                "from": "\"Science and Engineering Ethics (SAEE)\" <em@editorialmanager.com>"
               }
             },
             {
@@ -35946,6 +36307,27 @@
             "messageId": "1a27404c4bc37173",
             "subject": "Re: SAEE-D-26-00594 - Manuscript Sent Back",
             "from": "Madhavan C <madhavan.c2402@gmail.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-16T05:57:29.000Z",
+          "journal": "Science and Engineering Ethics",
+          "eventType": "sent_back",
+          "manuscriptNumber": "SAEE-D-26-00594",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-23T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The manuscript was sent back to the author for correction before further processing.",
+          "source": {
+            "threadId": "1a27d6d600ade933",
+            "messageId": "1a27d6d600ade933",
+            "subject": "SAEE-D-26-00594 - Manuscript Sent Back",
+            "from": "\"Science and Engineering Ethics (SAEE)\" <em@editorialmanager.com>"
           },
           "needsReview": false
         },
@@ -36996,7 +37378,8 @@
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "submissions": [
         {
@@ -37019,6 +37402,30 @@
                 "messageId": "1a26a9f3301ab124",
                 "subject": "Track the status of your manuscript",
                 "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "BMC Global and Public Health",
+          "manuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+          "submittedDate": "2026-12-15T17:30:28.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-15T17:30:28.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned after technical check for author corrections before it can progress further.",
+              "manuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+              "source": {
+                "threadId": "1a27ac179af604b8",
+                "messageId": "1a27ac179af604b8",
+                "subject": "Re: BMC Global and Public Health-Amendment required | MSID : a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+                "from": "Springer Nature Submissions <vincy.rosaryf@springernature.com>"
               }
             }
           ]
@@ -37063,6 +37470,27 @@
             "messageId": "1a26a9f3301ab124",
             "subject": "Track the status of your manuscript",
             "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T17:30:28.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "sent_back",
+          "manuscriptNumber": "a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-17T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned after technical check for author corrections before it can progress further.",
+          "source": {
+            "threadId": "1a27ac179af604b8",
+            "messageId": "1a27ac179af604b8",
+            "subject": "Re: BMC Global and Public Health-Amendment required | MSID : a45ce62b-d416-4f40-958e-bc3760ddb3b3",
+            "from": "Springer Nature Submissions <vincy.rosaryf@springernature.com>"
           },
           "needsReview": false
         },
@@ -39736,13 +40164,26 @@
         },
         {
           "journal": "Neurosurgical Review",
-          "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa v1.0",
+          "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa",
           "submittedDate": "2026-12-18T14:05:32.000Z",
           "outcome": "active",
           "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-12-16T00:29:39.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "Technical check returned the manuscript to the author for corrections, with a 2‑day deadline to submit amended files.",
+              "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa",
+              "source": {
+                "threadId": "1a27c4141d7bff84",
+                "messageId": "1a27c4141d7bff84",
+                "subject": "Re: Neurosurgical Review-Amendment required | MSID : 587912c5-a03e-453e-8a43-2850f34cedaa",
+                "from": "Springer Nature Submissions <jenine.navarro@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-12-17T05:48:28.000Z",
               "eventType": "sent_back",
@@ -39858,6 +40299,27 @@
             "messageId": "1a25d3bdaac88ee4",
             "subject": "Decision on submission to Journal of Orthopaedic Translation",
             "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-16T00:29:39.000Z",
+          "journal": "Neurosurgical Review",
+          "eventType": "sent_back",
+          "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-18T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "Technical check returned the manuscript to the author for corrections, with a 2‑day deadline to submit amended files.",
+          "source": {
+            "threadId": "1a27c4141d7bff84",
+            "messageId": "1a27c4141d7bff84",
+            "subject": "Re: Neurosurgical Review-Amendment required | MSID : 587912c5-a03e-453e-8a43-2850f34cedaa",
+            "from": "Springer Nature Submissions <jenine.navarro@springernature.com>"
           },
           "needsReview": false
         },
