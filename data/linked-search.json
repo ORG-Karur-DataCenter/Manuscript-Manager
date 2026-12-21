@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T06:25:33.027Z",
+  "generatedAt": "2026-12-21T16:20:19.157Z",
   "inbox": "drsathishmuthu@gmail.com",
   "label": "Sathish Muthu",
   "seenIds": [
@@ -172,7 +172,17 @@
     "1a292270faf52c4b",
     "1a2921c17c44ae3b",
     "1a29437c1e682a82",
-    "1a2941768dca48af"
+    "1a2941768dca48af",
+    "1a2992355797cfd3",
+    "1a298a95e0d1dcc0",
+    "1a2994ef82f60a84",
+    "1a2984a6f754817a",
+    "1a29847bdeb8c301",
+    "1a298321e23db279",
+    "1a2982f88e082927",
+    "1a2982aedfbfd6ba",
+    "1a298baff1363b99",
+    "1a298909450f646f"
   ],
   "cards": {
     "a-patho-mechanical-classification-of-proximal-radius-fractures-predict": {
@@ -201,7 +211,7 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-11-17T02:05:29.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T04:39:05.837Z"
@@ -211,7 +221,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-10-05T15:16:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -221,7 +231,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-08-17T14:57:46.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -241,7 +251,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-03T18:45:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -251,7 +261,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-09-24T12:05:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -261,7 +271,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-11-30T09:26:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -356,7 +366,7 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-11T14:19:08.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-12T22:46:01.715Z"
@@ -366,20 +376,46 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-05T06:57:53.000Z",
         "found": 0,
         "lastFoundAt": null
       }
     },
     "editorial-proximity-and-speed-of-acceptance-in-orthopaedic-and-spine-j": {
-      "events": [],
+      "events": [
+        {
+          "timestamp": "2026-12-21T11:06:07.000Z",
+          "journal": "Current Medicine Research and Practice",
+          "eventType": "sent_back",
+          "manuscriptNumber": "cmrp_201_26",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-28T18:29:59.999Z",
+            "source": "stated",
+            "basis": "7 days from the email"
+          },
+          "note": "The manuscript was returned to the author for technical modifications, with a 7‑day deadline to make changes.",
+          "source": {
+            "threadId": "1a29847bdeb8c301",
+            "messageId": "1a29847bdeb8c301",
+            "subject": "cmrp Article not as per instructions: cmrp_201_26",
+            "from": "Current Medicine Research and Practice <editor.CMRE@journalonweb.com>",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
+        }
+      ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-11-29T15:37:14.000Z",
-        "found": 0,
-        "lastFoundAt": null
+        "found": 1,
+        "lastFoundAt": "2026-12-21T16:18:19.891Z"
       }
     },
     "extent-of-tumour-removal-vertebral-level-and-denosumab-use-in-giant-ce": {
@@ -396,7 +432,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-02T04:59:19.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -532,7 +568,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-11-18T16:31:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -585,7 +621,7 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-11-20T19:07:14.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -621,27 +657,49 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-11-26T06:09:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
       }
     },
     "references-that-do-not-exist-an-audit-of-1-1-million-citations-in-36-o": {
-      "events": [],
+      "events": [
+        {
+          "timestamp": "2026-12-21T10:42:31.000Z",
+          "journal": "Science and Engineering Ethics",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed receipt and thank the author for approving the submission changes.",
+          "source": {
+            "threadId": "1a298321e23db279",
+            "messageId": "1a298321e23db279",
+            "subject": "Thank you for your approval - [EMID:0d123fa345d2565a]",
+            "from": "\"Science and Engineering Ethics (SAEE)\" <em@editorialmanager.com>",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
+        }
+      ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-19T06:32:41.000Z",
-        "found": 0,
-        "lastFoundAt": null
+        "found": 1,
+        "lastFoundAt": "2026-12-21T16:18:19.891Z"
       }
     },
     "substance-use-as-a-neglected-mental-health-priority-after-spinal-cord-": {
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-05T05:30:37.171Z",
         "found": 0,
         "lastFoundAt": null
@@ -730,7 +788,7 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-10-07T22:55:24.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-08T15:59:39.129Z"
@@ -740,7 +798,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-07T18:39:33.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -750,7 +808,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-08T05:35:44.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -892,7 +950,7 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-17T18:18:59.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-18T20:50:43.310Z"
@@ -987,21 +1045,42 @@
             "publicationLink": null
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T12:25:41.000Z",
+          "journal": "Transportation Research Interdisciplinary Perspectives",
+          "eventType": "new_submission",
+          "manuscriptNumber": "TRIP-D-26-02418",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed receipt of the newly submitted manuscript.",
+          "source": {
+            "threadId": "1a298909450f646f",
+            "messageId": "1a298909450f646f",
+            "subject": "Confirming submission to Transportation Research Interdisciplinary Perspectives",
+            "from": "Transportation Research Interdisciplinary Perspectives <em@editorialmanager.com>",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
         }
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-17T10:47:49.000Z",
-        "found": 0,
-        "lastFoundAt": "2026-12-17T06:40:49.801Z"
+        "found": 1,
+        "lastFoundAt": "2026-12-21T16:18:19.891Z"
       }
     },
     "cervical-spinal-cord-injury-by-external-cause-in-204-countries-and-ter": {
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-11T17:27:32.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -1075,7 +1154,7 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-14T12:56:12.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-15T14:28:17.340Z"
@@ -1128,7 +1207,7 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-18T17:27:34.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-19T17:56:26.551Z"
@@ -1212,7 +1291,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-14T00:29:29.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -1222,7 +1301,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-13T18:01:34.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -1296,7 +1375,7 @@
       "events": [],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-16T11:26:36.000Z",
         "found": 0,
         "lastFoundAt": null
@@ -1349,20 +1428,42 @@
       ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-17T14:06:51.000Z",
         "found": 0,
         "lastFoundAt": "2026-12-19T17:56:26.551Z"
       }
     },
     "cervical-spinal-cord-injury-across-the-states-of-india-1990-2023-falli-2": {
-      "events": [],
+      "events": [
+        {
+          "timestamp": "2026-12-21T12:52:46.000Z",
+          "journal": "BMJ Global Health",
+          "eventType": "rejected",
+          "manuscriptNumber": "bmjgh-2026-027823",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "BMJ Global Health rejected the submitted manuscript.",
+          "source": {
+            "threadId": "1a298a95e0d1dcc0",
+            "messageId": "1a298a95e0d1dcc0",
+            "subject": "BMJ Global Health - Decision on Manuscript ID bmjgh-2026-027823",
+            "from": "BMJ Global Health <onbehalfof@manuscriptcentral.com>",
+            "linked": "Sathish Muthu",
+            "searched": true,
+            "doi": null,
+            "publicationLink": null
+          },
+          "needsReview": false
+        }
+      ],
       "search": {
         "inbox": "Sathish Muthu",
-        "checkedAt": "2026-12-21T06:25:28.138Z",
+        "checkedAt": "2026-12-21T16:18:19.891Z",
         "since": "2026-12-17T18:13:34.000Z",
-        "found": 0,
-        "lastFoundAt": null
+        "found": 1,
+        "lastFoundAt": "2026-12-21T16:18:19.891Z"
       }
     },
     "how-do-incarcerated-adults-fare-after-orthopaedic-surgery-a-systematic": {
