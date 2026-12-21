@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:24:10.289Z",
+  "generatedAt": "2026-12-21T09:19:23.087Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -1338,6 +1338,30 @@
         {
           "journal": "BMC Global and Public Health",
           "manuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
+          "submittedDate": "2026-12-15T17:07:02.000Z",
+          "outcome": "active",
+          "status": "sent_back",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-15T17:07:02.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "Technical check returned the manuscript to the author for corrections before further processing.",
+              "manuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
+              "source": {
+                "threadId": "1a27aac03509a561",
+                "messageId": "1a27aac03509a561",
+                "subject": "Re: BMC Global and Public Health-Amendment required | MSID : 7c0c3b01-334b-4937-839c-82dafcb89541",
+                "from": "Springer Nature Submissions <vincy.rosaryf@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "BMC Global and Public Health",
+          "manuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
           "submittedDate": "2026-12-17T05:52:50.000Z",
           "outcome": "rejected",
           "status": "rejected",
@@ -1398,6 +1422,27 @@
         }
       ],
       "timeline": [
+        {
+          "timestamp": "2026-12-15T17:07:02.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "sent_back",
+          "manuscriptNumber": "7c0c3b01-334b-4937-839c-82dafcb89541",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-17T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "Technical check returned the manuscript to the author for corrections before further processing.",
+          "source": {
+            "threadId": "1a27aac03509a561",
+            "messageId": "1a27aac03509a561",
+            "subject": "Re: BMC Global and Public Health-Amendment required | MSID : 7c0c3b01-334b-4937-839c-82dafcb89541",
+            "from": "Springer Nature Submissions <vincy.rosaryf@springernature.com>"
+          },
+          "needsReview": false
+        },
         {
           "timestamp": "2026-12-17T05:52:50.000Z",
           "journal": "BMC Global and Public Health",
@@ -2773,7 +2818,7 @@
       "actionLabel": null,
       "currentJournal": "Journal of Clinical Laboratory Analysis",
       "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentStatus": "Under review",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -2787,7 +2832,7 @@
           "manuscriptNumber": null,
           "submittedDate": "2026-12-20T06:14:33.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -2800,6 +2845,19 @@
               "source": {
                 "threadId": "1a292166e42a02f9",
                 "messageId": "1a292166e42a02f9",
+                "subject": "Revised manuscript submitted to Journal of Clinical Laboratory Analysis",
+                "from": "Journal of Clinical Laboratory Analysis <no-reply@researchexchange.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T05:05:29.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "The revised manuscript was successfully submitted and is now under consideration.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a296fd9596ebee7",
+                "messageId": "1a296fd9596ebee7",
                 "subject": "Revised manuscript submitted to Journal of Clinical Laboratory Analysis",
                 "from": "Journal of Clinical Laboratory Analysis <no-reply@researchexchange.com>"
               }
@@ -2824,10 +2882,27 @@
             "from": "Journal of Clinical Laboratory Analysis <no-reply@researchexchange.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T05:05:29.000Z",
+          "journal": "Journal of Clinical Laboratory Analysis",
+          "eventType": "under_review",
+          "manuscriptNumber": null,
+          "label": "Under review",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The revised manuscript was successfully submitted and is now under consideration.",
+          "source": {
+            "threadId": "1a296fd9596ebee7",
+            "messageId": "1a296fd9596ebee7",
+            "subject": "Revised manuscript submitted to Journal of Clinical Laboratory Analysis",
+            "from": "Journal of Clinical Laboratory Analysis <no-reply@researchexchange.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-20T06:14:33.000Z",
-      "updatedAt": "2026-12-20T06:14:33.000Z"
+      "updatedAt": "2026-12-21T05:05:29.000Z"
     },
     {
       "id": "antinuclear-antibody-positivity-in-rheumatoid-arthritis-tracks-anti-ci",
@@ -11334,15 +11409,15 @@
       "id": "does-losing-lordosis-mean-worse-outcomes-after-cervical-laminoplasty-d",
       "title": "Does Losing Lordosis Mean Worse Outcomes After Cervical Laminoplasty? Distinguishing Angular Loss From Kyphotic Conversion: A Systematic Review and Meta-analysis",
       "titleNormalized": "does losing lordosis mean worse outcomes after cervical laminoplasty distinguishing angular loss from kyphotic conversion a systematic review and meta analysis",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Asian Spine Journal",
       "currentManuscriptNumber": "ASJ-2026-1040",
-      "currentStatus": "Submitted",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -11355,8 +11430,8 @@
           "journal": "Asian Spine Journal",
           "manuscriptNumber": "ASJ-2026-1040",
           "submittedDate": "2026-11-25T07:16:57.000Z",
-          "outcome": "active",
-          "status": "sent_back",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -11383,6 +11458,19 @@
                 "threadId": "1a2119095a987a0d",
                 "messageId": "1a2119095a987a0d",
                 "subject": "Asian Spine Journal - Manuscript ID ASJ-2026-1040",
+                "from": "Asian Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T03:14:46.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The submitted manuscript was rejected after peer review.",
+              "manuscriptNumber": "ASJ-2026-1040",
+              "source": {
+                "threadId": "1a29698331ba5533",
+                "messageId": "1a29698331ba5533",
+                "subject": "Asian Spine Journal - Decision on Manuscript ID ASJ-2026-1040",
                 "from": "Asian Spine Journal <onbehalfof@manuscriptcentral.com>"
               }
             }
@@ -11427,10 +11515,27 @@
             "from": "Asian Spine Journal <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T03:14:46.000Z",
+          "journal": "Asian Spine Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "ASJ-2026-1040",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The submitted manuscript was rejected after peer review.",
+          "source": {
+            "threadId": "1a29698331ba5533",
+            "messageId": "1a29698331ba5533",
+            "subject": "Asian Spine Journal - Decision on Manuscript ID ASJ-2026-1040",
+            "from": "Asian Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-25T07:16:57.000Z",
-      "updatedAt": "2026-11-25T07:16:57.000Z"
+      "updatedAt": "2026-12-21T03:14:46.000Z"
     },
     {
       "id": "does-obesity-really-worsen-outcomes-after-cervical-spine-surgery-or-is",
@@ -13028,6 +13133,74 @@
       ],
       "createdAt": "2026-07-12T05:57:03.000Z",
       "updatedAt": "2026-07-12T05:57:03.000Z"
+    },
+    {
+      "id": "evaluating-large-language-models-for-patient-facing-platelet-rich-plas",
+      "title": "Evaluating Large Language Models for Patient‑Facing Platelet‑Rich Plasma Information in Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score (CCRS)",
+      "titleNormalized": "evaluating large language models for patient facing platelet rich plasma information in knee osteoarthritis development and application of the composite clinical reliability score ccrs",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Comparative Clinical Reliability of Large Language Models in Patient-Facing Information on Platelet-Rich Plasma for Knee Osteoarthritis: Development and Application of the Composite Clinical Reliability Score (CCRS)\" (0.98). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Indian Journal of Orthopaedics",
+      "currentManuscriptNumber": "a6be2edc-c623-4d3f-acd8-db9d510c76ea",
+      "currentStatus": "Accepted (awaiting publication)",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Indian Journal of Orthopaedics",
+          "manuscriptNumber": "a6be2edc-c623-4d3f-acd8-db9d510c76ea",
+          "submittedDate": "2026-12-21T06:47:25.000Z",
+          "outcome": "active",
+          "status": "accepted",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T06:47:25.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The manuscript has been accepted for publication.",
+              "manuscriptNumber": "a6be2edc-c623-4d3f-acd8-db9d510c76ea",
+              "source": {
+                "threadId": "1a2975ae3ca2b9fe",
+                "messageId": "1a2975ae3ca2b9fe",
+                "subject": "Final reminder: Springer Nature reprint offer for your article",
+                "from": "no-reply@email.copyright.com"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-21T06:47:25.000Z",
+          "journal": "Indian Journal of Orthopaedics",
+          "eventType": "accepted",
+          "manuscriptNumber": "a6be2edc-c623-4d3f-acd8-db9d510c76ea",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been accepted for publication.",
+          "source": {
+            "threadId": "1a2975ae3ca2b9fe",
+            "messageId": "1a2975ae3ca2b9fe",
+            "subject": "Final reminder: Springer Nature reprint offer for your article",
+            "from": "no-reply@email.copyright.com"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-21T06:47:25.000Z",
+      "updatedAt": "2026-12-21T06:47:25.000Z"
     },
     {
       "id": "evaluating-large-language-models-for-patient-facing-total-knee-arthrop",
@@ -21636,9 +21809,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "International Journal for Equity in Health",
-      "currentManuscriptNumber": "a6b1072b-d815-479a-a74d-997270242ac5",
-      "currentStatus": "Rejected",
+      "currentJournal": "Globalization and Health",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -21744,6 +21917,30 @@
                 "messageId": "1a25bcec3edd24d8",
                 "subject": "Decision on your submission to International Journal for Equity in Health",
                 "from": "International Journal for Equity in Health <dishankar.divakar@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Globalization and Health",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-15T13:12:09.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-15T13:12:09.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author’s manuscript has been received and a tracking dashboard is provided for monitoring its peer‑review process.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a279d4f85b00b2e",
+                "messageId": "1a279d4f85b00b2e",
+                "subject": "Track the status of your submission to Globalization and Health",
+                "from": "info@researchsquare.com"
               }
             }
           ]
@@ -21855,10 +22052,27 @@
             "from": "International Journal for Equity in Health <dishankar.divakar@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T13:12:09.000Z",
+          "journal": "Globalization and Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author’s manuscript has been received and a tracking dashboard is provided for monitoring its peer‑review process.",
+          "source": {
+            "threadId": "1a279d4f85b00b2e",
+            "messageId": "1a279d4f85b00b2e",
+            "subject": "Track the status of your submission to Globalization and Health",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-02T13:11:59.000Z",
-      "updatedAt": "2026-12-09T17:16:45.000Z"
+      "updatedAt": "2026-12-15T13:12:09.000Z"
     },
     {
       "id": "inequity-in-evidence-generation-for-spine-surgical-technologies-betwee-2",
@@ -27251,7 +27465,7 @@
       "actionLabel": null,
       "currentJournal": "Global Spine Journal",
       "currentManuscriptNumber": "GSJ-26-2691",
-      "currentStatus": "Submitted",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -27332,6 +27546,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Global Spine Journal",
+          "manuscriptNumber": "GSJ-26-2691",
+          "submittedDate": "2026-12-21T02:50:42.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T02:50:42.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected without peer review.",
+              "manuscriptNumber": "GSJ-26-2691",
+              "source": {
+                "threadId": "1a296822c4214f29",
+                "messageId": "1a296822c4214f29",
+                "subject": "Decision on Manuscript ID GSJ-26-2691 - Global Spine Journal",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -27385,10 +27623,27 @@
             "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T02:50:42.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "GSJ-26-2691",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected without peer review.",
+          "source": {
+            "threadId": "1a296822c4214f29",
+            "messageId": "1a296822c4214f29",
+            "subject": "Decision on Manuscript ID GSJ-26-2691 - Global Spine Journal",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-18T18:39:54.000Z",
-      "updatedAt": "2026-12-18T18:39:54.000Z"
+      "updatedAt": "2026-12-21T02:50:42.000Z"
     },
     {
       "id": "low-dose-olanzapine-for-postoperative-nausea-a-comparator-below-guidel",
@@ -40167,10 +40422,23 @@
           "manuscriptNumber": "587912c5-a03e-453e-8a43-2850f34cedaa",
           "submittedDate": "2026-12-18T14:05:32.000Z",
           "outcome": "active",
-          "status": "sent_back",
+          "status": "new_submission",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-12-15T12:56:33.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author's manuscript was received and a tracking dashboard was provided for its peer review process.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a279c6b004b72b1",
+                "messageId": "1a279c6b004b72b1",
+                "subject": "Track the status of your submission to Neurosurgical Review",
+                "from": "info@researchsquare.com"
+              }
+            },
             {
               "timestamp": "2026-12-16T00:29:39.000Z",
               "eventType": "sent_back",
@@ -40221,6 +40489,19 @@
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
+            {
+              "timestamp": "2026-12-15T12:47:18.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and a submission acknowledgement was sent.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2783bd984c31e7",
+                "messageId": "1a279be37740a275",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            },
             {
               "timestamp": "2026-12-17T05:49:47.000Z",
               "eventType": "new_submission",
@@ -40299,6 +40580,40 @@
             "messageId": "1a25d3bdaac88ee4",
             "subject": "Decision on submission to Journal of Orthopaedic Translation",
             "from": "Journal of Orthopaedic Translation <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T12:47:18.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and a submission acknowledgement was sent.",
+          "source": {
+            "threadId": "1a2783bd984c31e7",
+            "messageId": "1a279be37740a275",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T12:56:33.000Z",
+          "journal": "Neurosurgical Review",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author's manuscript was received and a tracking dashboard was provided for its peer review process.",
+          "source": {
+            "threadId": "1a279c6b004b72b1",
+            "messageId": "1a279c6b004b72b1",
+            "subject": "Track the status of your submission to Neurosurgical Review",
+            "from": "info@researchsquare.com"
           },
           "needsReview": false
         },
@@ -41778,14 +42093,15 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Indian Journal of Psychiatry",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentManuscriptNumber": "indianjpsychiatry_1486_26",
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
       "submissions": [
         {
@@ -41814,10 +42130,10 @@
         },
         {
           "journal": "Indian Journal of Psychiatry",
-          "manuscriptNumber": null,
+          "manuscriptNumber": "indianjpsychiatry_1486_26",
           "submittedDate": "2026-12-15T12:55:12.000Z",
           "outcome": "active",
-          "status": "accepted",
+          "status": "new_submission",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -41844,6 +42160,19 @@
                 "threadId": "1a279c571bdff306",
                 "messageId": "1a279c65c6154613",
                 "subject": "Copyright Agreement - The burden of mental disorders across the states of India, 1990–2023, and the gap between need and provision: a subnational analysis from the Global Burden of Disease Study 2023",
+                "from": "Indian Journal of Psychiatry <donotreply_uniprr@wolterskluwer.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-15T13:06:12.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal confirmed receipt of the manuscript and outlined the upcoming review process.",
+              "manuscriptNumber": "indianjpsychiatry_1486_26",
+              "source": {
+                "threadId": "1a279cf84ccd44a7",
+                "messageId": "1a279cf84ccd44a7",
+                "subject": "indianjpsychiatry Author New Submission Acknowledgement letter: indianjpsychiatry_1486_26",
                 "from": "Indian Journal of Psychiatry <donotreply_uniprr@wolterskluwer.com>"
               }
             }
@@ -41901,10 +42230,27 @@
             "from": "Indian Journal of Psychiatry <donotreply_uniprr@wolterskluwer.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-15T13:06:12.000Z",
+          "journal": "Indian Journal of Psychiatry",
+          "eventType": "new_submission",
+          "manuscriptNumber": "indianjpsychiatry_1486_26",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal confirmed receipt of the manuscript and outlined the upcoming review process.",
+          "source": {
+            "threadId": "1a279cf84ccd44a7",
+            "messageId": "1a279cf84ccd44a7",
+            "subject": "indianjpsychiatry Author New Submission Acknowledgement letter: indianjpsychiatry_1486_26",
+            "from": "Indian Journal of Psychiatry <donotreply_uniprr@wolterskluwer.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-15T12:55:12.000Z",
-      "updatedAt": "2026-12-15T12:56:12.000Z"
+      "updatedAt": "2026-12-15T13:06:12.000Z"
     },
     {
       "id": "the-burden-of-mental-disorders-in-india-and-its-states-1990-2023-and-t",
