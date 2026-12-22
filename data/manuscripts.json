@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:18:42.042Z",
+  "generatedAt": "2026-12-22T17:08:04.194Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -4496,15 +4496,15 @@
       "id": "artificial-intelligence-driven-surgical-planning-in-orthopaedics-a-nar",
       "title": "Artificial Intelligence-Driven Surgical Planning in Orthopaedics: A Narrative Review",
       "titleNormalized": "artificial intelligence driven surgical planning in orthopaedics a narrative review",
-      "bucket": "needs_action",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": "rejected_needs_resubmission",
+      "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "International Journal of Computer Assisted Radiology and Surgery",
-      "currentManuscriptNumber": "CARS-D-26-01999",
-      "currentStatus": "Rejected",
+      "currentJournal": "Frontiers in Medical Technology",
+      "currentManuscriptNumber": "2106193",
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -4549,6 +4549,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Frontiers in Medical Technology",
+          "manuscriptNumber": "2106193",
+          "submittedDate": "2026-12-22T00:55:40.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-22T00:55:40.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been received and is in initial validation before peer review.",
+              "manuscriptNumber": "2106193",
+              "source": {
+                "threadId": "1a29b3f367602773",
+                "messageId": "1a29b3f367602773",
+                "subject": "Your manuscript is submitted (ID 2106193) ",
+                "from": "Frontiers In Medical Technology Editorial Office <medicaltechnology.editorial.office@frontiersin.org>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -4585,10 +4609,27 @@
             "from": "IJCARS <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-22T00:55:40.000Z",
+          "journal": "Frontiers in Medical Technology",
+          "eventType": "new_submission",
+          "manuscriptNumber": "2106193",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been received and is in initial validation before peer review.",
+          "source": {
+            "threadId": "1a29b3f367602773",
+            "messageId": "1a29b3f367602773",
+            "subject": "Your manuscript is submitted (ID 2106193) ",
+            "from": "Frontiers In Medical Technology Editorial Office <medicaltechnology.editorial.office@frontiersin.org>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-03T21:05:30.000Z",
-      "updatedAt": "2026-12-10T13:50:39.000Z"
+      "updatedAt": "2026-12-22T00:55:40.000Z"
     },
     {
       "id": "autologous-peripheral-blood-derived-orthobiologics-apbos-in-regenerati",
@@ -9228,6 +9269,74 @@
       "updatedAt": "2026-10-30T12:49:23.000Z"
     },
     {
+      "id": "concomitant-humeral-fractures-in-older-adults-with-hip-fracture-a-syst",
+      "title": "Concomitant humeral fractures in older adults with hip fracture: a systematic review and meta-analysis of outcomes and management",
+      "titleNormalized": "concomitant humeral fractures in older adults with hip fracture a systematic review and meta analysis of outcomes and management",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-22T14:10:28.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-22T14:10:28.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was submitted and the journal confirmed receipt.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29c93c7c66772b",
+                "messageId": "1a29e16e17c86e68",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-22T14:10:28.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was submitted and the journal confirmed receipt.",
+          "source": {
+            "threadId": "1a29c93c7c66772b",
+            "messageId": "1a29e16e17c86e68",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-22T14:10:28.000Z",
+      "updatedAt": "2026-12-22T14:10:28.000Z"
+    },
+    {
       "id": "construct-design-and-the-prevention-of-rod-fracture-in-adult-spinal-de",
       "title": "Construct Design and the Prevention of Rod Fracture in Adult Spinal Deformity Surgery: A Systematic Review and Meta-Analysis of Multi-Rod, Accessory/Satellite, and Rod-Material Strategies",
       "titleNormalized": "construct design and the prevention of rod fracture in adult spinal deformity surgery a systematic review and meta analysis of multi rod accessory satellite and rod material strategies",
@@ -9354,6 +9463,74 @@
       ],
       "createdAt": "2026-09-20T15:43:32.000Z",
       "updatedAt": "2026-09-25T12:05:36.000Z"
+    },
+    {
+      "id": "control-arm-opioid-use-not-block-dose-or-design-is-associated-with-the",
+      "title": "Control-Arm Opioid Use, Not Block Dose or Design, Is Associated with the Opioid-Sparing Effect of Erector Spinae Plane Block in Lumbar Spine Surgery: A Meta-Regression of Randomized Controlled Trials",
+      "titleNormalized": "control arm opioid use not block dose or design is associated with the opioid sparing effect of erector spinae plane block in lumbar spine surgery a meta regression of randomized controlled trials",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "JBJS Open Access",
+      "currentManuscriptNumber": "JBJSOA-D-26-00471",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "JBJS Open Access",
+          "manuscriptNumber": "JBJSOA-D-26-00471",
+          "submittedDate": "2026-12-22T14:16:36.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-22T14:16:36.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and assigned a tracking number, confirming submission.",
+              "manuscriptNumber": "JBJSOA-D-26-00471",
+              "source": {
+                "threadId": "1a29e1c7df00f010",
+                "messageId": "1a29e1c7df00f010",
+                "subject": "JBJS Open Access Manuscript Submission Confirmation (JBJSOA-D-26-00471) - [EMID:2e87ff542aa78178]",
+                "from": "JBJS Open Access <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-22T14:16:36.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JBJSOA-D-26-00471",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and assigned a tracking number, confirming submission.",
+          "source": {
+            "threadId": "1a29e1c7df00f010",
+            "messageId": "1a29e1c7df00f010",
+            "subject": "JBJS Open Access Manuscript Submission Confirmation (JBJSOA-D-26-00471) - [EMID:2e87ff542aa78178]",
+            "from": "JBJS Open Access <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-22T14:16:36.000Z",
+      "updatedAt": "2026-12-22T14:16:36.000Z"
     },
     {
       "id": "convergence-and-divergence-of-disease-burden-across-the-states-of-indi",
@@ -9706,6 +9883,105 @@
       ],
       "createdAt": "2026-11-22T07:48:04.000Z",
       "updatedAt": "2026-11-24T11:52:23.000Z"
+    },
+    {
+      "id": "cortical-breach-of-s2-alar-iliac-screws-a-systematic-review-and-meta-a",
+      "title": "Cortical Breach of S2 Alar-Iliac Screws: A Systematic Review and Meta-Analysis of Incidence, Insertion Technique, and Breach Direction, with a Proposed Reporting Framework",
+      "titleNormalized": "cortical breach of s2 alar iliac screws a systematic review and meta analysis of incidence insertion technique and breach direction with a proposed reporting framework",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "JBJS Open Access",
+      "currentManuscriptNumber": "JBJSOA-D-26-00472",
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu",
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "JBJS Open Access",
+          "manuscriptNumber": "JBJSOA-D-26-00472",
+          "submittedDate": "2026-12-22T14:57:33.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-22T14:57:33.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was received and assigned a tracking number, confirming submission",
+              "manuscriptNumber": "JBJSOA-D-26-00472",
+              "source": {
+                "threadId": "1a29e41f81e15d69",
+                "messageId": "1a29e41f81e15d69",
+                "subject": "JBJS Open Access Manuscript Submission Confirmation (JBJSOA-D-26-00472) - [EMID:12df92e3e5df8ea8]",
+                "from": "JBJS Open Access <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-22T14:57:35.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The author is requested to confirm co-authorship for a submitted manuscript",
+              "manuscriptNumber": "JBJSOA-D-26-00472",
+              "source": {
+                "threadId": "1a29e42026621a2b",
+                "messageId": "1a29e42026621a2b",
+                "subject": "Co-authorship confirmation request (JBJSOA-D-26-00472) - [EMID:24a32c721e631888]",
+                "from": "Sathish Muthu <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-22T14:57:33.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "new_submission",
+          "manuscriptNumber": "JBJSOA-D-26-00472",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was received and assigned a tracking number, confirming submission",
+          "source": {
+            "threadId": "1a29e41f81e15d69",
+            "messageId": "1a29e41f81e15d69",
+            "subject": "JBJS Open Access Manuscript Submission Confirmation (JBJSOA-D-26-00472) - [EMID:12df92e3e5df8ea8]",
+            "from": "JBJS Open Access <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-22T14:57:35.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "other",
+          "manuscriptNumber": "JBJSOA-D-26-00472",
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author is requested to confirm co-authorship for a submitted manuscript",
+          "source": {
+            "threadId": "1a29e42026621a2b",
+            "messageId": "1a29e42026621a2b",
+            "subject": "Co-authorship confirmation request (JBJSOA-D-26-00472) - [EMID:24a32c721e631888]",
+            "from": "Sathish Muthu <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-22T14:57:33.000Z",
+      "updatedAt": "2026-12-22T14:57:35.000Z"
     },
     {
       "id": "cross-talk-between-gut-microbiota-and-the-development-of-alzheimer-s-d",
@@ -13096,9 +13372,9 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Journal of Children's Orthopaedics",
-      "currentManuscriptNumber": "JCO-2026-0284",
-      "currentStatus": "Rejected",
+      "currentJournal": "Current Medicine Research and Practice",
+      "currentManuscriptNumber": "cmrp_201_26",
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -13301,6 +13577,19 @@
                 "threadId": "1a13ff5b27ab5f5d",
                 "messageId": "1a13ff5b27ab5f5d",
                 "subject": "Copyright agreement",
+                "from": "Current Medicine Research and Practice <editor.CMRE@journalonweb.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-22T14:30:07.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The journal acknowledged receipt of the author's revised manuscript",
+              "manuscriptNumber": "cmrp_201_26",
+              "source": {
+                "threadId": "1a29e28df5f065f7",
+                "messageId": "1a29e28df5f065f7",
+                "subject": "cmrp Author Resubmission Acknowledgement letter: cmrp_201_26",
                 "from": "Current Medicine Research and Practice <editor.CMRE@journalonweb.com>"
               }
             }
@@ -13573,10 +13862,112 @@
             "from": "Shlomo Wientroub <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-22T14:30:07.000Z",
+          "journal": "Current Medicine Research and Practice",
+          "eventType": "new_submission",
+          "manuscriptNumber": "cmrp_201_26",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal acknowledged receipt of the author's revised manuscript",
+          "source": {
+            "threadId": "1a29e28df5f065f7",
+            "messageId": "1a29e28df5f065f7",
+            "subject": "cmrp Author Resubmission Acknowledgement letter: cmrp_201_26",
+            "from": "Current Medicine Research and Practice <editor.CMRE@journalonweb.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-09-30T07:31:42.000Z",
-      "updatedAt": "2026-11-30T15:37:14.000Z"
+      "updatedAt": "2026-12-22T14:30:07.000Z"
+    },
+    {
+      "id": "editorial-proximity-and-speed-of-acceptance-in-orthopaedic-and-spine-j-2",
+      "title": "Editorial proximity and speed of acceptance in orthopaedic and spine journals: a cross-sectional study of 26,703 articles in 25 journals",
+      "titleNormalized": "editorial proximity and speed of acceptance in orthopaedic and spine journals a cross sectional study of 26 703 articles in 25 journals",
+      "bucket": "submissions",
+      "needsReview": true,
+      "reviewReason": "Title closely resembles \"Editorial proximity and speed of acceptance in orthopaedic and spine journals: a cross-sectional study of 27,128 articles in 26 journals\" (0.93). Confirm these are different papers.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": null,
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Dhibin Vikash Kolarpatti Ponnusamy"
+      ],
+      "submissions": [
+        {
+          "journal": "Current Medicine Research and Practice",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-22T14:28:06.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-22T14:28:06.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author is requested to complete a copyright agreement for a manuscript they co‑authored that has been submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29e27151cef908",
+                "messageId": "1a29e27151cef908",
+                "subject": "Copyright Agreement - Editorial proximity and speed of acceptance in orthopaedic and spine journals: a cross-sectional study of 26,703 articles in 25 journals",
+                "from": "Current Medicine Research and Practice <editor.CMRE@journalonweb.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-22T14:28:06.000Z",
+          "journal": "Current Medicine Research and Practice",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author is requested to complete a copyright agreement for a manuscript they co‑authored that has been submitted.",
+          "source": {
+            "threadId": "1a29e27151cef908",
+            "messageId": "1a29e27151cef908",
+            "subject": "Copyright Agreement - Editorial proximity and speed of acceptance in orthopaedic and spine journals: a cross-sectional study of 26,703 articles in 25 journals",
+            "from": "Current Medicine Research and Practice <editor.CMRE@journalonweb.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-22T14:30:07.000Z",
+          "journal": "Current Medicine Research and Practice",
+          "eventType": "other",
+          "manuscriptNumber": null,
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The recipient has been added as a co‑author and is asked to review and accept the copyright agreement for the submitted article.",
+          "source": {
+            "threadId": "1a29e28de56440a4",
+            "messageId": "1a29e28de56440a4",
+            "subject": "Copyright agreement",
+            "from": "Current Medicine Research and Practice <editor.CMRE@journalonweb.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-22T14:30:07.000Z",
+      "updatedAt": "2026-12-22T14:30:07.000Z"
     },
     {
       "id": "engineered-exosomes-and-small-extracellular-vesicles-sevs-for-knee-ost",
@@ -18093,6 +18484,74 @@
       "updatedAt": "2026-09-25T20:02:59.000Z"
     },
     {
+      "id": "gut-microbiome-and-amyotrophic-lateral-sclerosis-current-concepts",
+      "title": "Gut microbiome and amyotrophic lateral sclerosis: current concepts",
+      "titleNormalized": "gut microbiome and amyotrophic lateral sclerosis current concepts",
+      "bucket": "needs_action",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Frontiers in Medicine",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Rejected",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Frontiers in Medicine",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-22T09:36:30.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-22T09:36:30.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected, with an option to appeal within 30 days.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29d1c0c702dd22",
+                "messageId": "1a29d1c0c702dd22",
+                "subject": "Decision on your manuscript",
+                "from": "Frontiers in Medicine Editorial Office <medicine.editorial.office@frontiersin.org>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-22T09:36:30.000Z",
+          "journal": "Frontiers in Medicine",
+          "eventType": "rejected",
+          "manuscriptNumber": null,
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected, with an option to appeal within 30 days.",
+          "source": {
+            "threadId": "1a29d1c0c702dd22",
+            "messageId": "1a29d1c0c702dd22",
+            "subject": "Decision on your manuscript",
+            "from": "Frontiers in Medicine Editorial Office <medicine.editorial.office@frontiersin.org>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-22T09:36:30.000Z",
+      "updatedAt": "2026-12-22T09:36:30.000Z"
+    },
+    {
       "id": "gut-microbiome-and-regenerative-medicine",
       "title": "Gut Microbiome & Regenerative Medicine",
       "titleNormalized": "gut microbiome and regenerative medicine",
@@ -19306,13 +19765,13 @@
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": "pre_review_edits",
-      "actionFlag": false,
-      "actionLabel": null,
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
       "currentJournal": "Journal of Orthopaedic Surgery and Research",
-      "currentManuscriptNumber": null,
+      "currentManuscriptNumber": "834d6487-60eb-496c-8c2b-5579b8af28b8",
       "currentStatus": "Sent back for edits",
-      "deadline": null,
-      "deadlineSource": null,
+      "deadline": "2026-12-25T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -19354,6 +19813,19 @@
                 "subject": "Re: Withdrawal request | How Do Incarcerated Adults Fare After Orthopaedic Surgery? (submission 834d6487-60eb-496c-8c2b-5579b8af28b8)",
                 "from": "Vibhu Krishnan <drvibu007@gmail.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-22T06:10:00.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The authors requested withdrawal of their manuscript from the Journal of Orthopaedic Surgery and Research.",
+              "manuscriptNumber": "834d6487-60eb-496c-8c2b-5579b8af28b8",
+              "source": {
+                "threadId": "1a2941768dca48af",
+                "messageId": "1a29c5f2ca3a1e1a",
+                "subject": "Re: Withdrawal request | How Do Incarcerated Adults Fare After Orthopaedic Surgery? (submission 834d6487-60eb-496c-8c2b-5579b8af28b8)",
+                "from": "Vibhu Krishnan <drvibu007@gmail.com>"
+              }
             }
           ]
         }
@@ -19392,6 +19864,27 @@
           "source": {
             "threadId": "1a29c5a59ff8dd86",
             "messageId": "1a29c5f3a7fc3792",
+            "subject": "Re: Withdrawal request | How Do Incarcerated Adults Fare After Orthopaedic Surgery? (submission 834d6487-60eb-496c-8c2b-5579b8af28b8)",
+            "from": "Vibhu Krishnan <drvibu007@gmail.com>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-22T06:10:00.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "sent_back",
+          "manuscriptNumber": "834d6487-60eb-496c-8c2b-5579b8af28b8",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-25T18:29:59.999Z",
+            "source": "stated",
+            "basis": "3 days from the email"
+          },
+          "note": "The authors requested withdrawal of their manuscript from the Journal of Orthopaedic Surgery and Research.",
+          "source": {
+            "threadId": "1a2941768dca48af",
+            "messageId": "1a29c5f2ca3a1e1a",
             "subject": "Re: Withdrawal request | How Do Incarcerated Adults Fare After Orthopaedic Surgery? (submission 834d6487-60eb-496c-8c2b-5579b8af28b8)",
             "from": "Vibhu Krishnan <drvibu007@gmail.com>"
           },
@@ -19544,14 +20037,14 @@
       "id": "how-often-does-pelvic-fixation-fail-after-adult-spinal-deformity-surge",
       "title": "How Often Does Pelvic Fixation Fail After Adult Spinal Deformity Surgery? A Systematic Review and Proportional Meta-Analysis",
       "titleNormalized": "how often does pelvic fixation fail after adult spinal deformity surgery a systematic review and proportional meta analysis",
-      "bucket": "in_review",
+      "bucket": "revisions_pending",
       "needsReview": false,
       "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "actionFlag": true,
+      "actionLabel": "Revision 1 requested",
       "currentJournal": "Global Spine Journal",
       "currentManuscriptNumber": "GSJ-26-1720",
-      "currentStatus": "Under review",
+      "currentStatus": "Revision requested",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -19589,7 +20082,7 @@
           "manuscriptNumber": "GSJ-26-1720",
           "submittedDate": "2026-08-25T18:11:48.000Z",
           "outcome": "active",
-          "status": "under_review",
+          "status": "revision_requested",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -19643,6 +20136,19 @@
                 "messageId": "1a2512a04ccd3f88",
                 "subject": "Re: Global Spine Journal GSJ-26-1720 – Status enquiry",
                 "from": "Danielle Lieberman <daniellel@seattlesciencefoundation.org>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T21:18:30.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": 1,
+              "note": "Reviewers recommended major revisions and asked the author to submit a revised manuscript.",
+              "manuscriptNumber": "GSJ-26-1720",
+              "source": {
+                "threadId": "1a29a7862d8a7d97",
+                "messageId": "1a29a7862d8a7d97",
+                "subject": "Global Spine Journal - Decision on Manuscript ID GSJ-26-1720",
+                "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
               }
             }
           ]
@@ -19726,10 +20232,27 @@
             "from": "Danielle Lieberman <daniellel@seattlesciencefoundation.org>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T21:18:30.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "GSJ-26-1720",
+          "label": "Revision requested",
+          "revisionRound": 1,
+          "deadline": null,
+          "note": "Reviewers recommended major revisions and asked the author to submit a revised manuscript.",
+          "source": {
+            "threadId": "1a29a7862d8a7d97",
+            "messageId": "1a29a7862d8a7d97",
+            "subject": "Global Spine Journal - Decision on Manuscript ID GSJ-26-1720",
+            "from": "Global Spine Journal <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-18T05:46:49.000Z",
-      "updatedAt": "2026-12-07T15:40:26.000Z",
+      "updatedAt": "2026-12-21T21:18:30.000Z",
       "deadline": null,
       "deadlineSource": null
     },
@@ -31234,21 +31757,21 @@
     },
     {
       "id": "myokine-activin-crosstalk-in-sarcopenia-driven-osteoarthritis",
-      "title": "Myokine–Activin Crosstalk in Sarcopenia-Driven Osteoarthritis",
-      "titleNormalized": "myokine activin crosstalk in sarcopenia driven osteoarthritis",
-      "bucket": "revisions_pending",
+      "title": "Myokine-activin crosstalk in sarcopenia-associated osteoarthritis: A scoping review",
+      "titleNormalized": "myokine activin crosstalk in sarcopenia associated osteoarthritis a scoping review",
+      "bucket": "in_review",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": true,
-      "actionLabel": "Revision  requested",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "World Journal of Orthopedics",
       "currentManuscriptNumber": "130418",
-      "currentStatus": "Revision requested",
-      "deadline": "2026-12-18T18:29:59.999Z",
-      "deadlineSource": "stated",
-      "doi": null,
-      "publicationLink": null,
+      "currentStatus": "Accepted (awaiting publication)",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": "10.5312/wjo.130418",
+      "publicationLink": "https://doi.org/10.5312/wjo.130418",
       "authorAccounts": [
         "Sathish Muthu"
       ],
@@ -31258,9 +31781,9 @@
           "manuscriptNumber": "130418",
           "submittedDate": "2026-12-11T08:31:18.000Z",
           "outcome": "active",
-          "status": "revision_requested",
-          "doi": null,
-          "publicationLink": null,
+          "status": "accepted",
+          "doi": "10.5312/wjo.130418",
+          "publicationLink": "https://doi.org/10.5312/wjo.130418",
           "statusHistory": [
             {
               "timestamp": "2026-12-11T08:31:18.000Z",
@@ -31272,6 +31795,19 @@
                 "threadId": "1a2643a665acc9ac",
                 "messageId": "1a2643a665acc9ac",
                 "subject": "World Journal of Orthopedics Manuscript NO: 130418 – Manuscript comment from the Editorial Office",
+                "from": "BPG Editorial Office <editorialoffice@wjgnet.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-22T09:54:02.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The manuscript was accepted and a DOI was registered, making it available as an Article in Press.",
+              "manuscriptNumber": "130418",
+              "source": {
+                "threadId": "1a29d2c1cea5509f",
+                "messageId": "1a29d2c1cea5509f",
+                "subject": "Manuscript No. 130418 – DOI Registered via Crossref Pending Publication and Available as Article in Press",
                 "from": "BPG Editorial Office <editorialoffice@wjgnet.com>"
               }
             }
@@ -31299,10 +31835,27 @@
             "from": "BPG Editorial Office <editorialoffice@wjgnet.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-22T09:54:02.000Z",
+          "journal": "World Journal of Orthopedics",
+          "eventType": "accepted",
+          "manuscriptNumber": "130418",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was accepted and a DOI was registered, making it available as an Article in Press.",
+          "source": {
+            "threadId": "1a29d2c1cea5509f",
+            "messageId": "1a29d2c1cea5509f",
+            "subject": "Manuscript No. 130418 – DOI Registered via Crossref Pending Publication and Available as Article in Press",
+            "from": "BPG Editorial Office <editorialoffice@wjgnet.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-11T08:31:18.000Z",
-      "updatedAt": "2026-12-11T08:31:18.000Z"
+      "updatedAt": "2026-12-22T09:54:02.000Z"
     },
     {
       "id": "naive-baselines-outperform-bayesian-age-period-cohort-forecasts-of-glo",
@@ -33863,8 +34416,8 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Frontiers in Surgery",
-      "currentManuscriptNumber": "2033540",
+      "currentJournal": "MUSCULOSKELETAL SURGERY",
+      "currentManuscriptNumber": "c9906baf-6d95-4f71-8f51-8c81741084cc",
       "currentStatus": "Rejected",
       "doi": null,
       "publicationLink": null,
@@ -34263,6 +34816,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "MUSCULOSKELETAL SURGERY",
+          "manuscriptNumber": "c9906baf-6d95-4f71-8f51-8c81741084cc",
+          "submittedDate": "2026-12-22T16:21:40.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-22T16:21:40.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected for publication in MUSCULOSKELETAL SURGERY.",
+              "manuscriptNumber": "c9906baf-6d95-4f71-8f51-8c81741084cc",
+              "source": {
+                "threadId": "1a29e8f03d7d75a3",
+                "messageId": "1a29e8f03d7d75a3",
+                "subject": "Decision on your submission to MUSCULOSKELETAL SURGERY",
+                "from": "MUSCULOSKELETAL SURGERY <sandhya.venkatesan@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -34556,10 +35133,27 @@
             "from": "Frontiers in Surgery Editorial Office <surgery.editorial.office@frontiersin.org>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-22T16:21:40.000Z",
+          "journal": "MUSCULOSKELETAL SURGERY",
+          "eventType": "rejected",
+          "manuscriptNumber": "c9906baf-6d95-4f71-8f51-8c81741084cc",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected for publication in MUSCULOSKELETAL SURGERY.",
+          "source": {
+            "threadId": "1a29e8f03d7d75a3",
+            "messageId": "1a29e8f03d7d75a3",
+            "subject": "Decision on your submission to MUSCULOSKELETAL SURGERY",
+            "from": "MUSCULOSKELETAL SURGERY <sandhya.venkatesan@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-06-11T11:38:31.000Z",
-      "updatedAt": "2026-10-19T09:19:42.000Z",
+      "updatedAt": "2026-12-22T16:21:40.000Z",
       "deadline": null,
       "deadlineSource": null
     },
@@ -39812,8 +40406,8 @@
           "journal": "European Spine Journal",
           "manuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67",
           "submittedDate": "2026-08-05T17:45:00.000Z",
-          "outcome": "active",
-          "status": "under_review",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -39861,6 +40455,19 @@
                 "messageId": "1a25066e04380210",
                 "subject": "Re: European Spine Journal-Amendment required",
                 "from": "\"Kavinaya.palraj\" <kavinaya.palraj@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T12:17:02.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected for publication in European Spine Journal.",
+              "manuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67",
+              "source": {
+                "threadId": "1a29888bedc44b95",
+                "messageId": "1a29888bedc44b95",
+                "subject": "Decision on your submission to European Spine Journal",
+                "from": "European Spine Journal <kavinaya.palraj@springernature.com>"
               }
             }
           ]
@@ -40069,10 +40676,27 @@
             "from": "\"Kavinaya.palraj\" <kavinaya.palraj@springernature.com>"
           },
           "needsReview": true
+        },
+        {
+          "timestamp": "2026-12-21T12:17:02.000Z",
+          "journal": "European Spine Journal",
+          "eventType": "rejected",
+          "manuscriptNumber": "d7502467-a75c-4806-a902-d26f1701ff67",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected for publication in European Spine Journal.",
+          "source": {
+            "threadId": "1a29888bedc44b95",
+            "messageId": "1a29888bedc44b95",
+            "subject": "Decision on your submission to European Spine Journal",
+            "from": "European Spine Journal <kavinaya.palraj@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-04-15T21:54:00.000Z",
-      "updatedAt": "2026-12-07T12:07:28.000Z",
+      "updatedAt": "2026-12-21T12:17:02.000Z",
       "deadline": null,
       "deadlineSource": null,
       "overrides": {
