@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T17:08:04.194Z",
+  "generatedAt": "2026-12-22T22:12:50.502Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -1207,17 +1207,17 @@
       "id": "access-surgeon-versus-spine-surgeon-exposure-in-anterior-lumbar-interb",
       "title": "Access Surgeon Versus Spine Surgeon Exposure in Anterior Lumbar Interbody Fusion: A Systematic Review and Meta-Analysis of Comparative Studies",
       "titleNormalized": "access surgeon versus spine surgeon exposure in anterior lumbar interbody fusion a systematic review and meta analysis of comparative studies",
-      "bucket": "in_review",
+      "bucket": "revisions_pending",
       "needsReview": false,
       "reviewReason": null,
       "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "actionFlag": true,
+      "actionLabel": "Revision 1 requested",
       "currentJournal": "JBJS Open Access",
       "currentManuscriptNumber": "JBJSOA-D-26-00435",
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentStatus": "Revision requested",
+      "deadline": "2027-01-11T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -1254,7 +1254,7 @@
           "manuscriptNumber": "JBJSOA-D-26-00435",
           "submittedDate": "2026-11-27T14:49:30.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "revision_requested",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -1282,6 +1282,19 @@
                 "messageId": "1a21d7ba7488e691",
                 "subject": "Co-authorship confirmation request (JBJSOA-D-26-00435) - [EMID:8ac77f8553454abb]",
                 "from": "Sathish Muthu <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T18:35:36.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": 1,
+              "note": "Reviewers requested revisions; the author must submit a revised manuscript by Jan 11 2027.",
+              "manuscriptNumber": "JBJSOA-D-26-00435",
+              "source": {
+                "threadId": "1a299e3418dd66e5",
+                "messageId": "1a299e3418dd66e5",
+                "subject": "JBJS Open Access Editorial Decision (JBJSOA-D-26-00435) - [EMID:15fea202b33fa342]",
+                "from": "JBJS Open Access <em@editorialmanager.com>"
               }
             }
           ]
@@ -1338,10 +1351,31 @@
             "from": "Sathish Muthu <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T18:35:36.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "JBJSOA-D-26-00435",
+          "label": "Revision requested",
+          "revisionRound": 1,
+          "deadline": {
+            "due": "2027-01-11T18:29:59.999Z",
+            "source": "stated",
+            "basis": "Jan 11 2027 11:59PM"
+          },
+          "note": "Reviewers requested revisions; the author must submit a revised manuscript by Jan 11 2027.",
+          "source": {
+            "threadId": "1a299e3418dd66e5",
+            "messageId": "1a299e3418dd66e5",
+            "subject": "JBJS Open Access Editorial Decision (JBJSOA-D-26-00435) - [EMID:15fea202b33fa342]",
+            "from": "JBJS Open Access <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-27T14:49:30.000Z",
-      "updatedAt": "2026-11-27T14:49:32.000Z"
+      "updatedAt": "2026-12-21T18:35:36.000Z"
     },
     {
       "id": "achievable-reductions-in-fall-related-health-loss-across-indian-states",
@@ -6395,7 +6429,7 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "BMJ Global Health",
+      "currentJournal": "BMC Global and Public Health",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -6467,6 +6501,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "BMC Global and Public Health",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-21T18:10:21.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T18:10:21.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author is notified that their manuscript has been submitted and is now under consideration, with a link to track its peer‑review progress.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a299cc2061a34d4",
+                "messageId": "1a299cc2061a34d4",
+                "subject": "Track the status of your submission to BMC Global and Public Health",
+                "from": "info@researchsquare.com"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -6520,10 +6578,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T18:10:21.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author is notified that their manuscript has been submitted and is now under consideration, with a link to track its peer‑review progress.",
+          "source": {
+            "threadId": "1a299cc2061a34d4",
+            "messageId": "1a299cc2061a34d4",
+            "subject": "Track the status of your submission to BMC Global and Public Health",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-18T18:13:34.000Z",
-      "updatedAt": "2026-12-21T18:01:19.000Z"
+      "updatedAt": "2026-12-21T18:10:21.000Z"
     },
     {
       "id": "cervical-spinal-cord-injury-by-external-cause-in-204-countries-and-ter",
@@ -9278,7 +9353,7 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Journal of Orthopaedics and Traumatology",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -9312,6 +9387,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Journal of Orthopaedics and Traumatology",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-22T14:25:54.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-22T14:25:54.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author received a submission acknowledgement and dashboard access for their manuscript.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29e250028efb2e",
+                "messageId": "1a29e250028efb2e",
+                "subject": "Track the status of your submission to Journal of Orthopaedics and Traumatology",
+                "from": "info@researchsquare.com"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -9331,10 +9430,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-22T14:25:54.000Z",
+          "journal": "Journal of Orthopaedics and Traumatology",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author received a submission acknowledgement and dashboard access for their manuscript.",
+          "source": {
+            "threadId": "1a29e250028efb2e",
+            "messageId": "1a29e250028efb2e",
+            "subject": "Track the status of your submission to Journal of Orthopaedics and Traumatology",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-22T14:10:28.000Z",
-      "updatedAt": "2026-12-22T14:10:28.000Z"
+      "updatedAt": "2026-12-22T14:25:54.000Z"
     },
     {
       "id": "construct-design-and-the-prevention-of-rod-fracture-in-adult-spinal-de",
@@ -16578,7 +16694,7 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "The Lancet Healthy Longevity",
+      "currentJournal": "European Journal of Ageing",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -16687,6 +16803,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "European Journal of Ageing",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-21T17:55:41.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T17:55:41.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author is notified that their manuscript has been submitted and can be tracked via Research Square's dashboard.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a299beb318abe68",
+                "messageId": "1a299beb318abe68",
+                "subject": "Track the status of your submission to European Journal of Ageing",
+                "from": "info@researchsquare.com"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -16791,10 +16931,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T17:55:41.000Z",
+          "journal": "European Journal of Ageing",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author is notified that their manuscript has been submitted and can be tracked via Research Square's dashboard.",
+          "source": {
+            "threadId": "1a299beb318abe68",
+            "messageId": "1a299beb318abe68",
+            "subject": "Track the status of your submission to European Journal of Ageing",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-14T05:24:40.000Z",
-      "updatedAt": "2026-12-21T17:46:30.000Z"
+      "updatedAt": "2026-12-21T17:55:41.000Z"
     },
     {
       "id": "ferroptosis-in-osteoarthritis-a-novel-mechanism-of-chondrocyte-death",
@@ -18164,10 +18321,27 @@
             "from": "JOIO Editorial Office <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-22T20:47:34.000Z",
+          "journal": "Artificial Intelligence In Medicine",
+          "eventType": "other",
+          "manuscriptNumber": "AIIM-D-26-08851",
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The journal requests the co‑author to verify their authorship for the submitted manuscript.",
+          "source": {
+            "threadId": "1a29f826cb21b86a",
+            "messageId": "1a29f826cb21b86a",
+            "subject": "Confirm co-authorship of submission to Artificial Intelligence In Medicine",
+            "from": "Artificial Intelligence In Medicine <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-25T05:20:55.000Z",
-      "updatedAt": "2026-11-28T20:28:29.000Z"
+      "updatedAt": "2026-12-22T20:47:34.000Z"
     },
     {
       "id": "genipin-crosslinked-gelatin-pva-hydrogels-loaded-with-hydroxytyrosol-f",
@@ -18506,6 +18680,30 @@
       "submissions": [
         {
           "journal": "Frontiers in Medicine",
+          "manuscriptNumber": "2106168",
+          "submittedDate": "2026-12-21T23:23:52.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T23:23:52.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been received and is in initial validation before peer review.",
+              "manuscriptNumber": "2106168",
+              "source": {
+                "threadId": "1a29aeb2839f8768",
+                "messageId": "1a29aeb2839f8768",
+                "subject": "Your manuscript is submitted (ID 2106168) ",
+                "from": "Frontiers in Medicine Editorial Office <medicine.editorial.office@frontiersin.org>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "Frontiers in Medicine",
           "manuscriptNumber": null,
           "submittedDate": "2026-12-22T09:36:30.000Z",
           "outcome": "rejected",
@@ -18530,6 +18728,23 @@
         }
       ],
       "timeline": [
+        {
+          "timestamp": "2026-12-21T23:23:52.000Z",
+          "journal": "Frontiers in Medicine",
+          "eventType": "new_submission",
+          "manuscriptNumber": "2106168",
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been received and is in initial validation before peer review.",
+          "source": {
+            "threadId": "1a29aeb2839f8768",
+            "messageId": "1a29aeb2839f8768",
+            "subject": "Your manuscript is submitted (ID 2106168) ",
+            "from": "Frontiers in Medicine Editorial Office <medicine.editorial.office@frontiersin.org>"
+          },
+          "needsReview": false
+        },
         {
           "timestamp": "2026-12-22T09:36:30.000Z",
           "journal": "Frontiers in Medicine",
@@ -23639,7 +23854,7 @@
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": "Journal of NeuroEngineering and Rehabilitation",
+      "currentJournal": "BioMedical Engineering OnLine",
       "currentManuscriptNumber": null,
       "currentStatus": "Submitted",
       "deadline": null,
@@ -23797,6 +24012,30 @@
                 "messageId": "1a298f189d3a4331",
                 "subject": "Decision on your submission to Journal of NeuroEngineering and Rehabilitation",
                 "from": "Journal of NeuroEngineering and Rehabilitation <shivaramakrishnan.dhandapani@springernature.com>"
+              }
+            }
+          ]
+        },
+        {
+          "journal": "BioMedical Engineering OnLine",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-21T18:10:50.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T18:10:50.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author received a confirmation that their manuscript was submitted to BioMedical Engineering OnLine.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a299cc9401ebfa7",
+                "messageId": "1a299cc9401ebfa7",
+                "subject": "Track the status of your submission to BioMedical Engineering OnLine",
+                "from": "info@researchsquare.com"
               }
             }
           ]
@@ -23959,10 +24198,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T18:10:50.000Z",
+          "journal": "BioMedical Engineering OnLine",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author received a confirmation that their manuscript was submitted to BioMedical Engineering OnLine.",
+          "source": {
+            "threadId": "1a299cc9401ebfa7",
+            "messageId": "1a299cc9401ebfa7",
+            "subject": "Track the status of your submission to BioMedical Engineering OnLine",
+            "from": "info@researchsquare.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-28T17:10:02.000Z",
-      "updatedAt": "2026-12-21T18:04:19.000Z"
+      "updatedAt": "2026-12-21T18:10:50.000Z"
     },
     {
       "id": "interleukin-6-and-tumour-necrosis-factor-alpha-in-osteoimmunology-agin",
