@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:12:50.502Z",
+  "generatedAt": "2026-12-23T02:40:25.614Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -9936,6 +9936,19 @@
                 "subject": "Re: Journal of Orthopaedic Surgery and Research-Amendment required",
                 "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-22T22:14:33.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The author's manuscript was withdrawn and removed from the system.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29fd212bd5c08f",
+                "messageId": "1a29fd212bd5c08f",
+                "subject": "Re: Cortical breach of S2 alar-iliac (S2AI) screws: a systematic review and meta-analysis of incidence, patterns, countermeasures, and a proposed unified breach classification has been removed from our system",
+                "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
+              }
             }
           ]
         }
@@ -9995,10 +10008,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-22T22:14:33.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "other",
+          "manuscriptNumber": null,
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author's manuscript was withdrawn and removed from the system.",
+          "source": {
+            "threadId": "1a29fd212bd5c08f",
+            "messageId": "1a29fd212bd5c08f",
+            "subject": "Re: Cortical breach of S2 alar-iliac (S2AI) screws: a systematic review and meta-analysis of incidence, patterns, countermeasures, and a proposed unified breach classification has been removed from our system",
+            "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-22T07:48:04.000Z",
-      "updatedAt": "2026-11-24T11:52:23.000Z"
+      "updatedAt": "2026-12-22T22:14:33.000Z"
     },
     {
       "id": "cortical-breach-of-s2-alar-iliac-screws-a-systematic-review-and-meta-a",
@@ -12200,13 +12230,13 @@
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Does Losing Lordosis Mean Worse Outcomes After Cervical Laminoplasty? Distinguishing Angular Loss From Kyphotic Conversion: A Systematic Review and Meta-analysis\" (0.90). Confirm these are different papers.",
       "needsActionReason": "pre_review_edits",
-      "actionFlag": true,
-      "actionLabel": "Amendments requested",
+      "actionFlag": false,
+      "actionLabel": null,
       "currentJournal": "Journal of Orthopaedic Surgery and Research",
       "currentManuscriptNumber": "eaba68d9-9327-4dc1-b64c-4880cb184a60",
       "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-24T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "deadline": null,
+      "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -12259,6 +12289,19 @@
                 "subject": "Re: Journal of Orthopaedic Surgery and Research-Amendment required | MSID : eaba68d9-9327-4dc1-b64c-4880cb184a60",
                 "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-23T01:26:47.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The author withdrew their manuscript and the journal confirmed its removal.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2a0820ed7b4223",
+                "messageId": "1a2a0820ed7b4223",
+                "subject": "Re: Does losing lordosis mean worse outcomes after cervical laminoplasty? A systematic review and meta-analysis separating kyphotic conversion from threshold-defined loss of lordosis has been removed from our system",
+                "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
+              }
             }
           ]
         }
@@ -12301,10 +12344,27 @@
             "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-23T01:26:47.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "other",
+          "manuscriptNumber": null,
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author withdrew their manuscript and the journal confirmed its removal.",
+          "source": {
+            "threadId": "1a2a0820ed7b4223",
+            "messageId": "1a2a0820ed7b4223",
+            "subject": "Re: Does losing lordosis mean worse outcomes after cervical laminoplasty? A systematic review and meta-analysis separating kyphotic conversion from threshold-defined loss of lordosis has been removed from our system",
+            "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-22T05:11:39.000Z",
-      "updatedAt": "2026-12-22T05:11:39.000Z"
+      "updatedAt": "2026-12-23T01:26:47.000Z"
     },
     {
       "id": "does-losing-lordosis-mean-worse-outcomes-after-cervical-laminoplasty-d",
@@ -15964,8 +16024,8 @@
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Journal of Orthopaedic Surgery and Research",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
+      "currentManuscriptNumber": "bd453fd5-24a1-4aac-abe4-4d5bfc627cee",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -16072,6 +16132,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "manuscriptNumber": "bd453fd5-24a1-4aac-abe4-4d5bfc627cee",
+          "submittedDate": "2026-12-23T01:33:18.000Z",
+          "outcome": "rejected",
+          "status": "rejected",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-23T01:33:18.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "Your manuscript was rejected for publication on December 10, 2026.",
+              "manuscriptNumber": "bd453fd5-24a1-4aac-abe4-4d5bfc627cee",
+              "source": {
+                "threadId": "1a255cc60574e5cd",
+                "messageId": "1a2a08808d525683",
+                "subject": "Re: Withdrawal request | Submission ID bd453fd5-24a1-4aac-abe4-4d5bfc627cee",
+                "from": "Jon Lauren Barba Rendon <jonlauren.rendon@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -16159,10 +16243,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-23T01:33:18.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "rejected",
+          "manuscriptNumber": "bd453fd5-24a1-4aac-abe4-4d5bfc627cee",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Your manuscript was rejected for publication on December 10, 2026.",
+          "source": {
+            "threadId": "1a255cc60574e5cd",
+            "messageId": "1a2a08808d525683",
+            "subject": "Re: Withdrawal request | Submission ID bd453fd5-24a1-4aac-abe4-4d5bfc627cee",
+            "from": "Jon Lauren Barba Rendon <jonlauren.rendon@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-22T05:26:56.000Z",
-      "updatedAt": "2026-12-13T05:04:55.000Z"
+      "updatedAt": "2026-12-23T01:33:18.000Z"
     },
     {
       "id": "factor-xiiia-controls-fibrin-ultrastructure-and-protein-release-in-inj",
@@ -20297,7 +20398,7 @@
           "manuscriptNumber": "GSJ-26-1720",
           "submittedDate": "2026-08-25T18:11:48.000Z",
           "outcome": "active",
-          "status": "revision_requested",
+          "status": "under_review",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -20349,6 +20450,19 @@
               "source": {
                 "threadId": "1a03a1f0f3d3ed68",
                 "messageId": "1a2512a04ccd3f88",
+                "subject": "Re: Global Spine Journal GSJ-26-1720 – Status enquiry",
+                "from": "Danielle Lieberman <daniellel@seattlesciencefoundation.org>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T15:50:38.000Z",
+              "eventType": "under_review",
+              "revisionRound": null,
+              "note": "The manuscript is currently with a Deputy Editor and a decision is expected soon.",
+              "manuscriptNumber": "GSJ-26-1720",
+              "source": {
+                "threadId": "1a03a1f0f3d3ed68",
+                "messageId": "1a2994c68c47ba41",
                 "subject": "Re: Global Spine Journal GSJ-26-1720 – Status enquiry",
                 "from": "Danielle Lieberman <daniellel@seattlesciencefoundation.org>"
               }
@@ -20443,6 +20557,23 @@
           "source": {
             "threadId": "1a03a1f0f3d3ed68",
             "messageId": "1a2512a04ccd3f88",
+            "subject": "Re: Global Spine Journal GSJ-26-1720 – Status enquiry",
+            "from": "Danielle Lieberman <daniellel@seattlesciencefoundation.org>"
+          },
+          "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T15:50:38.000Z",
+          "journal": "Global Spine Journal",
+          "eventType": "under_review",
+          "manuscriptNumber": "GSJ-26-1720",
+          "label": "Under review",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript is currently with a Deputy Editor and a decision is expected soon.",
+          "source": {
+            "threadId": "1a03a1f0f3d3ed68",
+            "messageId": "1a2994c68c47ba41",
             "subject": "Re: Global Spine Journal GSJ-26-1720 – Status enquiry",
             "from": "Danielle Lieberman <daniellel@seattlesciencefoundation.org>"
           },
@@ -38925,6 +39056,19 @@
                 "subject": "Re: Final reminder about your submission, \"Revision surgery after suture-button fixation of the distal tibiofibular syndesmosis: a systematic review and meta-analysis of 67 studies\"",
                 "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-22T22:34:28.000Z",
+              "eventType": "other",
+              "revisionRound": null,
+              "note": "The author withdrew their manuscript, and the journal confirmed its removal from the system.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a29fe44f8e2f9ec",
+                "messageId": "1a29fe44f8e2f9ec",
+                "subject": "Re: Revision surgery after suture-button fixation of the distal tibiofibular syndesmosis: a systematic review and meta-analysis of 67 studies has been removed from our system",
+                "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
+              }
             }
           ]
         }
@@ -39022,10 +39166,27 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-22T22:34:28.000Z",
+          "journal": "Journal of Orthopaedic Surgery and Research",
+          "eventType": "other",
+          "manuscriptNumber": null,
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author withdrew their manuscript, and the journal confirmed its removal from the system.",
+          "source": {
+            "threadId": "1a29fe44f8e2f9ec",
+            "messageId": "1a29fe44f8e2f9ec",
+            "subject": "Re: Revision surgery after suture-button fixation of the distal tibiofibular syndesmosis: a systematic review and meta-analysis of 67 studies has been removed from our system",
+            "from": "Springer Nature Submissions <jonlauren.rendon@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-09T13:41:21.000Z",
-      "updatedAt": "2026-12-19T15:13:56.000Z"
+      "updatedAt": "2026-12-22T22:34:28.000Z"
     },
     {
       "id": "revision-surgery-after-suture-button-fixation-of-the-distal-tibiofibul-2",
@@ -45996,6 +46157,74 @@
       "updatedAt": "2026-11-27T06:42:53.000Z",
       "deadline": "2026-12-11T18:29:59.999Z",
       "deadlineSource": "stated"
+    },
+    {
+      "id": "trials-after-the-answer-a-cumulative-meta-analysis-and-trial-sequentia",
+      "title": "Trials after the answer: a cumulative meta-analysis and trial sequential analysis of randomised trials of erector spinae plane block versus no block or sham in lumbar spine surgery",
+      "titleNormalized": "trials after the answer a cumulative meta analysis and trial sequential analysis of randomised trials of erector spinae plane block versus no block or sham in lumbar spine surgery",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-21T13:27:35.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-21T13:27:35.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript was successfully submitted and the author receives a tracking link.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2983877a6d87d0",
+                "messageId": "1a298c9427d01b4a",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-21T13:27:35.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was successfully submitted and the author receives a tracking link.",
+          "source": {
+            "threadId": "1a2983877a6d87d0",
+            "messageId": "1a298c9427d01b4a",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-21T13:27:35.000Z",
+      "updatedAt": "2026-12-21T13:27:35.000Z"
     },
     {
       "id": "validity-and-reliability-of-the-miss-inc-l-invasiveness-classification",

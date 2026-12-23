@@ -1,6 +1,83 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-21T13:03:51.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Invitation to Review for the IEEE Transactions on Medical Robotics and Bionics",
+      "from": "IEEE Transactions on Medical Robotics and Bionics <onbehalfof@manuscriptcentral.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T13:27:29.000Z",
+      "reason": "unrelated",
+      "subject": "Your Submission THELANCETHEALTHYLONGEVITY-D-26-01666",
+      "from": "The Lancet Healthy Longevity Team <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T14:12:59.000Z",
+      "reason": "unrelated",
+      "subject": "Journal recommendations for Instrumented Gait Analysis in Degenerative Cervical Myelopathy: A Systematic Review and Meta-Analysis of Discrimination From Healthy Controls, Association With Severity, and Change After Decompression",
+      "from": "Springer Nature <do-not-reply@springernature.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T14:37:11.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Reminder: CARTILAGE",
+      "from": "Cartilage <onbehalfof@manuscriptcentral.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T14:59:32.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Call for Speakers / Moderators - Global Spine Congress – Yokohama, June 9-12, 2027",
+      "from": "GSC 2027 <GSC@oic.it>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T15:16:34.000Z",
+      "reason": "unrelated",
+      "subject": "Tell us about your submission to Journal of NeuroEngineering and Rehabilitation",
+      "from": "\"Chloe O'Donnell, Springer Nature\" <donotreply@springernature.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T15:53:39.000Z",
+      "reason": "unrelated",
+      "subject": "Your Submission eclinm-D-26-06869",
+      "from": "eClinicalMedicine Team <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T19:49:53.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Upcoming Information to Action webinar: Pathogen Mortality",
+      "from": "GBD Secretariat <gbdsec@healthdata.org>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-22T17:43:06.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "ijc Manuscript for review: ijc_625_26 Your comments are awaited",
+      "from": "Indian Journal of Cancer <editor@indianjcancer.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-22T18:17:37.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Manuscript JDIM-D-26-06956  for review",
+      "from": "Journal of Imaging Informatics in Medicine <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-22T22:09:29.000Z",
+      "reason": "unrelated",
+      "subject": "Giuseppe Filardo - new articles",
+      "from": "Google Scholar Alerts <scholaralerts-noreply@google.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-12-22T17:16:09.000Z",
       "reason": "unrelated",
       "subject": "👤 Someone at Ganga Hospital you may know",
@@ -2021,83 +2098,6 @@
       "reason": "newsletter_or_cfp",
       "subject": "When AI Spots a Stroke, Enters the EHR, and Answers Patients' Calls",
       "from": "\"Bertalan Meskó, MD, PhD via LinkedIn\" <newsletters-noreply@linkedin.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-15T02:10:35.000Z",
-      "reason": "unrelated",
-      "subject": "Welcome to Editorial Manager for The Journal of Nutrition, Health and Aging",
-      "from": "\"The Journal of Nutrition, Health & Aging\" <em@editorialmanager.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-15T02:24:24.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI - Meta’s AI assistant ban on WhatsApp raises concerns for Indian startups building AI agents",
-      "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-15T06:34:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Cell Death & Differentiation Contents: Volume 33 Number 12",
-      "from": "Nature Portfolio eAlerts <ealert@nature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-15T11:59:31.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI - AI-powered voice tools gain steam among US tech workers",
-      "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-15T15:18:30.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "December 2026 – What’s Trending in Neurology",
-      "from": "Sage Neurology <info@email.sagepub.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-18T01:08:52.000Z",
-      "reason": "unrelated",
-      "subject": "Your research may still be a strong fit",
-      "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-18T14:01:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "AI course lectures open to all",
-      "from": "Stanford Report <noreply@stanford.edu>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T03:31:04.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Hold: falls paper upload to IJEH",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T03:33:48.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Submission: Spine surgeon burnout review to BMC Medical Education",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T04:01:25.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Submission: India health-inequality convergence (ten conditions) to Global Health Research and Policy",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T04:01:40.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Submission: Fall-related health loss across Indian states (GBD 2023) to Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
       "account": "dhibinvikash1@gmail.com"
     }
   ]

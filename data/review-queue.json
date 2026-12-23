@@ -1,6 +1,25 @@
 {
   "review": [
     {
+      "timestamp": "2026-12-21T12:39:01.000Z",
+      "reason": "The subject says \"The editorial office wants the file changed before review\" (sent_back), but it was read as rejected. One of the two is wrong.",
+      "relevant": true,
+      "eventType": "rejected",
+      "title": "Should spinal Ewing's sarcoma be managed differently from extremity disease? A systematic review of outcomes and treatment limitations",
+      "journal": "European Spine Journal",
+      "subject": "Re: European Spine Journal-Amendment required",
+      "from": "\"Kavinaya.palraj\" <kavinaya.palraj@springernature.com>",
+      "account": "drsathishmuthu@gmail.com",
+      "meta": {
+        "primaryProvider": "groq",
+        "primaryModel": "openai/gpt-oss-120b",
+        "primaryConfidence": "high",
+        "verifiedBy": null,
+        "agreement": null,
+        "verificationSkipped": "CLASSIFY_VERIFY is off"
+      }
+    },
+    {
       "timestamp": "2026-12-15T01:11:06.000Z",
       "reason": "unverified medium-confidence call (second opinion switched off to save quota)",
       "relevant": true,
