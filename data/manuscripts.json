@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:39:13.502Z",
+  "generatedAt": "2026-12-23T23:11:31.927Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -1207,17 +1207,17 @@
       "id": "access-surgeon-versus-spine-surgeon-exposure-in-anterior-lumbar-interb",
       "title": "Access Surgeon Versus Spine Surgeon Exposure in Anterior Lumbar Interbody Fusion: A Systematic Review and Meta-Analysis of Comparative Studies",
       "titleNormalized": "access surgeon versus spine surgeon exposure in anterior lumbar interbody fusion a systematic review and meta analysis of comparative studies",
-      "bucket": "revisions_pending",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "needsActionReason": "pre_review_edits",
+      "actionFlag": true,
+      "actionLabel": "Amendments requested",
       "currentJournal": "JBJS Open Access",
-      "currentManuscriptNumber": "JBJSOA-D-26-00435",
-      "currentStatus": "Revision requested",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentManuscriptNumber": "JBJSOA-D-26-00435R1",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-31T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -1254,7 +1254,7 @@
           "manuscriptNumber": "JBJSOA-D-26-00435R1",
           "submittedDate": "2026-11-27T14:49:30.000Z",
           "outcome": "active",
-          "status": "revision_requested",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -1307,6 +1307,19 @@
                 "threadId": "1a2a18d5ba499f7e",
                 "messageId": "1a2a18d5ba499f7e",
                 "subject": "JBJS Open Access Resubmission Confirmation",
+                "from": "JBJS Open Access <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-23T20:04:32.000Z",
+              "eventType": "sent_back",
+              "revisionRound": 1,
+              "note": "The manuscript was sent back to the author for additional changes before further processing.",
+              "manuscriptNumber": "JBJSOA-D-26-00435R1",
+              "source": {
+                "threadId": "1a2a48162c6a7244",
+                "messageId": "1a2a48162c6a7244",
+                "subject": "Revised JBJS Open Access Submission Return to Author (JBJSOA-D-26-00435R1) - [EMID:f39b9dc96260e109]",
                 "from": "JBJS Open Access <em@editorialmanager.com>"
               }
             }
@@ -1402,10 +1415,31 @@
             "from": "JBJS Open Access <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-23T20:04:32.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "sent_back",
+          "manuscriptNumber": "JBJSOA-D-26-00435R1",
+          "label": "Sent back for edits",
+          "revisionRound": 1,
+          "deadline": {
+            "due": "2026-12-31T18:29:59.999Z",
+            "source": "stated",
+            "basis": "7 days from the email"
+          },
+          "note": "The manuscript was sent back to the author for additional changes before further processing.",
+          "source": {
+            "threadId": "1a2a48162c6a7244",
+            "messageId": "1a2a48162c6a7244",
+            "subject": "Revised JBJS Open Access Submission Return to Author (JBJSOA-D-26-00435R1) - [EMID:f39b9dc96260e109]",
+            "from": "JBJS Open Access <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-27T14:49:30.000Z",
-      "updatedAt": "2026-12-23T06:18:45.000Z"
+      "updatedAt": "2026-12-23T20:04:32.000Z"
     },
     {
       "id": "access-surgeon-versus-spine-surgeon-exposure-in-anterior-lumbar-interb-2",
@@ -3203,19 +3237,19 @@
     },
     {
       "id": "antinuclear-antibody-positivity-in-rheumatoid-arthritis-tracks-anti-ci",
-      "title": "Antinuclear antibody positivity in rheumatoid arthritis tracks anti-citrullinated protein antibody status rather than rheumatoid factor: a serotype-stratified cross-sectional study",
-      "titleNormalized": "antinuclear antibody positivity in rheumatoid arthritis tracks anti citrullinated protein antibody status rather than rheumatoid factor a serotype stratified cross sectional study",
-      "bucket": "revisions_pending",
+      "title": "Antinuclear antibody positivity in rheumatoid arthritis is associated with anti-citrullinated protein antibody status rather than rheumatoid factor: a serotype-stratified cross-sectional study",
+      "titleNormalized": "antinuclear antibody positivity in rheumatoid arthritis is associated with anti citrullinated protein antibody status rather than rheumatoid factor a serotype stratified cross sectional study",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
+      "needsActionReason": "pre_review_edits",
       "actionFlag": true,
-      "actionLabel": "Revision 1 requested",
+      "actionLabel": "Amendments requested",
       "currentJournal": "Journal of Clinical Laboratory Analysis",
       "currentManuscriptNumber": "JCLA-26-01177",
-      "currentStatus": "Revision requested",
-      "deadline": "2027-01-16T18:29:59.999Z",
-      "deadlineSource": "stated",
+      "currentStatus": "Sent back for edits",
+      "deadline": "2026-12-28T18:29:59.999Z",
+      "deadlineSource": "assumed",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -3227,7 +3261,7 @@
           "manuscriptNumber": "JCLA-26-01177",
           "submittedDate": "2026-11-24T10:54:11.000Z",
           "outcome": "active",
-          "status": "revision_requested",
+          "status": "sent_back",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -3280,6 +3314,19 @@
                 "threadId": "1a28ecbfc336c46a",
                 "messageId": "1a28ecbfc336c46a",
                 "subject": "Major revision requested: JCLA-26-01177",
+                "from": "Journal of Clinical Laboratory Analysis <jcla.eo@wiley.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-21T04:47:37.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned to draft for author corrections before further consideration.",
+              "manuscriptNumber": "JCLA-26-01177",
+              "source": {
+                "threadId": "1a296ed3811b76be",
+                "messageId": "1a296ed3811b76be",
+                "subject": "Manuscript returned to draft: JCLA-26-01177",
                 "from": "Journal of Clinical Laboratory Analysis <jcla.eo@wiley.com>"
               }
             }
@@ -3362,10 +3409,31 @@
             "from": "Journal of Clinical Laboratory Analysis <jcla.eo@wiley.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-21T04:47:37.000Z",
+          "journal": "Journal of Clinical Laboratory Analysis",
+          "eventType": "sent_back",
+          "manuscriptNumber": "JCLA-26-01177",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-28T18:29:59.999Z",
+            "source": "assumed",
+            "basis": "7 days — this journal's usual window, not stated in the email"
+          },
+          "note": "The manuscript was returned to draft for author corrections before further consideration.",
+          "source": {
+            "threadId": "1a296ed3811b76be",
+            "messageId": "1a296ed3811b76be",
+            "subject": "Manuscript returned to draft: JCLA-26-01177",
+            "from": "Journal of Clinical Laboratory Analysis <jcla.eo@wiley.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-24T10:54:11.000Z",
-      "updatedAt": "2026-12-19T14:54:22.000Z"
+      "updatedAt": "2026-12-21T04:47:37.000Z"
     },
     {
       "id": "ao-eans-eurospine-clinical-practice-guidelines-on-the-use-of-pharmacol",
@@ -10350,15 +10418,15 @@
       "id": "cortical-breach-of-s2-alar-iliac-screws-a-systematic-review-and-meta-a",
       "title": "Cortical Breach of S2 Alar-Iliac Screws: A Systematic Review and Meta-Analysis of Incidence, Insertion Technique, and Breach Direction, with a Proposed Reporting Framework",
       "titleNormalized": "cortical breach of s2 alar iliac screws a systematic review and meta analysis of incidence insertion technique and breach direction with a proposed reporting framework",
-      "bucket": "in_review",
+      "bucket": "needs_action",
       "needsReview": false,
       "reviewReason": null,
-      "needsActionReason": null,
+      "needsActionReason": "rejected_needs_resubmission",
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "JBJS Open Access",
       "currentManuscriptNumber": "JBJSOA-D-26-00472",
-      "currentStatus": "Submitted",
+      "currentStatus": "Rejected",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -10372,8 +10440,8 @@
           "journal": "JBJS Open Access",
           "manuscriptNumber": "JBJSOA-D-26-00472",
           "submittedDate": "2026-12-22T14:57:33.000Z",
-          "outcome": "active",
-          "status": "new_submission",
+          "outcome": "rejected",
+          "status": "rejected",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -10401,6 +10469,19 @@
                 "messageId": "1a29e42026621a2b",
                 "subject": "Co-authorship confirmation request (JBJSOA-D-26-00472) - [EMID:24a32c721e631888]",
                 "from": "Sathish Muthu <em@editorialmanager.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-23T19:47:33.000Z",
+              "eventType": "rejected",
+              "revisionRound": null,
+              "note": "The manuscript was rejected and not accepted for publication.",
+              "manuscriptNumber": "JBJSOA-D-26-00472",
+              "source": {
+                "threadId": "1a2a471d7e793da5",
+                "messageId": "1a2a471d7e793da5",
+                "subject": "JBJS Open Access Editorial Decision (JBJSOA-D-26-00472) - [EMID:2dd520f08d9976a8]",
+                "from": "JBJS Open Access <em@editorialmanager.com>"
               }
             }
           ]
@@ -10440,10 +10521,27 @@
             "from": "Sathish Muthu <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-23T19:47:33.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "rejected",
+          "manuscriptNumber": "JBJSOA-D-26-00472",
+          "label": "Rejected",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was rejected and not accepted for publication.",
+          "source": {
+            "threadId": "1a2a471d7e793da5",
+            "messageId": "1a2a471d7e793da5",
+            "subject": "JBJS Open Access Editorial Decision (JBJSOA-D-26-00472) - [EMID:2dd520f08d9976a8]",
+            "from": "JBJS Open Access <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-22T14:57:33.000Z",
-      "updatedAt": "2026-12-22T14:57:35.000Z"
+      "updatedAt": "2026-12-23T19:47:33.000Z"
     },
     {
       "id": "cross-talk-between-gut-microbiota-and-the-development-of-alzheimer-s-d",
@@ -13107,6 +13205,19 @@
                 "subject": "RE: Missing Authorship Verification Pending Acceptance-CSS-26-378R2 - [EMID:1c34b3388de9af19]",
                 "from": "\"Porter, Samantha\" <samantha.porter@wolterskluwer.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-23T20:17:33.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The manuscript has been accepted and is moving into production, with a request to return a color form within 7 days.",
+              "manuscriptNumber": "CSS-26-378R2",
+              "source": {
+                "threadId": "1a2a48d4caa55a56",
+                "messageId": "1a2a48d4caa55a56",
+                "subject": "Welcome to Production for Your Article (CSS-26-378R2) in Clinical Spine Surgery - [EMID:aa16c7f5215a8281]",
+                "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+              }
             }
           ]
         }
@@ -13381,10 +13492,27 @@
             "from": "\"Porter, Samantha\" <samantha.porter@wolterskluwer.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-23T20:17:33.000Z",
+          "journal": "Clinical Spine Surgery",
+          "eventType": "accepted",
+          "manuscriptNumber": "CSS-26-378R2",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been accepted and is moving into production, with a request to return a color form within 7 days.",
+          "source": {
+            "threadId": "1a2a48d4caa55a56",
+            "messageId": "1a2a48d4caa55a56",
+            "subject": "Welcome to Production for Your Article (CSS-26-378R2) in Clinical Spine Surgery - [EMID:aa16c7f5215a8281]",
+            "from": "Clinical Spine Surgery <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-06-21T16:30:33.000Z",
-      "updatedAt": "2026-12-15T17:31:05.000Z",
+      "updatedAt": "2026-12-23T20:17:33.000Z",
       "deadline": null,
       "deadlineSource": null
     },
@@ -34370,6 +34498,74 @@
       ],
       "notes": "Submitted to JBJS Open Access and Indian Spine Journal at the same time, unintentionally. JBJS takes priority: if it rejects, push it through Indian Spine Journal; if it accepts, withdraw from Indian Spine Journal.\n\nOutstanding at JBJS (JBJSOA-D-26-00213R1, returned 12 Aug): put the in-text citations for figures, tables and appendices in ascending numerical order — see the Supplemental Table S1 citation. They will grant more time if asked by reply.\n\nIndian Spine Journal (isj_110_26) separately asked for a revision on 23 Aug.",
       "editedAt": "2026-08-28T21:24:47.507Z"
+    },
+    {
+      "id": "netosis-inflammasome-crosstalk-in-rheumatoid-arthritis-linking-autoimm",
+      "title": "NETosis–inflammasome crosstalk in rheumatoid arthritis: Linking autoimmunity, synovial injury and bone erosion",
+      "titleNormalized": "netosis inflammasome crosstalk in rheumatoid arthritis linking autoimmunity synovial injury and bone erosion",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-23T13:04:32.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-23T13:04:32.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The manuscript has been received and submitted.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2a300e05d73176",
+                "messageId": "1a2a300e05d73176",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-23T13:04:32.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript has been received and submitted.",
+          "source": {
+            "threadId": "1a2a300e05d73176",
+            "messageId": "1a2a300e05d73176",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-23T13:04:32.000Z",
+      "updatedAt": "2026-12-23T13:04:32.000Z"
     },
     {
       "id": "no-116723-to-the-world-journal-of-orthopedics-i-am-pleased-to-inform-y",

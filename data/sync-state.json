@@ -1,7 +1,7 @@
 {
   "accounts": {
     "dhibinvikash1@gmail.com": {
-      "lastSyncedAt": "2026-12-23T17:39:13.502Z",
+      "lastSyncedAt": "2026-12-23T23:11:31.927Z",
       "seenIds": [
         "1a0103eff244d8fe",
         "1a01f47bc9dacb9b",
@@ -4617,7 +4617,11 @@
         "1a2a2e1e652e762b",
         "1a2a2df6a999b7c9",
         "1a2a2d0c845d108e",
-        "1a2a2ae28e728d6b"
+        "1a2a2ae28e728d6b",
+        "1a2a5128f05991a8",
+        "1a2a4c17c41ccab3",
+        "1a2a4c0e5c458e00",
+        "1a2a4066affa00a1"
       ],
       "importedAt": "2026-08-23T12:49:10.227Z",
       "failedAttempts": {
@@ -4626,26 +4630,8 @@
       "holding": false
     },
     "drsathishmuthu@gmail.com": {
-      "lastSyncedAt": "2026-12-21T04:47:37.000Z",
+      "lastSyncedAt": "2026-12-23T23:11:04.811Z",
       "seenIds": [
-        "19beb5aa2b9c1c2c",
-        "19beb3ce0b4d3788",
-        "19cedd1cb7af1327",
-        "19cecee25128744e",
-        "19cecd267910d1a5",
-        "19cec6027af64f37",
-        "19cec2aad0817a77",
-        "19cebc125225af07",
-        "19cebbcf287d819a",
-        "19cebb7ac52f550e",
-        "19cebb0438e9c17a",
-        "19ceb2bf0d2a53fe",
-        "19ceaf21717f3166",
-        "19cea7a1f6cb0642",
-        "19cea2b072b90f20",
-        "19ce94cc29aadba6",
-        "19ce8f66b46f629f",
-        "19ce8e2be02ea936",
         "19ce82466ad7d4d7",
         "19ce7e8176f247a6",
         "19ce7b37c2c9a91f",
@@ -12627,7 +12613,25 @@
         "1a29834f50b470dd",
         "1a29834f03c74d7a",
         "1a298321e23db279",
-        "1a2982f88e082927"
+        "1a2982f88e082927",
+        "1a2a48d4caa55a56",
+        "1a2a48162c6a7244",
+        "1a2a471d7e793da5",
+        "1a2a40661e7c94a9",
+        "1a2a373e0a9460d5",
+        "1a2a300e05d73176",
+        "1a2a2913390a0ce9",
+        "1a2982e0433b0fb3",
+        "1a2982aedfbfd6ba",
+        "1a2980c5b6debeda",
+        "1a2980384c1d0548",
+        "1a297fc718b5480e",
+        "1a297ec8dee852c6",
+        "1a297ec61ec30860",
+        "1a297eb3dea65b2f",
+        "1a297e7b898174f5",
+        "1a297dd82a516373",
+        "1a296ed3811b76be"
       ],
       "importedAt": "2026-08-23T12:50:23.421Z",
       "failedAttempts": {
@@ -12640,7 +12644,7 @@
         "19c5d94258ac2e1d": 1,
         "19c5d62bcf8377b7": 1
       },
-      "holding": true
+      "holding": false
     }
   }
 }

@@ -1299,8 +1299,8 @@
     },
     "antinuclear-antibody-positivity-in-rheumatoid-arthritis-tracks-anti-ci": {
       "number": 36,
-      "title": "Amendment 5 days left — Antinuclear antibody positivity in rheumatoid arthritis tracks anti-c…",
-      "due": "2026-12-01T18:29:59.999Z",
+      "title": "Amendment 4 days left — Antinuclear antibody positivity in rheumatoid arthritis is associated…",
+      "due": "2026-12-28T18:29:59.999Z",
       "closed": true
     },
     "selective-serotonin-reuptake-inhibitors-and-perioperative-bleeding-in-": {
@@ -1311,7 +1311,7 @@
     },
     "compartment-specific-joint-space-width-and-knee-osteoarthritis-outcome-2": {
       "number": 38,
-      "title": "Amendment 26 days overdue — Compartment-specific joint space width and knee osteoarthritis outcom…",
+      "title": "Amendment 27 days overdue — Compartment-specific joint space width and knee osteoarthritis outcom…",
       "due": "2026-11-27T18:29:59.999Z"
     },
     "low-dose-olanzapine-for-postoperative-nausea-a-comparator-below-guidel-2": {
@@ -1376,7 +1376,7 @@
     },
     "metabolic-syndrome-and-joint-degeneration-systemic-determinants-of-suc": {
       "number": 49,
-      "title": "Amendment 7 days overdue — Metabolic Syndrome and Joint Degeneration: Systemic Determinants of S…",
+      "title": "Amendment 8 days overdue — Metabolic Syndrome and Joint Degeneration: Systemic Determinants of S…",
       "due": "2026-12-16T18:29:59.999Z"
     },
     "alcohol-attributable-injury-burden-across-indian-states-1990-2023-a-su": {
@@ -1411,13 +1411,18 @@
     },
     "cervical-spinal-cord-injury-across-the-states-of-india-1990-2023-falli-2": {
       "number": 55,
-      "title": "Amendment 2 days left — Cervical spinal cord injury across the states of India, 1990–2023: fa…",
+      "title": "Amendment due tomorrow — Cervical spinal cord injury across the states of India, 1990–2023: fa…",
       "due": "2026-12-25T18:29:59.999Z"
     },
     "risk-calculator-for-hip-fracture-surgery-in-frail-patients-a-critical-": {
       "number": 56,
-      "title": "Amendment 7 days left — Risk calculator for hip fracture surgery in frail patients: a critica…",
+      "title": "Amendment 6 days left — Risk calculator for hip fracture surgery in frail patients: a critica…",
       "due": "2026-12-30T18:29:59.999Z"
+    },
+    "access-surgeon-versus-spine-surgeon-exposure-in-anterior-lumbar-interb": {
+      "number": 57,
+      "title": "Amendment 7 days left — Access Surgeon Versus Spine Surgeon Exposure in Anterior Lumbar Inter…",
+      "due": "2026-12-31T18:29:59.999Z"
     }
   }
 }

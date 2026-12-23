@@ -1,6 +1,90 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-23T17:50:10.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: LTE Dec Batch 2: 10 letters ready for submission (you are corresponding author on all)",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-23T21:13:49.000Z",
+      "reason": "unrelated",
+      "subject": "🎄 Our Christmas Gift: The Atlas 100",
+      "from": "GenAI Works via LinkedIn <newsletters-noreply@linkedin.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-23T21:11:52.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "GLP-1, Cancer Study Retracted: Is Its Revision Any Better?",
+      "from": "Medscape Family Medicine <Medscape_Family_Medicine@mail.medscape.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T09:10:05.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "COST Newsletter - December 2026",
+      "from": "COST Association <communications@cost.eu>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T09:21:15.000Z",
+      "reason": "unrelated",
+      "subject": "Cartilage - ScholarOne Manuscripts Password Request",
+      "from": "Cartilage <onbehalfof@manuscriptcentral.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T09:25:05.000Z",
+      "reason": "unrelated",
+      "subject": "Cartilage - Account Modified in ScholarOne Manuscripts",
+      "from": "Cartilage <onbehalfof@manuscriptcentral.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T09:26:19.000Z",
+      "reason": "unrelated",
+      "subject": "Updates for registration Comparative effectiveness of regional analgesia and local infiltration techniques after lumbar spine surgery: protocol for a systematic review and network meta-analysis of randomised controlled trials are pending Admin approval",
+      "from": "openscienceframework-noreply@osf.io",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T09:26:30.000Z",
+      "reason": "unrelated",
+      "subject": "The updates for registration Comparative effectiveness of regional analgesia and local infiltration techniques after lumbar spine surgery: protocol for a systematic review and network meta-analysis of randomised controlled trials have been approved",
+      "from": "openscienceframework-noreply@osf.io",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T09:51:36.000Z",
+      "reason": "unrelated",
+      "subject": "Editorial Manager Registration",
+      "from": "Transportation Research Interdisciplinary Perspectives <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-21T10:01:15.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Invitation to Review for Genetics Research: GENR-26-00200",
+      "from": "Genetics Research <genr.office@wiley.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-23T15:10:04.000Z",
+      "reason": "unrelated",
+      "subject": "Celebrating 2026: Thank you and Happy Holidays",
+      "from": "Niccole Germscheid <niccole.germscheid@aofoundation.org>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-23T17:50:10.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Re: LTE Dec Batch 2: 10 letters ready for submission (you are corresponding author on all)",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-12-23T13:15:12.000Z",
       "reason": "forwarded_between_us",
       "subject": "Re: Submission: Gait analysis in cervical myelopathy review to BioMedical Engineering OnLine",
@@ -2014,90 +2098,6 @@
       "reason": "forwarded_between_us",
       "subject": "Re: Submission: Cervical SCI across Indian states (GBD 2023) to BMJ Global Health",
       "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:16.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Regional blocks after lumbar spine surgery (network meta-analysis) to eClinicalMedicine",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:17.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Gait analysis in cervical myelopathy review to Journal of NeuroEngineering and Rehabilitation",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:19.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Spine surgeon burnout review to BJS Open",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:18.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Spine-tech evidence inequity (India/SEAR) to Globalization and Health",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:20.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Neurosurgical Review-Amendment required",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:19.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Smoking-attributable musculoskeletal burden (GBD 2023) to Global Health Research and Policy",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T20:39:48.000Z",
-      "reason": "peer_review_invitation_for_other_manuscript",
-      "subject": "Invite Referee",
-      "from": "DOM Editorial Office <onbehalfof@manuscriptcentral.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T20:40:19.000Z",
-      "reason": "unrelated",
-      "subject": "Transfer Not Completed",
-      "from": "Springer Nature <do-not-reply@springernature.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T00:40:23.000Z",
-      "reason": "unrelated",
-      "subject": "New articles in my profile",
-      "from": "Google Scholar Alerts <scholaralerts-noreply@google.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T02:36:25.000Z",
-      "reason": "unrelated",
-      "subject": "2026-12-20 02:36:11 RCA ID: 00000627 Notice of your article being indexed by Reference Citation Analysis",
-      "from": "\"RCA Office (Wang JL)\" <invitation.wangjl@service.wjgnet.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T02:40:41.000Z",
-      "reason": "unrelated",
-      "subject": "2026-12-20 02:40:28 RCA ID: 00000627 Notice of your article being indexed by Reference Citation Analysis",
-      "from": "\"RCA Office (Wang JL)\" <invitation.wangjl@service.wjgnet.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T02:40:49.000Z",
-      "reason": "unrelated",
-      "subject": "2026-12-20 02:40:41 RCA ID: 00000627 Notice of your article being indexed by Reference Citation Analysis",
-      "from": "\"RCA Office (Wang JL)\" <invitation.wangjl@service.wjgnet.com>",
       "account": "drsathishmuthu@gmail.com"
     }
   ]
