@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:25:09.868Z",
+  "generatedAt": "2026-12-24T11:42:13.540Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -6688,7 +6688,7 @@
       "currentJournal": "BMC Global and Public Health",
       "currentManuscriptNumber": "c5e2fab4-3af8-42f2-9721-c717f59ed19a",
       "currentStatus": "Sent back for edits",
-      "deadline": "2026-12-25T18:29:59.999Z",
+      "deadline": "2026-12-26T18:29:59.999Z",
       "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
@@ -6792,6 +6792,19 @@
                 "subject": "Re: BMC Global and Public Health-Amendment required | MSID : c5e2fab4-3af8-42f2-9721-c717f59ed19a",
                 "from": "Springer Nature Submissions <vincy.rosaryf@springernature.com>"
               }
+            },
+            {
+              "timestamp": "2026-12-24T04:59:34.000Z",
+              "eventType": "sent_back",
+              "revisionRound": null,
+              "note": "The manuscript was returned after technical check with requests to amend author details and other items within 2 days.",
+              "manuscriptNumber": "c5e2fab4-3af8-42f2-9721-c717f59ed19a",
+              "source": {
+                "threadId": "1a2a1f7f1c42b438",
+                "messageId": "1a2a66b573926e03",
+                "subject": "Re: BMC Global and Public Health-Amendment required | MSID : c5e2fab4-3af8-42f2-9721-c717f59ed19a",
+                "from": "Madhavan C <madhavan.c2402@gmail.com>"
+              }
             }
           ]
         }
@@ -6885,10 +6898,31 @@
             "from": "Springer Nature Submissions <vincy.rosaryf@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-24T04:59:34.000Z",
+          "journal": "BMC Global and Public Health",
+          "eventType": "sent_back",
+          "manuscriptNumber": "c5e2fab4-3af8-42f2-9721-c717f59ed19a",
+          "label": "Sent back for edits",
+          "revisionRound": null,
+          "deadline": {
+            "due": "2026-12-26T18:29:59.999Z",
+            "source": "stated",
+            "basis": "2 days from the email"
+          },
+          "note": "The manuscript was returned after technical check with requests to amend author details and other items within 2 days.",
+          "source": {
+            "threadId": "1a2a1f7f1c42b438",
+            "messageId": "1a2a66b573926e03",
+            "subject": "Re: BMC Global and Public Health-Amendment required | MSID : c5e2fab4-3af8-42f2-9721-c717f59ed19a",
+            "from": "Madhavan C <madhavan.c2402@gmail.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-18T18:13:34.000Z",
-      "updatedAt": "2026-12-23T08:15:09.000Z"
+      "updatedAt": "2026-12-24T04:59:34.000Z"
     },
     {
       "id": "cervical-spinal-cord-injury-by-external-cause-in-204-countries-and-ter",
@@ -25046,6 +25080,74 @@
       "updatedAt": "2026-12-21T18:10:50.000Z"
     },
     {
+      "id": "interbody-cage-design-components-and-patient-reported-outcomes-after-l",
+      "title": "Interbody Cage Design Components and Patient-Reported Outcomes After Lumbar Fusion: A Systematic Review and Component Network Meta-Analysis",
+      "titleNormalized": "interbody cage design components and patient reported outcomes after lumbar fusion a systematic review and component network meta analysis",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "JBJS Open Access",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "JBJS Open Access",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-24T04:35:33.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-24T04:35:33.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "Editorial Manager generated a PDF for the submission and requires the author to view and approve it to finalize the submission.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2a6553b5a44196",
+                "messageId": "1a2a6553b5a44196",
+                "subject": "Your JBJS Open Access PDF Has Been Built",
+                "from": "JBJS Open Access <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-24T04:35:33.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "Editorial Manager generated a PDF for the submission and requires the author to view and approve it to finalize the submission.",
+          "source": {
+            "threadId": "1a2a6553b5a44196",
+            "messageId": "1a2a6553b5a44196",
+            "subject": "Your JBJS Open Access PDF Has Been Built",
+            "from": "JBJS Open Access <em@editorialmanager.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-24T04:35:33.000Z",
+      "updatedAt": "2026-12-24T04:35:33.000Z"
+    },
+    {
       "id": "interleukin-6-and-tumour-necrosis-factor-alpha-in-osteoimmunology-agin",
       "title": "Interleukin-6 and tumour necrosis factor-alpha in osteoimmunology: Aging, and anti-cytokine therapies",
       "titleNormalized": "interleukin 6 and tumour necrosis factor alpha in osteoimmunology aging and anti cytokine therapies",
@@ -28643,7 +28745,7 @@
       "actionLabel": null,
       "currentJournal": "Journal of Children's Orthopaedics",
       "currentManuscriptNumber": "JCO-2026-0285",
-      "currentStatus": "Submitted",
+      "currentStatus": "Accepted (awaiting publication)",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -28657,7 +28759,7 @@
           "manuscriptNumber": "JCO-2026-0285",
           "submittedDate": "2026-11-24T17:59:24.000Z",
           "outcome": "active",
-          "status": "new_submission",
+          "status": "accepted",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -28698,6 +28800,19 @@
                 "messageId": "1a236dabeb1e42ed",
                 "subject": "Journal of Children's Orthopaedics - Manuscript ID JCO-2026-0285 has been successfully submitted",
                 "from": "Neha Gambhir <onbehalfof@manuscriptcentral.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-24T09:21:25.000Z",
+              "eventType": "accepted",
+              "revisionRound": null,
+              "note": "The manuscript was accepted for publication and will be forwarded to production for proofs.",
+              "manuscriptNumber": "JCO-2026-0285",
+              "source": {
+                "threadId": "1a2a75af5f0c6386",
+                "messageId": "1a2a75af5f0c6386",
+                "subject": "Journal of Children's Orthopaedics - Decision on Manuscript ID JCO-2026-0285",
+                "from": "Shlomo Wientroub <onbehalfof@manuscriptcentral.com>"
               }
             }
           ]
@@ -28758,10 +28873,27 @@
             "from": "Neha Gambhir <onbehalfof@manuscriptcentral.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-24T09:21:25.000Z",
+          "journal": "Journal of Children's Orthopaedics",
+          "eventType": "accepted",
+          "manuscriptNumber": "JCO-2026-0285",
+          "label": "Accepted (awaiting publication)",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The manuscript was accepted for publication and will be forwarded to production for proofs.",
+          "source": {
+            "threadId": "1a2a75af5f0c6386",
+            "messageId": "1a2a75af5f0c6386",
+            "subject": "Journal of Children's Orthopaedics - Decision on Manuscript ID JCO-2026-0285",
+            "from": "Shlomo Wientroub <onbehalfof@manuscriptcentral.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-24T17:59:24.000Z",
-      "updatedAt": "2026-12-02T13:03:54.000Z"
+      "updatedAt": "2026-12-24T09:21:25.000Z"
     },
     {
       "id": "late-statin-initiation-ldl-c-target-attainment-and-joint-replacement-r",
@@ -42833,23 +42965,49 @@
       "id": "smoking-attributable-musculoskeletal-burden-across-indian-states-1990-",
       "title": "Smoking-Attributable Musculoskeletal Burden Across Indian States, 1990 to 2023: A Subnational Analysis of the Global Burden of Disease Study 2023",
       "titleNormalized": "smoking attributable musculoskeletal burden across indian states 1990 to 2023 a subnational analysis of the global burden of disease study 2023",
-      "bucket": "submissions",
+      "bucket": "in_review",
       "needsReview": true,
       "reviewReason": "Title closely resembles \"Alcohol-attributable injury burden across Indian states, 1990–2023: a subnational analysis from the Global Burden of Disease Study 2023\" (0.84). Confirm these are different papers.",
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
-      "currentJournal": null,
+      "currentJournal": "Clinical Rheumatology",
       "currentManuscriptNumber": null,
-      "currentStatus": null,
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
-        "Dhibin Vikash Kolarpatti Ponnusamy"
+        "Dhibin Vikash Kolarpatti Ponnusamy",
+        "Sathish Muthu"
       ],
-      "submissions": [],
+      "submissions": [
+        {
+          "journal": "Clinical Rheumatology",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-24T07:00:30.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-24T07:00:30.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author is requested to approve the PDF to complete the manuscript submission.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2a6d9f37026f64",
+                "messageId": "1a2a6d9f37026f64",
+                "subject": "CLRH: Your PDF Has Been Built",
+                "from": "Editorial Office - Clinical Rheumatology <em@editorialmanager.com>"
+              }
+            }
+          ]
+        }
+      ],
       "timeline": [
         {
           "timestamp": "2026-12-13T16:52:34.000Z",
@@ -42867,10 +43025,27 @@
             "from": "Sathish Muthu <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-24T07:00:30.000Z",
+          "journal": "Clinical Rheumatology",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author is requested to approve the PDF to complete the manuscript submission.",
+          "source": {
+            "threadId": "1a2a6d9f37026f64",
+            "messageId": "1a2a6d9f37026f64",
+            "subject": "CLRH: Your PDF Has Been Built",
+            "from": "Editorial Office - Clinical Rheumatology <em@editorialmanager.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-13T16:52:34.000Z",
-      "updatedAt": "2026-12-13T16:52:34.000Z"
+      "updatedAt": "2026-12-24T07:00:30.000Z"
     },
     {
       "id": "smoking-attributable-musculoskeletal-burden-across-indian-states-1990--2",
@@ -47931,16 +48106,16 @@
       "id": "when-do-bayesian-age-period-cohort-forecasts-of-global-burden-of-disea",
       "title": "When do Bayesian age–period–cohort forecasts of Global Burden of Disease estimates outperform naïve baselines? An out-of-sample evaluation across four conditions, 31 Indian states and three forecast origins",
       "titleNormalized": "when do bayesian age period cohort forecasts of global burden of disease estimates outperform naive baselines an out of sample evaluation across four conditions 31 indian states and three forecast origins",
-      "bucket": "in_review",
+      "bucket": "published",
       "needsReview": false,
       "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Journal of Evaluation in Clinical Practice",
-      "currentManuscriptNumber": "4623523",
-      "currentStatus": "Accepted (awaiting publication)",
+      "currentManuscriptNumber": "JEP_EV_JEP70824",
+      "currentStatus": "Published",
       "doi": "10.1111/jep.70824",
-      "publicationLink": null,
+      "publicationLink": "http://doi.org/10.1111/jep.70824",
       "authorAccounts": [
         "Sathish Muthu",
         "Dhibin Vikash Kolarpatti Ponnusamy"
@@ -47953,7 +48128,7 @@
           "outcome": "published",
           "status": "published",
           "doi": "10.1111/jep.70824",
-          "publicationLink": null,
+          "publicationLink": "http://doi.org/10.1111/jep.70824",
           "statusHistory": [
             {
               "timestamp": "2026-07-16T18:01:57.000Z",
@@ -48120,10 +48295,10 @@
           "journal": "Journal of Evaluation in Clinical Practice",
           "manuscriptNumber": "JEP_EV_JEP70824",
           "submittedDate": "2026-12-11T13:53:59.000Z",
-          "outcome": "active",
-          "status": "accepted",
-          "doi": null,
-          "publicationLink": null,
+          "outcome": "published",
+          "status": "published",
+          "doi": "10.1111/jep.70824",
+          "publicationLink": "http://doi.org/10.1111/jep.70824",
           "statusHistory": [
             {
               "timestamp": "2026-12-11T13:53:59.000Z",
@@ -48136,6 +48311,19 @@
                 "messageId": "1a26561d2e835d3c",
                 "subject": "Action: Proof of JEP_EV_JEP70824 for Journal of Evaluation in Clinical Practice ready for review",
                 "from": "Wiley Online Proofing <onlineproofing@wiley.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-24T07:27:28.000Z",
+              "eventType": "published",
+              "revisionRound": null,
+              "note": "The article has been published and is now available online with a DOI.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2a6f2a59e03a4e",
+                "messageId": "1a2a6f2a59e03a4e",
+                "subject": "Published: Your article is published in an issue",
+                "from": "noreply@wiley.com"
               }
             }
           ]
@@ -48367,10 +48555,27 @@
             "from": "Wiley Online Proofing <onlineproofing@wiley.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-24T07:27:28.000Z",
+          "journal": "Journal of Evaluation in Clinical Practice",
+          "eventType": "published",
+          "manuscriptNumber": null,
+          "label": "Published",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The article has been published and is now available online with a DOI.",
+          "source": {
+            "threadId": "1a2a6f2a59e03a4e",
+            "messageId": "1a2a6f2a59e03a4e",
+            "subject": "Published: Your article is published in an issue",
+            "from": "noreply@wiley.com"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-08-17T10:52:38.000Z",
-      "updatedAt": "2026-12-11T14:46:04.000Z",
+      "updatedAt": "2026-12-24T07:27:28.000Z",
       "deadline": null,
       "deadlineSource": null
     },

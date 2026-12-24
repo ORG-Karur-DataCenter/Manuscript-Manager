@@ -1,6 +1,125 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-24T02:36:31.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "ET AI - Hiring is no longer a proxy for growth, says Gaja Capital’s Gopal Jain",
+      "from": "ET AI <newsletter@economictimesnews.com>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T09:03:55.000Z",
+      "reason": "unrelated",
+      "subject": "[ORCID] DHIBIN VIKASH K P you have new notifications",
+      "from": "ORCID - Do not reply <DoNotReply@notify.orcid.org>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T09:40:19.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Hyunjun Jang published an article",
+      "from": "ResearchGate <no-reply@researchgatemail.net>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T03:48:48.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Submission: Spine surgeon burnout review to The Surgeon",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T04:35:53.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Submission handoff: 7 manuscripts retargeted (JBJS OA x3, JOT x2, GSJ, Asian Spine J)",
+      "from": "Madhavan C <madhavan.c2402@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T05:02:15.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Dove Medical Press invites you to review a paper for Journal of Pain Research Submission ID: 679726",
+      "from": "Ms Ramya Bharati Suresh <RamyaBharati.Suresh@taylorandfrancis.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T05:54:43.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Reminder: Invitation to review a manuscript for Indian Journal of Orthopaedics - JOIO-D-26-02089 - [EMID:36cd3f7948697ad2]",
+      "from": "JOIO Editorial Office <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T05:59:43.000Z",
+      "reason": "unrelated",
+      "subject": "Editorial Manager Registration for The Surgeon",
+      "from": "The Surgeon <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T06:19:29.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Submission: Lumbar blocks network meta-analysis to Journal of Clinical Anesthesia",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T06:20:32.000Z",
+      "reason": "unrelated",
+      "subject": "Registration Welcome Notification for Clinical Rheumatology",
+      "from": "Editorial Office - Clinical Rheumatology <em@editorialmanager.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T06:56:38.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Submission: Spine surgeon burnout review to The Surgeon",
+      "from": "Madhavan C <madhavan.c2402@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T07:10:59.000Z",
+      "reason": "unrelated",
+      "subject": "Updates for registration Prone Lateral, Lateral-Decubitus Lateral, Oblique, Anterior and Expandable Transforaminal Lumbar Interbody Fusion: A Systematic Review and Network Meta-Analysis of Lordosis Restoration, Clinically Meaningful Benefit and Approach-Specific Risks are pending Admin approval",
+      "from": "openscienceframework-noreply@osf.io",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T07:11:03.000Z",
+      "reason": "unrelated",
+      "subject": "The updates for registration Prone Lateral, Lateral-Decubitus Lateral, Oblique, Anterior and Expandable Transforaminal Lumbar Interbody Fusion: A Systematic Review and Network Meta-Analysis of Lordosis Restoration, Clinically Meaningful Benefit and Approach-Specific Risks have been approved",
+      "from": "openscienceframework-noreply@osf.io",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T08:49:15.000Z",
+      "reason": "unrelated",
+      "subject": "Reminder: A recommendation for Do bibliometric forecasts of medical technologies beat a naive benchmark? Rolling-origin backtesting of 22 spine-technology series and proposed minimum reporting items",
+      "from": "Elsevier transfer your manuscript service <no-reply@submissions.elsevier.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T09:26:06.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Rare Lumbar Complications: BMP heterotopic ossification abstracts for LSRS, NASS, SRS and EUROSPINE",
+      "from": "Christopher Martin <mart1865@umn.edu>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T10:03:40.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Rare Lumbar Missing Patient Issues - IMPORTANT FEEDBACK NEEDED",
+      "from": "Ashish Diwan <a.diwan@unsw.edu.au>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T11:01:03.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "[IJCP1080] Request for Peer Review: Perioperative care of an adolescent with nemaline myopathy for posterior spinal fusion",
+      "from": "Editorial Assistant <editorial@elmer-review.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-12-23T23:55:20.000Z",
       "reason": "unrelated",
       "subject": "Reminder: A recommendation for Supplemental Rods, Clinical Consequences and Salvage of Rod Fracture After Adult Spinal Deformity Surgery: A Systematic Review and Meta-Analysis",
@@ -1980,125 +2099,6 @@
       "subject": "Re: Submission: Spine-tech evidence inequity (India/SEAR) to Globalization and Health",
       "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
       "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:19.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Spine surgeon burnout review to BJS Open",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:19.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Smoking-attributable musculoskeletal burden (GBD 2023) to Global Health Research and Policy",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:20.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Neurosurgical Review-Amendment required",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T02:37:16.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI - Put a clock on AI, says GPTW India CEO, as only 21% of firms have a roadmap",
-      "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T06:14:32.000Z",
-      "reason": "unrelated",
-      "subject": "Action Recommended:  Connect your ORCID iD to your submission to Journal of Clinical Laboratory Analysis",
-      "from": "Journal of Clinical Laboratory Analysis <no-reply@researchexchange.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T06:32:41.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Fwd: SAEE Incomplete Submission - [EMID:c4247e30cd5a22be]",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T07:48:46.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Please cross-check submissions and upload the submission PDFs",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T11:14:12.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Submission: Fracture burden convergence (GBD 2023) to SSM - Population Health",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T12:04:10.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI - Put a clock on AI, says GPTW India CEO, as only 21% of firms have a roadmap",
-      "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T14:23:57.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Letter of Recommendation Request",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T15:02:45.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: For verification and approval: Concomitant humeral fractures with hip fracture SR/MA (to J Orthop Surg Res)",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T15:09:42.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "For verification and approval: Cervical cage evolution component NMA (to J Orthop Surg Res)",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T15:09:54.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "For verification and approval: Lumbar cage evolution component NMA (to BMC Musculoskeletal Disorders)",
-      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:13.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Occupational low back pain (GBD 2023) to Global Spine Journal",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:14.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: HALE across Indian states (GBD 2023) to SSM - Population Health",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:15.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Alcohol-attributable injury (GBD 2023) to Drug and Alcohol Dependence Reports",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:16.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Falls fractures in older adults (GBD 2023) to The Lancet Healthy Longevity",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
     }
   ]
 }
