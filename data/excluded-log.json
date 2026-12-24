@@ -1,6 +1,153 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-24T11:49:09.000Z",
+      "reason": "unrelated",
+      "subject": "Dhibin Vikash, a recent article cited your research",
+      "from": "ResearchGate <no-reply@researchgatemail.net>",
+      "account": "dhibinvikash1@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T12:14:00.000Z",
+      "reason": "unrelated",
+      "subject": "Publishing Agreement_CBSPD_Office Orthopedics_Jeyaraman_Nallakumarasamy_Muthu (UUCBSP241226GUQYS5Z9UVZUYSUJ)",
+      "from": "Truecopy eSigner Service <no-reply@truecopy.in>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T12:25:32.000Z",
+      "reason": "unrelated",
+      "subject": "Agreement Signing_Office Orthopedics",
+      "from": "Ishita Raheja <ishita.raheja@cbspd.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T12:53:11.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Rare Lumbar Missing Patient Issues - IMPORTANT FEEDBACK NEEDED",
+      "from": "Samuel Cho <samuelkcho@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T12:57:55.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Rare Lumbar Missing Patient Issues - IMPORTANT FEEDBACK NEEDED",
+      "from": "Philip Louie <louie.philip@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T12:59:26.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Rare Lumbar Missing Patient Issues - IMPORTANT FEEDBACK NEEDED [External_Email]",
+      "from": "\"Sardi, Juan Pablo *HS\" <JS9YU@uvahealth.org>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T13:00:17.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Rare Lumbar Missing Patient Issues - IMPORTANT FEEDBACK NEEDED",
+      "from": "Christopher Martin <mart1865@umn.edu>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T13:02:09.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Rare Lumbar Missing Patient Issues - IMPORTANT FEEDBACK NEEDED",
+      "from": "Philip Louie <louie.philip@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T13:17:29.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Recent AOTT research on sports medicine and arthroscopy",
+      "from": "Acta Orthopaedica et Traumatologica Turcica <notification@avespublishing.net>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T15:01:59.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Muthu – Correspondence: AI declarations should say who did what",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T15:02:22.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Health Research Policy and Systems 4acdf304-dfdf-4dd4-86b6-297b32e13160 – Status enquiry",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T15:04:41.000Z",
+      "reason": "forwarded_between_us",
+      "subject": "Full texts needed: ASD revision approach review (112 articles)",
+      "from": "Dr Sathish Muthu <drsathishmuthu@gmail.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T15:12:03.000Z",
+      "reason": "unrelated",
+      "subject": "You have a new registration draft.",
+      "from": "openscienceframework-noreply@osf.io",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T15:33:22.000Z",
+      "reason": "unrelated",
+      "subject": "Re: [External] Re: Rare Lumbar Missing Patient Issues - IMPORTANT FEEDBACK NEEDED",
+      "from": "\"Buchowski, Jacob\" <buchowskij@wustl.edu>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T15:48:34.000Z",
+      "reason": "unrelated",
+      "subject": "RE: Rare Lumbar Missing Patient Issues - IMPORTANT FEEDBACK NEEDED",
+      "from": "\"Alluri, Ram\" <Ram.Alluri@med.usc.edu>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T16:17:47.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Rare Lumbar Missing Patient Issues - IMPORTANT FEEDBACK NEEDED",
+      "from": "Professor Jason Cheung <cheungjp@hku.hk>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T16:41:06.000Z",
+      "reason": "newsletter_or_cfp",
+      "subject": "Diagnostics, Volume 16, Issue 24 (December-2 2026) Table of Contents",
+      "from": "\"Publisher's Office\" <noreply@mdpi.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T16:51:28.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Reminder 2: Journal of International Medical Research - JIMR-26-4260",
+      "from": "Journal of International Medical Research <onbehalfof@manuscriptcentral.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T17:49:18.000Z",
+      "reason": "peer_review_invitation_for_other_manuscript",
+      "subject": "Reminder: Invitation to review Manuscript ID TMRB-08-26-OA-0757.R1 IEEE Transactions on Medical Robotics and Bionics",
+      "from": "IEEE Transactions on Medical Robotics and Bionics <onbehalfof@manuscriptcentral.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T18:06:12.000Z",
+      "reason": "unrelated",
+      "subject": "Re: Rare Lumbar Missing Patient Issues - IMPORTANT FEEDBACK NEEDED",
+      "from": "Kari Odland <kodland@umn.edu>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
+      "timestamp": "2026-12-24T18:18:37.000Z",
+      "reason": "unrelated",
+      "subject": "Rare Lumbar Manuscript",
+      "from": "Kari Odland <kodland@umn.edu>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-12-24T02:36:31.000Z",
       "reason": "newsletter_or_cfp",
       "subject": "ET AI - Hiring is no longer a proxy for growth, says Gaja Capital’s Gopal Jain",
@@ -1952,153 +2099,6 @@
       "subject": "Re: For verification and approval: Concomitant humeral fractures with hip fracture SR/MA (to J Orthop Surg Res)",
       "from": "Vibhu Krishnan <drvibu007@gmail.com>",
       "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T15:27:31.000Z",
-      "reason": "unrelated",
-      "subject": "Web of Science Alert - Sathish Muthu Profile Citation Alert - 254 results from articles",
-      "from": "alerts-noreply@clarivate.com",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T16:40:50.000Z",
-      "reason": "unrelated",
-      "subject": "Re: Co-authorship: two GBD 2023 India papers going to journals",
-      "from": "sherin samuel <jsherinsamuel@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T07:28:09.000Z",
-      "reason": "unrelated",
-      "subject": "Pending Registration - Admin Notification",
-      "from": "openscienceframework-noreply@osf.io",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T13:52:18.000Z",
-      "reason": "unrelated",
-      "subject": "Re: Full text needed - reg (hip and humeral fracture review)",
-      "from": "Harsh Desai <hhd@udel.edu>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T13:54:23.000Z",
-      "reason": "unrelated",
-      "subject": "Re: Letter of Recommendation Request",
-      "from": "Harsh Desai <hhd@udel.edu>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T17:20:50.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Fusion NMA: full-text status - 740 of 966 downloaded, 226 not obtainable on our access",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T17:36:30.000Z",
-      "reason": "unrelated",
-      "subject": "Re: Rare Lumbar Complications: BMP heterotopic ossification abstracts for LSRS, NASS, SRS and EUROSPINE",
-      "from": "\"Wang, Jeffrey\" <Jeffrey.Wang@med.usc.edu>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-20T18:29:06.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Fusion NMA: full texts - 828 of 966 downloaded, 138 remaining (list attached)",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-12T07:10:15.000Z",
-      "reason": "unrelated",
-      "subject": "Your research may still be a strong fit",
-      "from": "Springer Nature <springernature@research.springernature.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-12T07:39:03.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "Intelligence-Based Medicine: Alert 12 December",
-      "from": "ScienceDirect Message Center <sciencedirect@notification.elsevier.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-12T11:18:40.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "This 'Miracle Cure' Can Cause Serotonin Syndrome",
-      "from": "Medscape <Medscape@mail.medscape.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-12T11:56:05.000Z",
-      "reason": "unrelated",
-      "subject": "Dhibin Vikash, you were recently cited by an author from AKFA Medline: Tashkent, Almazar district, UZ",
-      "from": "ResearchGate <no-reply@researchgatemail.net>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-12T11:59:41.000Z",
-      "reason": "newsletter_or_cfp",
-      "subject": "ET AI - OpenAI missed its Q4 product revenue goal by 42%: WSJ report",
-      "from": "ET AI <newsletter@economictimesnews.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:13.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Occupational low back pain (GBD 2023) to Global Spine Journal",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:14.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: HALE across Indian states (GBD 2023) to SSM - Population Health",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:14.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Cervical SCI across Indian states (GBD 2023) to BMJ Global Health",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:15.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Alcohol-attributable injury (GBD 2023) to Drug and Alcohol Dependence Reports",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:16.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Falls fractures in older adults (GBD 2023) to The Lancet Healthy Longevity",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:16.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Regional blocks after lumbar spine surgery (network meta-analysis) to eClinicalMedicine",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:17.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Gait analysis in cervical myelopathy review to Journal of NeuroEngineering and Rehabilitation",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:18.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Spine-tech evidence inequity (India/SEAR) to Globalization and Health",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "dhibinvikash1@gmail.com"
     }
   ]
 }

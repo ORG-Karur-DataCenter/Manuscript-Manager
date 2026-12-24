@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:42:13.540Z",
+  "generatedAt": "2026-12-24T18:57:38.644Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -2308,6 +2308,74 @@
       ],
       "createdAt": "2026-03-02T14:25:48.000Z",
       "updatedAt": "2026-05-06T02:17:42.000Z"
+    },
+    {
+      "id": "ai-declarations-should-say-who-did-what",
+      "title": "AI declarations should say who did what",
+      "titleNormalized": "ai declarations should say who did what",
+      "bucket": "in_review",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "Nature",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-24T15:02:40.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-24T15:02:40.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The submission was received and the journal will respond within 15 days if they intend to pursue it.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2a89366e86442c",
+                "messageId": "1a2a89366e86442c",
+                "subject": "Automatic reply: Muthu – Correspondence: AI declarations should say who did what",
+                "from": "Correspondence <correspondence@nature.com>"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-24T15:02:40.000Z",
+          "journal": "Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The submission was received and the journal will respond within 15 days if they intend to pursue it.",
+          "source": {
+            "threadId": "1a2a89366e86442c",
+            "messageId": "1a2a89366e86442c",
+            "subject": "Automatic reply: Muthu – Correspondence: AI declarations should say who did what",
+            "from": "Correspondence <correspondence@nature.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-24T15:02:40.000Z",
+      "updatedAt": "2026-12-24T15:02:40.000Z"
     },
     {
       "id": "air-normalised-vertebral-bone-quality-c-vbqair-score-a-reproducible-qu",
@@ -33038,6 +33106,49 @@
       ],
       "createdAt": "2026-10-12T09:04:09.000Z",
       "updatedAt": "2026-10-12T15:29:41.000Z"
+    },
+    {
+      "id": "modifiable-patient-factors-and-autologous-orthobiologic-outcomes-in-kn",
+      "title": "Modifiable patient factors and autologous orthobiologic outcomes in knee osteoarthritis: a critical narrative review of glycaemia, smoking, vitamin D and body mass index",
+      "titleNormalized": "modifiable patient factors and autologous orthobiologic outcomes in knee osteoarthritis a critical narrative review of glycaemia smoking vitamin d and body mass index",
+      "bucket": "submissions",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": null,
+      "currentManuscriptNumber": null,
+      "currentStatus": null,
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": null,
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [],
+      "timeline": [
+        {
+          "timestamp": "2026-12-24T13:31:09.000Z",
+          "journal": "Journal of Arthroscopy and Joint Surgery",
+          "eventType": "other",
+          "manuscriptNumber": null,
+          "label": "Update",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The recipient, added as co‑author, is asked to review and accept the copyright agreement for the submitted manuscript.",
+          "source": {
+            "threadId": "1a2a83f9660473e8",
+            "messageId": "1a2a83f9660473e8",
+            "subject": "Copyright agreement",
+            "from": "Journal of Arthroscopy and Joint Surgery <Donotreply_uniprr@wolterskluwer.com>"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-24T13:31:09.000Z",
+      "updatedAt": "2026-12-24T13:31:09.000Z"
     },
     {
       "id": "myokine-activin-crosstalk-in-sarcopenia-driven-osteoarthritis",
