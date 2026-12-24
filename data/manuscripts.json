@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:11:31.927Z",
+  "generatedAt": "2026-12-24T03:25:09.868Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -21919,15 +21919,15 @@
       "id": "hydrotherapy-in-musculoskeletal-disorders-current-concepts",
       "title": "Hydrotherapy in Musculoskeletal Disorders: Current Concepts",
       "titleNormalized": "hydrotherapy in musculoskeletal disorders current concepts",
-      "bucket": "needs_action",
-      "needsReview": false,
-      "reviewReason": null,
-      "needsActionReason": "rejected_needs_resubmission",
+      "bucket": "in_review",
+      "needsReview": true,
+      "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
+      "needsActionReason": null,
       "actionFlag": false,
       "actionLabel": null,
       "currentJournal": "Wiener Medizinische Wochenschrift",
-      "currentManuscriptNumber": "WMWO-D-26-00172",
-      "currentStatus": "Rejected",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Submitted",
       "deadline": null,
       "deadlineSource": null,
       "doi": null,
@@ -21959,6 +21959,30 @@
               }
             }
           ]
+        },
+        {
+          "journal": "Springer Nature",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-24T01:35:44.000Z",
+          "outcome": "active",
+          "status": "new_submission",
+          "doi": null,
+          "publicationLink": null,
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-24T01:35:44.000Z",
+              "eventType": "new_submission",
+              "revisionRound": null,
+              "note": "The author's manuscript has been received and submitted to the journal.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2a300e05d73176",
+                "messageId": "1a2a5b09e6fe8bbc",
+                "subject": "Track the status of your manuscript",
+                "from": "Springer Nature <do-not-reply@springernature.com>"
+              }
+            }
+          ]
         }
       ],
       "timeline": [
@@ -21978,10 +22002,27 @@
             "from": "Wiener Medizinische Wochenschrift <em@editorialmanager.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-24T01:35:44.000Z",
+          "journal": "Springer Nature",
+          "eventType": "new_submission",
+          "manuscriptNumber": null,
+          "label": "Submitted",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The author's manuscript has been received and submitted to the journal.",
+          "source": {
+            "threadId": "1a2a300e05d73176",
+            "messageId": "1a2a5b09e6fe8bbc",
+            "subject": "Track the status of your manuscript",
+            "from": "Springer Nature <do-not-reply@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-12-15T21:40:30.000Z",
-      "updatedAt": "2026-12-15T21:40:30.000Z"
+      "updatedAt": "2026-12-24T01:35:44.000Z"
     },
     {
       "id": "icm-on-spinal-infections",
@@ -35243,17 +35284,17 @@
       "id": "optimizing-the-intraoperative-neuromonitoring-alert-burden-in-spine-su",
       "title": "Optimizing the intraoperative neuromonitoring alert burden in spine surgery: an umbrella review",
       "titleNormalized": "optimizing the intraoperative neuromonitoring alert burden in spine surgery an umbrella review",
-      "bucket": "in_review",
+      "bucket": "revisions_pending",
       "needsReview": true,
       "reviewReason": "\"Springer Nature\" is a publisher, not a journal — set the journal this paper is actually with.",
       "needsActionReason": null,
-      "actionFlag": false,
-      "actionLabel": null,
+      "actionFlag": true,
+      "actionLabel": "Revision 1 requested",
       "currentJournal": "Patient Safety in Surgery",
-      "currentManuscriptNumber": null,
-      "currentStatus": "Submitted",
-      "deadline": null,
-      "deadlineSource": null,
+      "currentManuscriptNumber": "6db875ef-a6e4-41b2-879c-0e727967693d",
+      "currentStatus": "Revision requested",
+      "deadline": "2027-01-06T18:29:59.999Z",
+      "deadlineSource": "stated",
       "doi": null,
       "publicationLink": null,
       "authorAccounts": [
@@ -35302,7 +35343,7 @@
           "manuscriptNumber": "6db875ef-a6e4-41b2-879c-0e727967693d",
           "submittedDate": "2026-11-28T17:25:38.000Z",
           "outcome": "active",
-          "status": "sent_back",
+          "status": "revision_requested",
           "doi": null,
           "publicationLink": null,
           "statusHistory": [
@@ -35330,6 +35371,19 @@
                 "messageId": "1a22bf72e14214fc",
                 "subject": "Re: Patient Safety in Surgery-Amendment required",
                 "from": "Springer Nature Submissions <sneha.anand@springernature.com>"
+              }
+            },
+            {
+              "timestamp": "2026-12-23T23:57:36.000Z",
+              "eventType": "revision_requested",
+              "revisionRound": 1,
+              "note": "The editor requested a revision of the manuscript within 14 days.",
+              "manuscriptNumber": "6db875ef-a6e4-41b2-879c-0e727967693d",
+              "source": {
+                "threadId": "1a2a556c438516ee",
+                "messageId": "1a2a556c438516ee",
+                "subject": "Patient Safety in Surgery: Decision on your manuscript",
+                "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
               }
             }
           ]
@@ -35407,10 +35461,31 @@
             "from": "Springer Nature <do-not-reply@springernature.com>"
           },
           "needsReview": false
+        },
+        {
+          "timestamp": "2026-12-23T23:57:36.000Z",
+          "journal": "Patient Safety in Surgery",
+          "eventType": "revision_requested",
+          "manuscriptNumber": "6db875ef-a6e4-41b2-879c-0e727967693d",
+          "label": "Revision requested",
+          "revisionRound": 1,
+          "deadline": {
+            "due": "2027-01-06T18:29:59.999Z",
+            "source": "stated",
+            "basis": "06 Jan 2027"
+          },
+          "note": "The editor requested a revision of the manuscript within 14 days.",
+          "source": {
+            "threadId": "1a2a556c438516ee",
+            "messageId": "1a2a556c438516ee",
+            "subject": "Patient Safety in Surgery: Decision on your manuscript",
+            "from": "Patient Safety in Surgery <sneha.anand@springernature.com>"
+          },
+          "needsReview": false
         }
       ],
       "createdAt": "2026-11-28T17:25:38.000Z",
-      "updatedAt": "2026-12-01T17:58:44.000Z"
+      "updatedAt": "2026-12-23T23:57:36.000Z"
     },
     {
       "id": "optimizing-the-intraoperative-neuromonitoring-alert-burden-in-spine-su-2",

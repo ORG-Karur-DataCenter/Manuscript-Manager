@@ -1,6 +1,13 @@
 {
   "excluded": [
     {
+      "timestamp": "2026-12-23T23:55:20.000Z",
+      "reason": "unrelated",
+      "subject": "Reminder: A recommendation for Supplemental Rods, Clinical Consequences and Salvage of Rod Fracture After Adult Spinal Deformity Surgery: A Systematic Review and Meta-Analysis",
+      "from": "Elsevier transfer your manuscript service <no-reply@submissions.elsevier.com>",
+      "account": "drsathishmuthu@gmail.com"
+    },
+    {
       "timestamp": "2026-12-23T17:50:10.000Z",
       "reason": "forwarded_between_us",
       "subject": "Re: LTE Dec Batch 2: 10 letters ready for submission (you are corresponding author on all)",
@@ -2090,13 +2097,6 @@
       "timestamp": "2026-12-19T18:42:16.000Z",
       "reason": "forwarded_between_us",
       "subject": "Re: Submission: Falls fractures in older adults (GBD 2023) to The Lancet Healthy Longevity",
-      "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
-      "account": "drsathishmuthu@gmail.com"
-    },
-    {
-      "timestamp": "2026-12-19T18:42:14.000Z",
-      "reason": "forwarded_between_us",
-      "subject": "Re: Submission: Cervical SCI across Indian states (GBD 2023) to BMJ Global Health",
       "from": "Dhibin Vikash K P <dhibinvikash1@gmail.com>",
       "account": "drsathishmuthu@gmail.com"
     }
