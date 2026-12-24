@@ -1,7 +1,7 @@
 {
   "accounts": {
     "dhibinvikash1@gmail.com": {
-      "lastSyncedAt": "2026-12-24T16:01:48.000Z",
+      "lastSyncedAt": "2026-12-24T23:33:26.224Z",
       "seenIds": [
         "1a0103eff244d8fe",
         "1a01f47bc9dacb9b",
@@ -4634,21 +4634,20 @@
         "1a2a90da1b03fa96",
         "1a2a83be69d1828c",
         "1a2a7f22387c66c5",
-        "1a2a7e247c229c76"
+        "1a2a7e247c229c76",
+        "1a2aa574b023bd5b",
+        "1a2a96da64a083ba",
+        "1a2a8c990e911597"
       ],
       "importedAt": "2026-08-23T12:49:10.227Z",
       "failedAttempts": {
         "19e280c6f1ebd420": 1
       },
-      "holding": true
+      "holding": false
     },
     "drsathishmuthu@gmail.com": {
       "lastSyncedAt": "2026-12-24T15:04:02.000Z",
       "seenIds": [
-        "19cdccf290c59c83",
-        "19cdcacf951ddd02",
-        "19cdc965d045b1e1",
-        "19cdc89fe1dc2c3d",
         "19cdc734d55438db",
         "19cdc732813dfbcd",
         "19cdc65ec128c0dc",
@@ -12644,7 +12643,11 @@
         "1a2a81d0527b23d5",
         "1a2a803b3d545421",
         "1a2a7f8f99862690",
-        "1a2a7df17adbba43"
+        "1a2a7df17adbba43",
+        "1a2aa5f1d50b869b",
+        "1a2a9aa527f811e6",
+        "1a2a983c024bf0ff",
+        "1a2a96d9ef62e732"
       ],
       "importedAt": "2026-08-23T12:50:23.421Z",
       "failedAttempts": {

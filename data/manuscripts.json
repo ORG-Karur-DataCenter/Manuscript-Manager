@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:57:38.644Z",
+  "generatedAt": "2026-12-24T23:33:26.224Z",
   "manuscripts": [
     {
       "id": "a-locally-executed-agentic-ai-framework-for-deduplication-screening-an",
@@ -34782,6 +34782,74 @@
       ],
       "notes": "Submitted to JBJS Open Access and Indian Spine Journal at the same time, unintentionally. JBJS takes priority: if it rejects, push it through Indian Spine Journal; if it accepts, withdraw from Indian Spine Journal.\n\nOutstanding at JBJS (JBJSOA-D-26-00213R1, returned 12 Aug): put the in-text citations for figures, tables and appendices in ascending numerical order — see the Supplemental Table S1 citation. They will grant more time if asked by reply.\n\nIndian Spine Journal (isj_110_26) separately asked for a revision on 23 Aug.",
       "editedAt": "2026-08-28T21:24:47.507Z"
+    },
+    {
+      "id": "national-and-subnational-burden-of-low-back-pain-in-india-1990-to-2023",
+      "title": "National and Subnational Burden of Low Back Pain in India, 1990 to 2023",
+      "titleNormalized": "national and subnational burden of low back pain in india 1990 to 2023",
+      "bucket": "published",
+      "needsReview": false,
+      "reviewReason": null,
+      "needsActionReason": null,
+      "actionFlag": false,
+      "actionLabel": null,
+      "currentJournal": "JBJS Open Access",
+      "currentManuscriptNumber": null,
+      "currentStatus": "Published",
+      "deadline": null,
+      "deadlineSource": null,
+      "doi": null,
+      "publicationLink": "http://url4335.wolterskluwer.com/ls/click?upn=u001.0ukXecGP-2BU7xU37tG1lChO6eVNkE6Gk5QIv3XBsEPPon3e7HPuJpHu7BO7bHGbNUyC7cOMIO1b2edWJx-2B-2BWLIA-3D-3DfS8b_NornmsCFV5ICNsOcSUqLSfcoc0gqRQqBpl7eNOLhuEcJsJzDqMGQAoGbOCDwNof2-2B6dXotBj1Bu4RN8-2FpK1dynOMLNWSrwLxpRfquRXihC2mpwng5wR52pxdjGz9oa3vgahcE8CFvLMKNhh18KTJWvHyBohQcQiWtIRZclJjMluSojWyvIrO0hNTn7wc5HngQV0YgdVFPmHGg-2FJ3ZZyRg18TCPiHXnOUIeJV-2FFo-2FKi-2BJQjm9NzxjjPLpfNQZynsASK-2FS5UQhIGzS1cLUO6JaZSK2Fn2cmm-2BN-2BgRExmbEyB-2B5K5sxKbwdMIhTD0uF7uUFXQvnBwxB0F4TBCXfw1HgzA-3D-3D",
+      "authorAccounts": [
+        "Sathish Muthu"
+      ],
+      "submissions": [
+        {
+          "journal": "JBJS Open Access",
+          "manuscriptNumber": null,
+          "submittedDate": "2026-12-24T19:01:02.000Z",
+          "outcome": "published",
+          "status": "published",
+          "doi": null,
+          "publicationLink": "http://url4335.wolterskluwer.com/ls/click?upn=u001.0ukXecGP-2BU7xU37tG1lChO6eVNkE6Gk5QIv3XBsEPPon3e7HPuJpHu7BO7bHGbNUyC7cOMIO1b2edWJx-2B-2BWLIA-3D-3DfS8b_NornmsCFV5ICNsOcSUqLSfcoc0gqRQqBpl7eNOLhuEcJsJzDqMGQAoGbOCDwNof2-2B6dXotBj1Bu4RN8-2FpK1dynOMLNWSrwLxpRfquRXihC2mpwng5wR52pxdjGz9oa3vgahcE8CFvLMKNhh18KTJWvHyBohQcQiWtIRZclJjMluSojWyvIrO0hNTn7wc5HngQV0YgdVFPmHGg-2FJ3ZZyRg18TCPiHXnOUIeJV-2FFo-2FKi-2BJQjm9NzxjjPLpfNQZynsASK-2FS5UQhIGzS1cLUO6JaZSK2Fn2cmm-2BN-2BgRExmbEyB-2B5K5sxKbwdMIhTD0uF7uUFXQvnBwxB0F4TBCXfw1HgzA-3D-3D",
+          "statusHistory": [
+            {
+              "timestamp": "2026-12-24T19:01:02.000Z",
+              "eventType": "published",
+              "revisionRound": null,
+              "note": "The contributor's article has been published in JBJS Open Access, Volume 11, No. 4.",
+              "manuscriptNumber": null,
+              "source": {
+                "threadId": "1a2a96d9ef62e732",
+                "messageId": "1a2a96d9ef62e732",
+                "subject": "Access your Published Journal Article",
+                "from": "LippincottJournals@wolterskluwer.com"
+              }
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "timestamp": "2026-12-24T19:01:02.000Z",
+          "journal": "JBJS Open Access",
+          "eventType": "published",
+          "manuscriptNumber": null,
+          "label": "Published",
+          "revisionRound": null,
+          "deadline": null,
+          "note": "The contributor's article has been published in JBJS Open Access, Volume 11, No. 4.",
+          "source": {
+            "threadId": "1a2a96d9ef62e732",
+            "messageId": "1a2a96d9ef62e732",
+            "subject": "Access your Published Journal Article",
+            "from": "LippincottJournals@wolterskluwer.com"
+          },
+          "needsReview": false
+        }
+      ],
+      "createdAt": "2026-12-24T19:01:02.000Z",
+      "updatedAt": "2026-12-24T19:01:02.000Z"
     },
     {
       "id": "netosis-inflammasome-crosstalk-in-rheumatoid-arthritis-linking-autoimm",
